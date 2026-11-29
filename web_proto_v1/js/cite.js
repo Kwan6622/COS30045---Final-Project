@@ -15,7 +15,7 @@ export function renderCites(root = document) {
     btn.type = "button";
     btn.className = "cite-btn";
     btn.textContent = `(${s.short})`;
-    btn.setAttribute("aria-label", `Source: ${s.short}. Full reference in Sources.`);
+    btn.setAttribute("aria-label", `Source: ${s.short}. Full reference on the References page.`);
     const show = (ev) => {
       const r = btn.getBoundingClientRect();
       const e = ev.clientX ? ev : { clientX: r.left, clientY: r.bottom };
@@ -29,7 +29,7 @@ export function renderCites(root = document) {
   });
 }
 
-/** Grouped APA list (alphabetical within each group), for the Sources step. */
+/** Grouped APA list (alphabetical within each group), for references.html. */
 export function renderReferences(selector) {
   const groups = {};
   Object.values(SOURCES).forEach((s) => { (groups[s.group] ||= []).push(s); });

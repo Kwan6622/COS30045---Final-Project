@@ -122,6 +122,14 @@ export const GROUPS = ["Motorcyclist", "Pedal cyclist", "Pedestrian", "Car occup
 export const FOCUS = ["Pedestrian", "Pedal cyclist"];
 /** Stroke dash per group: car occupants are always dashed (palette rule). */
 export const GROUP_DASH = { "Car occupant": "6 4" };
+/** Marker shape per group (d3.symbol type name), the same on every chart, so
+ *  road users differ by shape as well as colour (W8 s.26). */
+export const GROUP_SYMBOL = {
+  "Pedestrian": "symbolCircle", "Pedal cyclist": "symbolSquare",
+  "Motorcyclist": "symbolTriangle", "Car occupant": "symbolDiamond",
+};
+/** The same shapes as text, for keys written in HTML. */
+export const GROUP_GLYPH = { "Pedestrian": "●", "Pedal cyclist": "■", "Motorcyclist": "▲", "Car occupant": "◆" };
 
 export const SHORT = {
   "Pedestrian": "Pedestrians", "Pedal cyclist": "Cyclists",
@@ -158,6 +166,9 @@ export const DATA = {
   age: "data/age.csv",
   stateYear: "data/state_year.csv",
 };
+/** Optional state outlines (ABS ASGS 2021, generalised, property "code").
+ *  null = not added yet: Chapter 4 then draws the equal-area tile grid. */
+export const GEO = { states: "data/states.geojson" };
 
 /** Initial app state. Charts read it in update(state); only main.js changes it. */
 export const INITIAL_STATE = {
@@ -166,12 +177,13 @@ export const INITIAL_STATE = {
   chapter: "s-start",     // set by Scrollama
   width: 0,               // viewport width, so charts redraw on resize
   wardPlayed: false,      // hero animation runs once
-  trendMode: "index",     // "index" (2012 = 100) | "hosp"
+  trendMode: "index",     // "index" (2012 = 100) | "hosp" | "rate" (per 100,000 people)
   trendFocus: null,       // a group to highlight, set by the Ch1 scrolly steps
   sevMeasure: "los",      // "los" | "died_rate" | "ratio"
   ageGroup: "Pedestrian",
   ageMeasure: "los",      // "los" | "died_rate" | "rate"
   mapGroup: "Pedestrian",
   mapState: "NT",
+  mapView: "map",         // "map" | "bars" (ranking)
   role: "driver",         // "driver" | "walk" | "cycle" | "policy"
 };

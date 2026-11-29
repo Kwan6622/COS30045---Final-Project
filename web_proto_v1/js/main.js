@@ -24,7 +24,7 @@
 import { INITIAL_STATE, CVD_MODES, palette } from "./constants.js";
 import { loadData, computeFacts } from "./data.js";
 import { debounce } from "./utils.js";
-import { renderCites, renderReferences } from "./cite.js";
+import { renderCites } from "./cite.js";
 import * as ward from "./charts/ward.js";
 import * as trend from "./charts/trend.js";
 import * as severity from "./charts/severity.js";
@@ -228,9 +228,10 @@ function setupNav() {
   // ← / → = previous / next stop. ↑ ↓ PageUp PageDown Space keep scrolling natively.
   document.addEventListener("keydown", (e) => {
     if (e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
-    if (["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
-    // Inside a chart the arrow keys move between marks (js/a11y.js roving), not between parts
-    if (e.target.closest?.(".mark, [data-roving]")) return;
+    // Only when nothing is focused (W8 s.40): on a chart, button, link or table the
+    // arrow keys belong to that element and to screen readers, so leave them alone.
+    const t = e.target;
+    if (!(t === document.body || t.matches?.("main, section.chapter-step"))) return;
     if (e.key === "ArrowRight") { e.preventDefault(); go("next"); }
     if (e.key === "ArrowLeft") { e.preventDefault(); go("prev"); }
   });
@@ -286,7 +287,6 @@ async function init() {
   const facts = computeFacts(data);
   document.querySelectorAll("[data-fact]").forEach((el) => { el.textContent = facts[el.dataset.fact]; });
   renderCites();
-  renderReferences("#references");
 
   CHARTS.forEach(([mod, name]) => mod.init(document.querySelector(`[data-viz="${name}"]`), data));
   buildStepper();

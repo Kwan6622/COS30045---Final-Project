@@ -49,6 +49,7 @@ let uid = 0;
  */
 export function describeSvg(svg, title, desc) {
   const id = `chart-${++uid}`;
+  svg.selectAll(":scope > title, :scope > desc").remove();   // a kept <svg> is described again
   svg.attr("role", "group").attr("aria-roledescription", "chart")
     .attr("aria-labelledby", `${id}-t`).attr("aria-describedby", `${id}-d`);
   svg.insert("desc", ":first-child").attr("id", `${id}-d`).text(desc);
