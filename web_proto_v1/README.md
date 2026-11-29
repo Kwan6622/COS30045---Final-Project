@@ -6,14 +6,17 @@ Scrollytelling website (D3 v7 + Scrollama 3.2) for the narrowed scope (pedestria
 
 | Path | What it is |
 |---|---|
-| `index.html`, `css/style.css` | One scrolling page: opening, 5 chapters, Summary, Sources. Colours = palette v2 (`docs/sketches/datawerk_palette_v2.png`) |
+| `index.html`, `css/style.css` | One scrolling page: opening, 5 chapters, Summary. Colours = palette v2 (`docs/sketches/datawerk_palette_v2.png`) |
+| `references.html`, `js/references.js` | References (APA 7), "About the data" and how the figures were made (wireframe 13) |
+| `js/a11y.js` | Shared accessibility layer (wireframe 12): `announce()`, `describeSvg()`, `dataTable()`, `roving()` — every chart uses it |
 | `js/constants.js` | Shared constants: palette colours, road-user groups (lightness-ladder order), ramps, layout, data paths, `INITIAL_STATE` |
 | `js/data.js` | `loadData()`, `computeFacts()` (every number in the text) and lookup helpers |
 | `js/main.js` | Owns the one app `state` + `setState()`, Scrollama setup, keyboard, stepper |
 | `js/charts/*.js` | One module per chart, all with the same interface (below) |
 | `js/utils.js`, `js/cite.js`, `js/sources.js` | Tooltip/SVG helpers, `emit()`, citations and the APA reference list |
-| `data/*.csv` | Six small CSVs produced by `scripts/build_data.py` |
-| `scripts/build_data.py` | Prototype data pipeline (reads `data/raw/bitre` and `data/raw/abs`). Final figures must come from the KNIME workflow. |
+| `data/*.csv` | CSVs exported by the KNIME workflow (`knime/exports/DataWerk_COS30045_Workflow.knwf`); bed days include patients who died within 30 days |
+| `data/states.geojson` | State outlines for Chapter 4 (ABS ASGS state boundaries, generalised with mapshaper to ~38 KB, property `code`). Set `GEO.states = null` in `constants.js` to fall back to the tile grid |
+| `scripts/build_data.py` | Old prototype pipeline, kept for reference only. The site reads the KNIME exports. |
 | `design/design_book_s3.html`, `design/img/` | Draft of Design Book §3.1–3.3 with screenshots |
 
 ## Chart interface (everyone codes charts this way)

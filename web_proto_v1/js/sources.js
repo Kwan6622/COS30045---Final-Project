@@ -19,6 +19,14 @@ export const SOURCES = {
     apa: "Australian Bureau of Statistics. (2026). <em>Regional population by age and sex, 2025</em> [Data set]. ABS.",
     url: "https://www.abs.gov.au/",
   },
+  absGeo: {
+    // TODO(team): open and check before the final submission. Boundaries came
+    // generalised via github.com/rowanhogan/australian-states (ASGS 2011 state
+    // codes); replace with ASGS 2021 (Edition 3) from ABS if time allows.
+    short: "ABS, 2011", group: "Data",
+    apa: "Australian Bureau of Statistics. (2011). <em>Australian Statistical Geography Standard (ASGS): Volume 1 – Main structure and greater capital city statistical areas, July 2011</em> (Cat. no. 1270.0.55.001) [State and territory digital boundaries]. ABS.",
+    url: "https://www.abs.gov.au/ausstats/abs@.nsf/mf/1270.0.55.001",
+  },
   // ---------- Evidence for actions ----------
   who: {
     short: "WHO, 2026", group: "Evidence for actions",

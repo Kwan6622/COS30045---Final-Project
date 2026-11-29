@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>References and data notes · Outside the Car</title>
+  <meta name="description" content="Who pays the price on Australia's roads? An interactive story about pedestrians and cyclists hospitalised after road crashes, 2011–2021 (BITRE data).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved theme / colour-vision view before anything is drawn (no flash).
+    // ?theme=dark|light and ?cvd=… override, for screenshots.
+    try {
+      const q = new URLSearchParams(location.search), root = document.documentElement;
+      root.dataset.theme = q.get("theme") || localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      root.dataset.cvd = q.get("cvd") || localStorage.getItem("cvd") || "normal";
+    } catch (e) { document.documentElement.dataset.theme = "light"; }
+  </script>
+</head>
+<body class="ref-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html">Outside the&nbsp;<span>Car</span></a>
+      <nav class="ref-nav" aria-label="Site">
+        <a href="index.html">← Back to the story</a>
+        <a href="references.html" aria-current="page">References</a>
+      </nav>
+      <div class="prefs">
+        <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false">
+          <span class="icon" aria-hidden="true">☾</span><span class="label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap ref-main">
+    <h1>References and data notes</h1>
+    <nav class="toc" aria-label="On this page">
+      <ol>
+        <li><a href="#refs">References (APA 7)</a></li>
+        <li><a href="#about">About the data</a></li>
+        <li><a href="#method">How the figures were made</a></li>
+      </ol>
+    </nav>
+
+    <section id="refs" aria-labelledby="refs-h">
+      <h2 id="refs-h">References</h2>
+      <div id="references"></div>
+    </section>
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About the data</h2>
+      <ul class="limits">
+        <li><strong>An admission is not a person.</strong> BITRE counts hospital admissions; one person can be counted more than once.</li>
+        <li><strong>No fault.</strong> The data records what the injured person collided with, not who caused the crash.</li>
+        <li><strong>Counting changes.</strong> Victoria (from 2012) and NSW (from 2017) changed what counts as an admission, so we compare 2012 with 2019.</li>
+        <li><strong>COVID.</strong> Travel in 2020 and 2021 was unusual, so those years are shaded or left out.</li>
+        <li><strong>No exposure data.</strong> We do not know how many people walk or cycle, so a rise in cyclist injuries may partly reflect more cycling. Rates per 100,000 people correct for population growth, not for how much people walk or ride.</li>
+        <li><strong>Who is missing.</strong> People killed at the scene are not in hospital data. Patients who died within 30 days of admission are counted separately and their hospital days are included.</li>
+        <li><strong>Scope.</strong> First Nations data was left out: a narrow treatment without community context risked misrepresenting First Nations people.</li>
+      </ul>
+    </section>
+
+    <section id="method" aria-labelledby="method-h">
+      <h2 id="method-h">How the figures were made</h2>
+      <p>Every number on the site comes from the team's KNIME workflow (<code>DataWerk_COS30045_Workflow.knwf</code>, in the GitHub repository). It reads the BITRE hospitalisation file (September 2023 release), keeps traffic crashes, groups road users (car driver, passenger and unknown position become "car occupants"), and checks the yearly totals against BITRE Table 1 (difference = 0). ABS regional population by age and sex (2026 release) is joined by state and year for rates per 100,000 people; BITRE age groups that do not match ABS five-year bands are estimated by splitting each band evenly by year of age, and are marked "≈". The workflow exports the seven CSV files the website reads.</p>
+      <p><a class="revisit" href="index.html">← Back to the story</a> <a class="revisit" href="#main">Back to top ↑</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><p class="footer-title">Outside the Car</p><p>An interactive story about pedestrians and cyclists hospitalised after road crashes in Australia, 2011–2021.</p></div>
+      <div><p class="footer-title">Team DataWerk</p><p>Nguyễn Duy Quang · <a href="https://github.com/Kwan6622">@Kwan6622</a><br>Hồ Cao Cường · <a href="https://github.com/cuongidol26">@cuongidol26</a></p></div>
+      <div><p class="footer-title">Project</p><p>COS30045 Data Visualisation · Final design project, 2026 · Swinburne University of Technology (Vietnam)</p></div>
+      <div><p class="footer-title">Links</p><p><a href="https://github.com/Kwan6622/COS30045---Final-Project">GitHub repository</a><br><a href="references.html" aria-current="page">References and data notes</a><br>Data: BITRE (2023), ABS (2026)</p></div>
+    </div>
+    <div class="wrap footer-base"><p>web_proto_v1 (prototype) · D3.js v7 + Scrollama 3.2 · GenAI use is logged in <a href="https://github.com/Kwan6622/COS30045---Final-Project/blob/main/GENAI_LOG.md">GENAI_LOG.md</a></p></div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script type="module" src="js/references.js"></script>
+</body>
+</html>

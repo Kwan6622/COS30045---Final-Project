@@ -92,7 +92,7 @@ kbd { font: 600 12px Inter, sans-serif; border: 1px solid var(--border); border-
 .stepper li { flex: 0 0 auto; }
 .stepper button { font: inherit; font-size: 13px; display: flex; align-items: center; gap: 6px; white-space: nowrap; padding: 4px 10px 4px 4px; border-radius: 999px; border: 1px solid transparent; background: none; color: var(--text-3); cursor: pointer; }
 .stepper button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; box-shadow: inset 0 0 0 4px var(--accent); }  /* inset: the frame scrolls, so an outer ring would be cut */
-.stepper .dot { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 11px; font-weight: 700; border: 1.5px solid var(--border); color: var(--text-3); background: var(--surface); }
+.stepper .dot { width: 20px; height: 20px; border-radius: 50%; display: inline-grid; place-items: center; font-size: 12px; font-weight: 700; border: 1.5px solid var(--border); color: var(--text-3); background: var(--surface); }
 .stepper button:hover { color: var(--text); background: var(--surface); }
 .stepper button.is-visited { color: var(--text-2); }
 .stepper button.is-visited .dot { background: var(--text-2); border-color: var(--text-2); color: var(--bg); }
@@ -223,7 +223,7 @@ kbd { font: 600 12px Inter, sans-serif; border: 1px solid var(--border); border-
 .stat .label { font-size: 14px; color: var(--text-2); }
 .actions { margin: 0; padding-left: 1.2em; color: var(--text-2); }
 .actions li { margin-bottom: 8px; }
-.actions .tag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; margin-right: 6px; background: var(--tint); border: 1px solid var(--border); color: var(--text); }
+.actions .tag { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; margin-right: 6px; background: var(--tint); border: 1px solid var(--border); color: var(--text); }
 .src { font-size: 12px; color: var(--text-3); }
 
 /* ---------- Summary ---------- */
@@ -288,7 +288,7 @@ kbd { font: 600 12px Inter, sans-serif; border: 1px solid var(--border); border-
 .month-stop rect { fill: transparent; }
 .month-stop:focus-visible rect { fill: color-mix(in srgb, var(--accent) 22%, transparent); stroke: var(--ink); stroke-width: 1.5; }
 .tile.mark:focus-visible { filter: none; }
-.tile.mark:focus-visible rect.bg { stroke: var(--accent); stroke-width: 4; }
+.tile.mark:focus-visible .box, .tile.mark:focus-visible .shape, .tile.mark:focus-visible .inset-shape { stroke: var(--accent); stroke-width: 4; }
 /* "Show the data as a table" */
 .data-table { overflow-x: auto; margin-top: 10px; font-size: 13px; color: var(--text-2); }
 .data-table summary { cursor: pointer; font-weight: 600; color: var(--text); width: fit-content; }
@@ -305,7 +305,40 @@ kbd { font: 600 12px Inter, sans-serif; border: 1px solid var(--border); border-
 .tag.tag-driver { background: transparent; color: var(--text); border: 1.5px solid var(--ink); }
 .tag.tag-extra { background: transparent; color: var(--text); border: 1.5px dashed var(--text-2); }
 .action-key { font-size: 12px; color: var(--text-2); margin: 0 0 10px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
-.action-key .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; }
+.action-key .tag { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; }
 .role-panel h4 { margin: 14px 0 6px; font-size: 14px; }
 .role-panel h4 + .hint { margin: -4px 0 8px; font-size: 13px; color: var(--text-3); }
 .mark:focus-visible text { stroke: none; }
+
+/* ---------- v2: page-wide additions (wireframes 01, 02, 11, 13) ---------- */
+.audience { color: var(--text-2); max-width: 62ch; font-size: 1rem; border-left: 4px solid var(--border); padding-left: 12px; }
+.howto-chart { font-size: 13px; color: var(--text-2); margin: 8px 0 0; }
+.ref-link { font-size: 13px; font-weight: 600; color: var(--text); text-decoration: none; padding: 6px 10px; border-radius: 999px; border: 1px solid transparent; white-space: nowrap; }
+.ref-link:hover, .ref-link[aria-current="page"] { border-color: var(--border); background: var(--surface); }
+.end-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.end-links .revisit, a.revisit { text-decoration: none; display: inline-block; }
+.table-slot { margin-top: 12px; }
+.back-btn { font: inherit; font-size: 13px; font-weight: 600; border-radius: 999px; cursor: pointer; padding: 4px 12px; margin-bottom: 6px; background: var(--surface); color: var(--text); border: 1px solid var(--ink); }
+/* Focus on whole-row / whole-group marks: highlight the area, not every child stroke */
+.ward-group.mark:focus-visible, .row.mark:focus-visible, .seg.mark:focus-visible { stroke: none; filter: none; }
+.ward-group.mark:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.row.mark:focus-visible .row-hit { fill: color-mix(in srgb, var(--accent) 22%, transparent); stroke: var(--ink); stroke-width: 1.5; }
+.seg.mark:focus-visible .part { stroke: var(--ink); stroke-width: 3; }
+/* Footer: 4 columns, 1 on phones */
+.site-footer { font-size: 13px; color: var(--text-2); }
+.footer-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.footer-grid p { margin: 0; }
+.footer-title { font-weight: 700; color: var(--text); margin-bottom: 4px !important; }
+.site-footer a { color: var(--text); }
+.footer-base { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--border); color: var(--text-3); }
+.footer-base p { margin: 0; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; } .site-footer { padding-bottom: 96px; } }
+/* References page */
+.ref-nav { display: flex; gap: 6px; flex-wrap: wrap; }
+.ref-nav a { font-size: 14px; color: var(--text); text-decoration: none; padding: 6px 10px; border-radius: 999px; border: 1px solid transparent; }
+.ref-nav a:hover, .ref-nav a[aria-current="page"] { border-color: var(--border); background: var(--surface); font-weight: 600; }
+.ref-main { padding-top: 40px; padding-bottom: 56px; max-width: 860px; }
+.ref-main h1 { font-family: "Source Serif 4", Georgia, serif; }
+.ref-main section { margin-top: 36px; }
+.toc ol { padding-left: 1.2em; color: var(--text-2); }
+.toc a { color: var(--text); }

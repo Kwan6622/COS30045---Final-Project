@@ -59,7 +59,7 @@ export function update(state) {
     <ul class="actions">${main.map(item).join("")}</ul>
     ${extra.length ? `<h4>Extra protection</h4><p class="hint">On top of safer roads and drivers, not instead of them.</p>
     <ul class="actions">${extra.map(item).join("")}</ul>` : ""}
-    <p class="src">Figures: BITRE (2023), road-crash hospital admissions 2011–2021; ABS (2026) population. Full references in <strong>Sources</strong> at the end.</p>`;
+    <p class="src">Figures: BITRE (2023), road-crash hospital admissions 2011–2021; ABS (2026) population. Full references on the <a href="references.html">References page</a>.</p>`;
   renderCites(panel);
 }
 
