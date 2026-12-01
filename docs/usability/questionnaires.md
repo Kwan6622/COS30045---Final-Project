@@ -1,6 +1,6 @@
-# Questionnaires — "Outside the Car" usability test (v3)
+# Questionnaires — "Outside the Car" usability test (v4)
 
-Matches **wireframe v3** (`docs/wireframes/web_proto_v3/`): Start ("Every 28 minutes" + icons) → The problem (trend: counts | per 100,000 | change) → Pedestrians → Cyclists → Motorcyclists → Summary + roles, plus the separate References page.
+Matches **wireframe v4** (`docs/wireframes/web_proto_v4/`): Start ("Every 28 minutes" + icons) → The problem (trend: counts | per 100,000 | change) → Pedestrians → Cyclists → Motorcyclists → Summary + roles, plus the separate References page.
 
 Order in the session: **A** before the tasks → **B** after every task → **C** + **D** after the last task → **E** debrief interview.
 Participant code: ______  Round: ☐ 1 ☐ 2  Device: ☐ laptop ☐ phone  Input: ☐ mouse ☐ keyboard only  Theme at start: light
@@ -142,7 +142,7 @@ E6. Was there a moment you felt lost or unsure what to do next? *(Prompt with a 
 E7. On the map, did you try selecting more than one state? What did you expect to happen? *(Note if they found the 4-state limit.)*
 E8. Did you notice the chapter bar at the top and the arrows on the side? Did you use them? Why or why not?
 E9. Were any words or terms unclear? *(e.g. "hospitalisations", "per 100,000", "change since 2012", "collided with", "no collision")*
-E10. Did the motorcyclist chapter feel as complete as the other two? *(Checks the short version.)*
+E10. Did the motorcyclist chapter feel as complete as the other two? *(It has no month chart; checks whether readers miss it.)*
 E11. Who do you think this website is for? Would you share it with anyone?
 E12. If you could change one thing, what would it be?
 E13. Anything else you would like to tell us?

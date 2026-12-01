@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>03 Start - icon chart</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">Start: "Every 28 minutes…" + one icon per hospitalisation a day (2019)</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">v3 replaces the bed pictogram. Footprint / bicycle / helmet = road user by shape AND colour. 2019 = the last year before COVID.</tspan></text>
+<text font-size="34" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="98.4">Every 28 minutes</tspan></text>
+<text font-size="14" fill="#1F2328" text-anchor="start"><tspan x="36.0" y="124.3">a road crash puts someone walking, cycling or riding a motorbike in hospital.</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="start"><tspan x="36.0" y="143.1">In 2019, before COVID: 18,939 hospitalisations ÷ 525,600 minutes = one every 27.8 minutes.</tspan></text>
+<circle cx="24.0" cy="82.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="24.0" y="85.4">1</tspan></text>
+<circle cx="24.0" cy="140.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="24.0" y="143.4">2</tspan></text>
+<rect x="20.0" y="160.0" width="690.0" height="300.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="183.0">One icon ≈ 1 hospitalisation per day, 2019</tspan></text>
+<circle cx="560.0" cy="172.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="560.0" y="175.4">3</tspan></text>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="214.4">Pedestrians · 7 a day</tspan></text>
+<circle cx="198.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="195.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="197.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="200.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="202.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="219.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="216.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="218.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="221.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="223.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="240.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="237.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="239.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="242.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="244.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="261.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="258.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="260.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="263.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="265.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="282.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="279.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="281.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="284.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="286.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="303.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="300.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="302.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="305.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="307.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="324.5" cy="212.6" r="3.8958333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="321.3" cy="206.2" r="1.4166666666666667" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="323.8" cy="205.2" r="1.2750000000000001" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="326.3" cy="205.5" r="1.1333333333333335" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="328.4" cy="207.0" r="0.9208333333333334" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="254.4">Cyclists · 20 a day</tspan></text>
+<circle cx="193.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="203.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="193.9,253.3 197.1,247.7 201.7,247.7 203.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="214.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="224.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="214.9,253.3 218.1,247.7 222.7,247.7 224.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="235.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="245.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="235.9,253.3 239.1,247.7 243.7,247.7 245.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="256.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="266.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="256.9,253.3 260.1,247.7 264.7,247.7 266.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="277.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="287.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="277.9,253.3 281.1,247.7 285.7,247.7 287.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="298.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="308.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="298.9,253.3 302.1,247.7 306.7,247.7 308.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="319.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="329.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="319.9,253.3 323.1,247.7 327.7,247.7 329.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="340.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="350.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="340.9,253.3 344.1,247.7 348.7,247.7 350.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="361.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="371.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="361.9,253.3 365.1,247.7 369.7,247.7 371.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="382.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="392.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="382.9,253.3 386.1,247.7 390.7,247.7 392.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="403.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="413.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="403.9,253.3 407.1,247.7 411.7,247.7 413.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="424.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="434.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="424.9,253.3 428.1,247.7 432.7,247.7 434.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="445.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="455.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="445.9,253.3 449.1,247.7 453.7,247.7 455.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="466.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="476.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="466.9,253.3 470.1,247.7 474.7,247.7 476.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="487.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="497.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="487.9,253.3 491.1,247.7 495.7,247.7 497.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="508.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="518.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="508.9,253.3 512.1,247.7 516.7,247.7 518.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="529.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="539.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="529.9,253.3 533.1,247.7 537.7,247.7 539.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="550.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="560.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="550.9,253.3 554.1,247.7 558.7,247.7 560.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="571.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="581.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="571.9,253.3 575.1,247.7 579.7,247.7 581.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="592.9" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="602.1" cy="253.3" r="3.1875" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="592.9,253.3 596.1,247.7 600.7,247.7 602.1,253.3" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="182.0" y="235.0" width="430.0" height="31.0" rx="6" fill="none" stroke="#F2B705" stroke-width="4"/>
+<rect x="184.0" y="237.0" width="426.0" height="27.0" rx="5" fill="none" stroke="#1F2328" stroke-width="2"/>
+<circle cx="626.0" cy="250.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="626.0" y="253.4">4</tspan></text>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="294.4">Motorcyclists · 24 a day</tspan></text>
+<polygon points="205.2,294.0 204.9,291.6 203.9,289.5 202.5,287.7 200.6,286.6 198.5,286.2 196.4,286.6 194.5,287.7 193.1,289.5 192.1,291.6 191.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="199.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="226.2,294.0 225.9,291.6 224.9,289.5 223.5,287.7 221.6,286.6 219.5,286.2 217.4,286.6 215.5,287.7 214.1,289.5 213.1,291.6 212.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="220.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="247.2,294.0 246.9,291.6 245.9,289.5 244.5,287.7 242.6,286.6 240.5,286.2 238.4,286.6 236.5,287.7 235.1,289.5 234.1,291.6 233.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="241.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="268.2,294.0 267.9,291.6 266.9,289.5 265.5,287.7 263.6,286.6 261.5,286.2 259.4,286.6 257.5,287.7 256.1,289.5 255.1,291.6 254.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="262.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="289.2,294.0 288.9,291.6 287.9,289.5 286.5,287.7 284.6,286.6 282.5,286.2 280.4,286.6 278.5,287.7 277.1,289.5 276.1,291.6 275.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="283.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="310.2,294.0 309.9,291.6 308.9,289.5 307.5,287.7 305.6,286.6 303.5,286.2 301.4,286.6 299.5,287.7 298.1,289.5 297.1,291.6 296.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="304.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="331.2,294.0 330.9,291.6 329.9,289.5 328.5,287.7 326.6,286.6 324.5,286.2 322.4,286.6 320.5,287.7 319.1,289.5 318.1,291.6 317.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="325.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="352.2,294.0 351.9,291.6 350.9,289.5 349.5,287.7 347.6,286.6 345.5,286.2 343.4,286.6 341.5,287.7 340.1,289.5 339.1,291.6 338.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="346.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="373.2,294.0 372.9,291.6 371.9,289.5 370.5,287.7 368.6,286.6 366.5,286.2 364.4,286.6 362.5,287.7 361.1,289.5 360.1,291.6 359.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="367.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="394.2,294.0 393.9,291.6 392.9,289.5 391.5,287.7 389.6,286.6 387.5,286.2 385.4,286.6 383.5,287.7 382.1,289.5 381.1,291.6 380.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="388.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="415.2,294.0 414.9,291.6 413.9,289.5 412.5,287.7 410.6,286.6 408.5,286.2 406.4,286.6 404.5,287.7 403.1,289.5 402.1,291.6 401.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="409.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="436.2,294.0 435.9,291.6 434.9,289.5 433.5,287.7 431.6,286.6 429.5,286.2 427.4,286.6 425.5,287.7 424.1,289.5 423.1,291.6 422.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="430.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="457.2,294.0 456.9,291.6 455.9,289.5 454.5,287.7 452.6,286.6 450.5,286.2 448.4,286.6 446.5,287.7 445.1,289.5 444.1,291.6 443.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="451.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="478.2,294.0 477.9,291.6 476.9,289.5 475.5,287.7 473.6,286.6 471.5,286.2 469.4,286.6 467.5,287.7 466.1,289.5 465.1,291.6 464.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="472.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="499.2,294.0 498.9,291.6 497.9,289.5 496.5,287.7 494.6,286.6 492.5,286.2 490.4,286.6 488.5,287.7 487.1,289.5 486.1,291.6 485.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="493.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="520.2,294.0 519.9,291.6 518.9,289.5 517.5,287.7 515.6,286.6 513.5,286.2 511.4,286.6 509.5,287.7 508.1,289.5 507.1,291.6 506.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="514.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="541.2,294.0 540.9,291.6 539.9,289.5 538.5,287.7 536.6,286.6 534.5,286.2 532.4,286.6 530.5,287.7 529.1,289.5 528.1,291.6 527.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="535.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="562.2,294.0 561.9,291.6 560.9,289.5 559.5,287.7 557.6,286.6 555.5,286.2 553.4,286.6 551.5,287.7 550.1,289.5 549.1,291.6 548.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="556.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="583.2,294.0 582.9,291.6 581.9,289.5 580.5,287.7 578.6,286.6 576.5,286.2 574.4,286.6 572.5,287.7 571.1,289.5 570.1,291.6 569.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="577.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="604.2,294.0 603.9,291.6 602.9,289.5 601.5,287.7 599.6,286.6 597.5,286.2 595.4,286.6 593.5,287.7 592.1,289.5 591.1,291.6 590.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="598.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="625.2,294.0 624.9,291.6 623.9,289.5 622.5,287.7 620.6,286.6 618.5,286.2 616.4,286.6 614.5,287.7 613.1,289.5 612.1,291.6 611.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="619.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="646.2,294.0 645.9,291.6 644.9,289.5 643.5,287.7 641.6,286.6 639.5,286.2 637.4,286.6 635.5,287.7 634.1,289.5 633.1,291.6 632.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="640.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="667.2,294.0 666.9,291.6 665.9,289.5 664.5,287.7 662.6,286.6 660.5,286.2 658.4,286.6 656.5,287.7 655.1,289.5 654.1,291.6 653.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="661.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<polygon points="688.2,294.0 687.9,291.6 686.9,289.5 685.5,287.7 683.6,286.6 681.5,286.2 679.4,286.6 677.5,287.7 676.1,289.5 675.1,291.6 674.8,294.0" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="682.2" y="288.4" width="5.7" height="2.8" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="420.0" y="320.0" width="280.0" height="40.0" rx="6" fill="#FFFFFF" stroke="#7A7A7A" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="428.0" y="335.5">Cyclists · 7,302 in 2019</tspan><tspan x="428.0" y="348.3">20.0 a day · one every 72 minutes</tspan></text>
+<polyline points="560.0,320.0 560.0,266.0" fill="none" stroke="#7A7A7A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#1F2328" text-anchor="start"><tspan x="36.0" y="342.0">1 icon ≈ 1 hospitalisation per day. Rounded per row:</tspan><tspan x="36.0" y="355.5">7 + 20 + 24 = 51 icons (exact total 51.9 a day).</tspan></text>
+<circle cx="24.0" cy="338.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="24.0" y="341.4">5</tspan></text>
+<text font-size="9.5" fill="#7A7A7A" text-anchor="start"><tspan x="36.0" y="381.9">A hospitalisation is an admission, not a person: one person can be admitted twice. Source: (BITRE, 2023).</tspan></text>
+<polyline points="34.0,394.0 694.0,394.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="40.0" y="411.4">▸ Show the data as a table</tspan></text>
+<text font-size="9" fill="#4A4A4A" text-anchor="start"><tspan x="36.0" y="429.7">Road user · Hospitalisations 2019 · Per day · One every … minutes   (+ row "All three")</tspan></text>
+<rect x="20.0" y="476.0" width="690.0" height="46.0" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="11" fill="#7A7A7A" text-anchor="middle"><tspan x="365.0" y="502.4">Scroll: is it getting worse? → The problem (page 04)</tspan></text>
+<rect x="730.0" y="70.0" width="290.0" height="364.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="91.7">Notes  (v4 = new in this version)</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start" font-style="italic"><tspan x="744.0" y="112.9">Redraws on: width, iconsPlayed, theme, cvd</tspan></text>
+<circle cx="752.0" cy="136.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="139.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="139.5">v3 hook = 2019 only: 18,939</tspan><tspan x="772.0" y="153.7">hospitalisations of the 3 groups</tspan><tspan x="772.0" y="167.8">= one every 27.8 minutes</tspan></text>
+<circle cx="752.0" cy="194.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="197.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="197.5">v3 small line "In 2019, before</tspan><tspan x="772.0" y="211.7">COVID" + how the number is made</tspan></text>
+<circle cx="752.0" cy="236.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="239.4">3</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="239.5">v3 the icon key is written on the</tspan><tspan x="772.0" y="253.7">chart, not only in &lt;desc&gt;</tspan></text>
+<circle cx="752.0" cy="278.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="281.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="281.5">Tab = one stop per row; focus dims</tspan><tspan x="772.0" y="295.7">the other rows; tooltip + announcer</tspan></text>
+<circle cx="752.0" cy="320.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="323.4">5</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="323.5">v3 rounding shown honestly: 51</tspan><tspan x="772.0" y="337.7">icons, 51.9 a day</tspan></text>
+<circle cx="752.0" cy="362.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="365.4">6</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="365.5">Icons fill in row by row once</tspan><tspan x="772.0" y="379.7">(instant with reduced motion)</tspan></text>
+<circle cx="752.0" cy="404.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="407.4">7</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="407.5">Words: "hospitalisations" as the</tspan><tspan x="772.0" y="421.7">count unit (team rule)</tspan></text>
+</svg>

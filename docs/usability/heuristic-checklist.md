@@ -1,10 +1,10 @@
-# Heuristic inspection — "Outside the Car" (v3)
+# Heuristic inspection — "Outside the Car" (v4)
 
 Team inspection (W9 *Validation*, "Inspection evaluation"), done **before** the user tests.
 - Use the 13 visualisation heuristics of Zuk et al. (2006) from the lecture.
 - Each team member checks every chart on their own, then the team merges the results.
 - For each problem, record a severity from 0 to 4 (Nielsen, 1994): 0 none · 1 cosmetic · 2 minor · 3 major · 4 catastrophe.
-- Compare the site with **wireframe v3** (`docs/wireframes/web_proto_v3/`, page numbers in brackets). A difference from the wireframe is not a problem by itself; record it only if it breaks a heuristic or a rule in section 2.
+- Compare the site with **wireframe v4** (`docs/wireframes/web_proto_v4/`, page numbers in brackets). A difference from the wireframe is not a problem by itself; record it only if it breaks a heuristic or a rule in section 2.
 
 Charts (codes used below):
 
@@ -14,7 +14,7 @@ Charts (codes used below):
 | P | Trend line chart, scrollytelling: counts \| per 100,000 \| change since 2012 | The problem | 04 |
 | MAP | Choropleth ↔ ranking morph, multi-select (max 4) + linked line chart | Ped 1 · Cyc 3 · Moto 3 | 09, 10 |
 | AGE | Age bars (ped: days in hospital; cyc, moto: per 100,000) | Ped 2 · Cyc 2 · Moto 2 | 06–08 |
-| HOW | "Collided with" bars: focus road user + two thin comparison bars | Ped 3 · Cyc 1 | 06, 07 |
+| HOW | "Collided with" bars: focus road user + two thin comparison bars | Ped 3 · Cyc 1 · Moto 4 | 06–08 |
 | WHEN | Month chart: focus line + grey dashed context lines | Ped 4 · Cyc 4 | 06, 07 |
 | MT | Motorcyclist trend: admissions vs per 100,000 (2012 = 100) | Moto 1 | 08 |
 | SS | Stat strips (3 numbers per chapter) | each chapter | 05–08 |
@@ -38,9 +38,9 @@ Charts (codes used below):
 | H12 | Provide multiple levels of detail | Overview (hook, stat strip, take-away) → chart → tooltip → data table; map: overview → ranking → several states in the line chart | S, SS, MAP, all tooltips |
 | H13 | Integrate text wherever relevant | Each chart title says what it shows and its take-away line gives the answer; annotations on the chart (COVID, NSW 2017, 2012→2019 change); "In 2019, before COVID" under the hook; every growth claim gives both numbers | all |
 
-## 2. Story and wording rules (v3 decisions)
+## 2. Story and wording rules (v3 decisions + v4 fixes)
 
-These come from the decision log and Cường's reply. Check every label, take-away, tooltip, `<desc>` and data table.
+These come from the decision log, Cường's reply and his review of wireframe v3. Check every label, take-away, tooltip, `<desc>` and data table.
 
 | Check | Where | Pass? | Notes |
 |---|---|---|---|
@@ -48,10 +48,12 @@ These come from the decision log and Cường's reply. Check every label, take-a
 | Every growth claim gives **both** the count change and the per 100,000 change (e.g. motorcyclists +15.5 % / +3.6 %) | P, MT, SS, R | ☐ |  |
 | Trends compare 2012 with 2019; 2020–21 shaded as COVID | P, MT, MAP line chart | ☐ |  |
 | Hook says "Every 28 minutes" and "In 2019, before COVID"; icon key "1 icon ≈ 1 hospitalisation per day" is on the chart | S | ☐ |  |
-| Pedestrian length of stay is **9.2 days**, age 75+ **16.0 days**, everywhere (site, Design Book, KNIME) | SS, AGE, R | ☐ |  |
+| Length of stay counts the bed days of patients who died (KNIME: Bed days / Hospitalisations): pedestrians **9.2**, age 75+ **16.0**, cyclists **3.0**, motorcyclists **5.5** days, everywhere (site, Design Book, KNIME) | SS, AGE, R | ☐ |  |
 | "collided with", never "hit by" | HOW, tooltips | ☐ |  |
 | Every "Why might this be?" and "What can be done" sentence has an in-text citation that links to the References page; none is a guess | each chapter | ☐ |  |
-| Each chapter shows only the charts in the chart matrix, in its order (Ped: Where → Who → How → When; Cyc: How → Who → Where → When; Moto: Trend → Who → Where) | chapters | ☐ |  |
+| Each chapter shows only the charts in the chart matrix, in its order (Ped: Where → Who → How → When; Cyc: How → Who → Where → When; Moto: Trend → Who → Where → How, **no When**) | chapters | ☐ |  |
+| Age claims say which measure: motorcyclists aged 17–25 have the highest **rate**, but 40–64 has the most admissions; never "young riders are hurt most often" | Moto h2, AGE | ☐ |  |
+| The map source names the file actually used: rowanhogan/australian-states (GitHub), from ABS ASGS 2011, not ASGS 2021 | MAP note, References | ☐ |  |
 | Death rates that include 2021 are not shown until the 2021 deaths (0 in `group_year`) are checked against BITRE | SS, tooltips, tables | ☐ |  |
 
 ## 3. Accessibility checks

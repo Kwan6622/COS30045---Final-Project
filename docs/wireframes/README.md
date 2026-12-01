@@ -4,7 +4,8 @@ Every wireframe of the project, in one place (design evidence for Design Book §
 
 | Folder | What it is | Open |
 |---|---|---|
-| `web_proto_v3/` | **Current.** 14 pages after the teacher's feedback, as agreed with Cường: one chapter per road user (pedestrians, cyclists, motorcyclists), counts + per 100,000, map multi-select, source rule, palette + numbers sheet. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
+| `web_proto_v4/` | **Current.** v3 + Cường's 4 fixes (1/12/2026): length of stay from the KNIME export with deaths included (9.2 / 16.0 / 3.0 / 5.5), motorcyclist h2 says "highest rate", true map source, motorcyclist How (41% no collision) instead of When. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
+| `web_proto_v3/` | Previous version. 14 pages after the teacher's feedback, as agreed with Cường: one chapter per road user (pedestrians, cyclists, motorcyclists), counts + per 100,000, map multi-select, source rule, palette + numbers sheet. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
 | `web_proto_v2/` | Previous version. 14 pages: story page desktop + phone, every chart (Chapter 4 = pages 09 + 09b), the accessibility layer, and the separate **References page** (page 13). | `index.html` (gallery: filter, download SVG / PNG 2×, copy SVG), `wireframes.drawio` (editable), `svg/*.svg` |
 | `web_proto_v1/` | Archive of the first prototype's 11 wireframes (before the review feedback). | `wireframes.drawio`, `svg/*.svg` |
 | `antigravity/` | The team's interaction wireframe made in Antigravity (documents v1; its colours are not palette v2). | `wireframes.html` |
@@ -14,12 +15,20 @@ Every wireframe of the project, in one place (design evidence for Design Book §
 From the repository root:
 
 ```bash
+python docs/wireframes/web_proto_v4/build_wireframes.py   # reads web_proto_v4/data/ (v3 CSVs + bed/los re-exported from KNIME)
 python docs/wireframes/web_proto_v3/build_wireframes.py   # reads web_proto_v3/data/ (copy of the v3 CSVs)
 python docs/wireframes/web_proto_v2/build_wireframes.py   # needs web_proto_v2/data/ at the repo root
 python docs/wireframes/web_proto_v1/build_wireframes.py
 ```
 
 Each script reads its prototype's CSVs (`web_proto_vN/data/`), so the numbers in the sketches match the site.
+
+## What changed in v4 (Cường's review of v3, 1/12/2026)
+
+1. **Length of stay includes patients who died** (pages 05, 06, 07, 08, 11, 12, 14). `web_proto_v4/data/age.csv` and `severity.csv` now take `bed` / `los` from the KNIME workbook (`DataWerk_COS30045_Workflow.knwf`, AIHW raw sheet): `los = Bed days / Hospitalisations`, 2011-2021, where AIHW "Bed days" already counts the bed days of patients who died. The old CSVs subtracted them (`Died_bed_days`), giving 9.10 / 15.76 / 2.94 / 5.44. New: pedestrians **9.2**, age 75+ **16.0**, cyclists **3.0**, motorcyclists **5.5**, car occupants 4.7. These match KNIME's `los_by_road_user.csv`. The builder now reads LOS from the data and checks it (no more hardcoded `TEAM_LOS`).
+2. **08 motorcyclist h2:** "riders aged 17-25 have the highest rate". By count, 40-64 is the largest group (33,479); 17-25 is highest only per 100,000 (71.6).
+3. **09 map source:** the line now names the file we really use: GitHub `rowanhogan/australian-states`, derived from ABS ASGS 2011 states, generalised. The `metadata` in `web_proto_v4/data/states.geojson` is corrected too. Swap to ABS ASGS 2021 STE only if that file is downloaded.
+4. **Motorcyclists get How, lose When** (pages 01, 05, 08, 11, 14): chapter order Trend → Who → Where → How. "41% no collision" is shown like the cyclists' 44% (26% collided with a car). The April (+10%) month chart is dropped, and the optional dashed slot is gone.
 
 ## What changed in v3 (teacher's feedback + Cường's reply, 1/12/2026)
 

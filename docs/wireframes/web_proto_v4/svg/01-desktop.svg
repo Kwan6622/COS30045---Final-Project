@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>01 Overview - desktop</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">Overview v4: one chapter per road user (teacher's feedback)</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">Start (hook) → The problem (trend) → Pedestrians → Cyclists → Motorcyclists → Summary + roles; References is its own page.</tspan></text>
+<rect x="20.0" y="70.0" width="680.0" height="44.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="16" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="32.0" y="96.9">Outside the Car</tspan></text>
+<polyline points="118.0,103.0 152.0,103.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="185.0" y="78.0" width="280.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="middle"><tspan x="325.0" y="95.2">★  Problem  ● Ped  ■ Cyc  ▲ Moto  Summary</tspan></text>
+<rect x="472.0" y="80.0" width="84.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="514.0" y="95.2">References ↗</tspan></text>
+<rect x="562.0" y="80.0" width="50.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="587.0" y="95.2">Dark</tspan></text>
+<rect x="618.0" y="80.0" width="76.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="656.0" y="95.2">Vision ▾</tspan></text>
+<polyline points="20.0,118.0 250.0,118.0" fill="none" stroke="#F2B705" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="180.0" cy="74.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="180.0" y="77.4">1</tspan></text>
+<rect x="30.0" y="126.0" width="610.0" height="56.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="142.5">Start - "Every 28 minutes" hook, icon chart (51 icons, 2019) + table</tspan></text>
+<rect x="30.0" y="188.0" width="610.0" height="62.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="204.5">The problem - pinned trend: counts | per 100,000 | change; 6 message cards</tspan></text>
+<rect x="30.0" y="256.0" width="610.0" height="74.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="272.5">Pedestrians - intro, stat strip, Where (map) → Who (age) → How (collided) → When (month)</tspan></text>
+<rect x="30.0" y="336.0" width="610.0" height="56.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="352.5">Cyclists - same anatomy, own order: How → Who → Where → When</tspan></text>
+<rect x="30.0" y="398.0" width="610.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="414.5">Motorcyclists - Counts vs per 100,000 → Who → Where → How (41% no collision)</tspan></text>
+<rect x="30.0" y="456.0" width="610.0" height="52.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="38.0" y="472.5">Summary - one finding per road user, role picker, closing line, References →</tspan></text>
+<circle cx="50.0" cy="159.5" r="2.75" fill="#1F2328" stroke="#1F2328" stroke-width="0.5"/>
+<circle cx="47.8" cy="155.0" r="1.0" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="49.5" cy="154.2" r="0.9" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="51.2" cy="154.5" r="0.8" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="52.8" cy="155.5" r="0.65" fill="#1F2328" stroke="#1F2328" stroke-width="0.3"/>
+<circle cx="62.8" cy="160.0" r="2.25" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<circle cx="69.2" cy="160.0" r="2.25" fill="none" stroke="#7A7A7A" stroke-width="1.6"/>
+<polyline points="62.8,160.0 65.0,156.0 68.2,156.0 69.2,160.0" fill="none" stroke="#7A7A7A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="86.8,160.5 86.5,158.8 85.8,157.3 84.8,156.1 83.5,155.3 82.0,155.0 80.5,155.3 79.2,156.1 78.2,157.3 77.5,158.8 77.2,160.5" fill="#4A4A4A" stroke="#4A4A4A" stroke-width="0.5" stroke-linejoin="round"/>
+<rect x="82.5" y="156.5" width="4.0" height="2.0" rx="1" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="102.0" y="161.9">× 7 / 20 / 24 a day</tspan></text>
+<circle cx="620.0" cy="138.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="620.0" y="141.4">2</tspan></text>
+<rect x="40.0" y="210.0" width="360.0" height="34.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="220.0" y="230.1">chart stays pinned</tspan></text>
+<rect x="410.0" y="210.0" width="220.0" height="15.0" rx="4" fill="#FFFFFF" stroke="#F2B705" stroke-width="2"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="520.0" y="220.2">active message</tspan></text>
+<rect x="410.0" y="229.0" width="220.0" height="15.0" rx="4" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="9" fill="#7A7A7A" text-anchor="middle"><tspan x="520.0" y="239.2">next message</tspan></text>
+<circle cx="620.0" cy="200.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="620.0" y="203.4">3</tspan></text>
+<rect x="44.0" y="292.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="100.0" y="305.9">1 Where</tspan></text>
+<rect x="164.0" y="292.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="220.0" y="305.9">2 Who</tspan></text>
+<rect x="284.0" y="292.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="340.0" y="305.9">3 How</tspan></text>
+<rect x="404.0" y="292.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="460.0" y="305.9">4 When</tspan></text>
+<rect x="532.0" y="292.0" width="100.0" height="22.0" rx="4" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="582.0" y="305.9">Why? + Action</tspan></text>
+<rect x="44.0" y="360.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="100.0" y="373.9">1 How</tspan></text>
+<rect x="164.0" y="360.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="220.0" y="373.9">2 Who</tspan></text>
+<rect x="284.0" y="360.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="340.0" y="373.9">3 Where</tspan></text>
+<rect x="404.0" y="360.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="460.0" y="373.9">4 When</tspan></text>
+<rect x="532.0" y="360.0" width="100.0" height="22.0" rx="4" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="582.0" y="373.9">Why? + Action</tspan></text>
+<rect x="44.0" y="422.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="100.0" y="435.9">1 Trend</tspan></text>
+<rect x="164.0" y="422.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="220.0" y="435.9">2 Who</tspan></text>
+<rect x="284.0" y="422.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="340.0" y="435.9">3 Where</tspan></text>
+<rect x="404.0" y="422.0" width="112.0" height="22.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="460.0" y="435.9">4 How</tspan></text>
+<rect x="532.0" y="422.0" width="100.0" height="22.0" rx="4" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="582.0" y="435.9">Why? + Action</tspan></text>
+<circle cx="620.0" cy="268.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="620.0" y="271.4">4</tspan></text>
+<circle cx="620.0" cy="410.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="620.0" y="413.4">5</tspan></text>
+<rect x="40.0" y="482.0" width="178.0" height="20.0" rx="10" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="129.0" y="494.9">References and data notes →</tspan></text>
+<rect x="226.0" y="482.0" width="120.0" height="20.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="286.0" y="494.9">Back to the start ↑</tspan></text>
+<rect x="654.0" y="300.0" width="38.0" height="80.0" rx="19" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="673.0" cy="322.0" r="13" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1.5"/>
+<text font-size="13" fill="#1F2328" text-anchor="middle"><tspan x="673.0" y="326.0">↑</tspan></text>
+<circle cx="673.0" cy="358.0" r="13" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="13" fill="#1F2328" text-anchor="middle"><tspan x="673.0" y="362.0">↓</tspan></text>
+<circle cx="650.0" cy="390.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="650.0" y="393.4">6</tspan></text>
+<rect x="20.0" y="556.0" width="680.0" height="88.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="32.0" y="573.0">Outside the Car</tspan></text>
+<polyline points="102.0,577.0 128.0,577.0" fill="none" stroke="#F2B705" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="32.0" y="589.6">Interactive data story:</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="32.0" y="603.6">people outside a car</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="32.0" y="617.6">hospitalised, 2011-2021</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="197.0" y="572.7">TEAM DATAWERK</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="197.0" y="589.6">Nguyễn Duy Quang · @Kwan6622</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="197.0" y="603.6">Hồ Cao Cường · @cuongidol26</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="362.0" y="572.7">PROJECT</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="362.0" y="589.6">COS30045 Data Visualisation</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="362.0" y="603.6">Final design project, 2026</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="362.0" y="617.6">Swinburne Univ. of Tech. (Vietnam)</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="527.0" y="572.7">LINKS</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="527.0" y="589.6">GitHub repository ↗</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="527.0" y="603.6">References and data notes</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="527.0" y="617.6">Data: BITRE, ABS</tspan></text>
+<polyline points="30.0,626.0 690.0,626.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start"><tspan x="32.0" y="636.6">web_proto_v3 (prototype) · D3.js v7 + Scrollama · GenAI use in GENAI_LOG.md</tspan></text>
+<circle cx="692.0" cy="558.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="692.0" y="561.4">7</tspan></text>
+<rect x="730.0" y="70.0" width="290.0" height="424.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="91.7">Notes  (v4 = new in this version)</tspan></text>
+<circle cx="752.0" cy="116.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="119.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="119.5">v3 stepper = the new chapters:</tspan><tspan x="772.0" y="133.7">Problem, one per road user (with</tspan><tspan x="772.0" y="147.8">their shape), Summary</tspan></text>
+<circle cx="752.0" cy="174.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="177.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="177.5">v3 Start: "Every 28 minutes" +</tspan><tspan x="772.0" y="191.7">icons per road user (page 03)</tspan></text>
+<circle cx="752.0" cy="216.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="219.4">3</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="219.5">v3 The problem: counts AND per</tspan><tspan x="772.0" y="233.7">100,000 for every growth claim</tspan><tspan x="772.0" y="247.8">(page 04)</tspan></text>
+<circle cx="752.0" cy="274.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="277.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="277.5">v3 one chapter per road user; each</tspan><tspan x="772.0" y="291.7">uses only the charts that tell its</tspan><tspan x="772.0" y="305.9">own finding, in its own order</tspan><tspan x="772.0" y="320.0">(page 05 = the matrix)</tspan></text>
+<circle cx="752.0" cy="348.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="351.4">5</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="351.5">v4 Motorcyclists: Trend → Who →</tspan><tspan x="772.0" y="365.7">Where → How (41% no collision);</tspan><tspan x="772.0" y="379.9">When (April) dropped</tspan></text>
+<circle cx="752.0" cy="406.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="409.4">6</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="409.5">Arrows: next / previous part; v3</tspan><tspan x="772.0" y="423.7">← → also work after a mouse click</tspan><tspan x="772.0" y="437.9">on a chart</tspan></text>
+<circle cx="752.0" cy="464.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="467.4">7</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="467.5">Footer: team, members, unit,</tspan><tspan x="772.0" y="481.7">GitHub, data (unchanged)</tspan></text>
+<rect x="730.0" y="520.0" width="290.0" height="150.0" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="536.4">State keys per chapter (main.js)</tspan></text>
+<rect x="744.0" y="548.0" width="264.0" height="19.0" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="876.0" y="560.4">trendMode, trendFocus</tspan></text>
+<rect x="744.0" y="571.0" width="264.0" height="19.0" rx="5" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="876.0" y="583.4">map_&lt;key&gt;_view, map_&lt;key&gt;_sel [≤4]</tspan></text>
+<rect x="744.0" y="594.0" width="264.0" height="19.0" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="876.0" y="606.4">ageMeasure_&lt;key&gt;</tspan></text>
+<rect x="744.0" y="617.0" width="264.0" height="19.0" rx="5" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="876.0" y="629.4">role, iconsPlayed</tspan></text>
+<rect x="744.0" y="640.0" width="264.0" height="19.0" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="middle"><tspan x="876.0" y="652.4">&lt;key&gt; = ped | cyc | moto</tspan></text>
+</svg>
