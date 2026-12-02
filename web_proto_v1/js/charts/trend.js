@@ -69,6 +69,7 @@ function summary(key) {
 
 function draw(state) {
   const P = palette(state.theme, state.cvd);
+  const byValue = (yr) => [...GROUPS].sort((a, b) => at(b, yr)[state.trendMode] - at(a, yr)[state.trendMode]);
   const GROUP_COLOR = P.group;
   const key = state.trendMode;
   const m = MODES[key];
@@ -103,7 +104,7 @@ function draw(state) {
   const step = x(2012) - x(2011);
   const stops = g.append("g").selectAll(".year-stop").data(YEARS).join("g").attr("class", "year-stop month-stop")
     .attr("role", "img")
-    .attr("aria-label", (yr) => `${yr}${yr >= 2020 ? " (COVID)" : ""}: ${GROUPS.map((grp) => `${SHORT[grp]} ${m.f(at(grp, yr)[key])}`).join(", ")}`);
+    .attr("aria-label", (yr) => `${yr}${yr >= 2020 ? " (COVID)" : ""}: ${byValue(yr).map((grp) => `${SHORT[grp]} ${m.f(at(grp, yr)[key])}`).join(", ")}`);
   stops.append("rect").attr("x", (yr) => x(yr) - step / 2).attr("width", step).attr("height", height).attr("rx", 4);
 
   const dim = (grp) => (focus && grp !== focus ? 0.18 : 1);
@@ -153,9 +154,12 @@ function draw(state) {
 
   // Crosshair: one hover (or one keyboard stop) shows every group for that year
   const hover = g.append("line").attr("aria-hidden", "true").attr("y1", 0).attr("y2", height).attr("stroke", P.muted).attr("opacity", 0);
-  const yearTip = (yr) => GROUPS.map((grp) => {
+  // v5: rows sorted by value (= the order of the lines from top to bottom),
+  // each starting with the road user's symbol in its colour
+  const yearTip = (yr) => byValue(yr).map((grp) => {
     const r = at(grp, yr);
-    return [`${GROUP_GLYPH[grp]} ${SHORT[grp]}`, key === "index" ? `${fmt(r.hosp)} (${Math.round(r.index)})` : m.f(r[key])];
+    return [`<span aria-hidden="true" style="color:${GROUP_COLOR[grp]}">${GROUP_GLYPH[grp]}</span> ${SHORT[grp]}`,
+      key === "index" ? `${Math.round(r.index)} (${fmt(r.hosp)})` : m.f(r[key])];
   });
   const showYear = (yr, ev) => {
     hover.attr("x1", x(yr)).attr("x2", x(yr)).attr("opacity", 1);

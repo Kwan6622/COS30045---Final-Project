@@ -381,3 +381,5 @@ kbd { font: 600 12px Inter, sans-serif; border: 1px solid var(--border); border-
 .map-block > .chart-note { margin-top: 10px; }
 .roles-h { font-size: 1.3rem; margin: 40px 0 4px; }
 .summary-card .kicker { font-size: 12px; }
+.insight .actions { font-size: 15px; margin: 0; }
+.insight .actions li { margin-bottom: 6px; }

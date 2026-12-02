@@ -21,7 +21,7 @@ import { announce, describeSvg, dataTable, roving, hasFocus, tipPoint } from "..
 
 const MONTH_NAMES = ["January", "February", "March", "April", "May", "June", "July",
   "August", "September", "October", "November", "December"];
-const vs = d3.format("+.0%");
+const vs = (v) => d3.format("+.1%")(v).replace("-", "−");
 const peak = (rows) => rows.reduce((a, b) => (b.index > a.index ? b : a));
 const low = (rows) => rows.reduce((a, b) => (b.index < a.index ? b : a));
 
@@ -45,14 +45,16 @@ export function create({ group }) {
     draw(palette(state.theme, state.cvd));
   }
 
-  /** Peak (two months within 1 point are named together) and lowest month, in words. */
+  /** Peak (a neighbouring month within 1 point is named too) and lowest month, in words. */
   function summary() {
     const p = peak(mine), lo = low(mine);
     const next = [...mine].sort((a, b) => b.index - a.index)[1];
-    const when = p.index - next.index < 0.01 && Math.abs(p.month - next.month) === 1
-      ? `${MONTH_NAMES[Math.min(p.month, next.month) - 1]}–${MONTH_NAMES[Math.max(p.month, next.month) - 1]}`
-      : MONTH_NAMES[p.month - 1];
-    return `${SHORT[group]} peak in ${when} (${vs(p.index - 1)} vs an average month) and are lowest in ${MONTH_NAMES[lo.month - 1]} (${vs(lo.index - 1)}).`;
+    const two = p.index - next.index < 0.01 && Math.abs(p.month - next.month) === 1;
+    const [m1, m2] = [p, next].sort((a, b) => a.month - b.month);
+    const when = two
+      ? `${MONTH_NAMES[m1.month - 1]} (${vs(m1.index - 1)}) and ${MONTH_NAMES[m2.month - 1]} (${vs(m2.index - 1)})`
+      : `${MONTH_NAMES[p.month - 1]} (${vs(p.index - 1)})`;
+    return `${SHORT[group]} peak in ${when} vs an average month, and are lowest in ${MONTH_NAMES[lo.month - 1]} (${vs(lo.index - 1)}).`;
   }
 
   function draw(P) {
