@@ -8,7 +8,10 @@
 
 export const fmt = d3.format(",");
 export const fmt1 = d3.format(",.1f");
-export const pct = d3.format(".0%");
+/** v5 number rule: percentages and days to 1 decimal in the text (44.3%, 9.2 days). */
+export const pct = d3.format(".1%");
+/** Whole percentages, only for axis ticks. */
+export const pct0 = d3.format(".0%");
 
 /* ---------------- Tooltip (single shared element) ---------------- */
 const tip = document.getElementById("tooltip");

@@ -84,7 +84,7 @@ function buildRoles(data) {
       stats: [
         [pct(cpShare(data, "Pedestrian", "Car, pick-up truck or van")), "of injured pedestrians collided with a car, pick-up truck or van"],
         [`${fmt1(ped.los)} days`, `average hospital stay for a pedestrian, vs ${fmt1(car.los)} for someone in a car`],
-        [`+${pct(seasonIndex(data, "Pedestrian", 6) - 1)}`, "more pedestrian hospitalisations in June than in an average month"],
+        [pct(seasonIndex(data, "Pedestrian", 6) - 1), "more pedestrian hospitalisations in June than in an average month"],
       ],
       actions: [
         ["System", "Speed limits of 30–40 km/h where many people walk: a pedestrian's risk of death is about 5% at 30 km/h and 50% at 59 km/h.", "hussain"],
@@ -97,7 +97,7 @@ function buildRoles(data) {
       title: "On foot, your body takes the whole impact",
       stats: [
         [`${fmt1(old.los)} days`, "average hospital stay for a pedestrian aged 75 or over"],
-        [`1 in ${Math.round(1 / old.died_rate)}`, "pedestrians aged 75+ admitted to hospital die within 30 days"],
+        [`1 in ${Math.round(1 / old.died_rate)}`, "pedestrians aged 75+ admitted to hospital die within 30 days (2011 to mid-2020)"],
         [pct(ped.share_bed), `of all road-crash hospital days, from ${pct(ped.share_hosp)} of hospitalisations`],
       ],
       actions: [
@@ -112,7 +112,7 @@ function buildRoles(data) {
       stats: [
         [pct(cpShare(data, "Pedal cyclist", "No collision (e.g. fall)")), "of injured cyclists had no collision, such as a fall"],
         [pct(cpShare(data, "Pedal cyclist", "Car, pick-up truck or van")), "collided with a car, pick-up truck or van"],
-        [`+${pct(seasonIndex(data, "Pedal cyclist", 3) - 1)}`, "more cyclist hospitalisations in March than in an average month"],
+        [pct(seasonIndex(data, "Pedal cyclist", 3) - 1), "more cyclist hospitalisations in March than in an average month"],
       ],
       actions: [
         ["System", "Cycling lanes and traffic calming reduce injuries for people riding.", "who"],
@@ -137,7 +137,7 @@ function buildRoles(data) {
       icon: "🏛️", name: "I make decisions", sub: "council, state, federal",
       title: "Where the data says to act first",
       stats: [
-        [pct(ped.died_rate), `of pedestrian hospitalisations end in death within 30 days (car occupants ${d3.format(".1%")(car.died_rate)})`],
+        [pct(ped.died_rate), `of pedestrian hospitalisations end in death within 30 days (car occupants ${d3.format(".1%")(car.died_rate)}; 2011 to mid-2020)`],
         [`${minutes} min`, "between two hospitalisations of someone walking, cycling or riding a motorbike (2019)"],
         [pct(cpShare(data, "Pedal cyclist", "No collision (e.g. fall)")), "of cyclist injuries involve no other vehicle: a road-design issue"],
       ],

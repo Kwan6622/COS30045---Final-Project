@@ -10,8 +10,14 @@
 export const SOURCES = {
   // ---------- Data ----------
   bitre: {
-    short: "BITRE, 2023", group: "Data",
-    apa: "Bureau of Infrastructure and Transport Research Economics. (2023). <em>Hospitalised injury</em> [Data set]. Australian Government.",
+    short: "BITRE, 2023a", group: "Data",
+    apa: "Bureau of Infrastructure and Transport Research Economics. (2023a). <em>Hospitalised injury</em> [Data set]. Australian Government.",
+    url: "https://www.bitre.gov.au/publications/ongoing/hospitalised-injury",
+  },
+  bitreDict: {
+    // TODO(team): confirm the data dictionary's exact title and URL (v5 claims list: "check URL").
+    short: "BITRE, 2023b", group: "Data",
+    apa: "Bureau of Infrastructure and Transport Research Economics. (2023b). <em>Hospitalised injury: Data dictionary</em>. Australian Government.",
     url: "https://www.bitre.gov.au/publications/ongoing/hospitalised-injury",
   },
   abs: {
@@ -30,6 +36,17 @@ export const SOURCES = {
     url: "https://www.abs.gov.au/ausstats/abs@.nsf/mf/1270.0.55.001",
   },
   // ---------- Evidence for actions ----------
+  // v5: checked by the team on 2/12 (Mantilla & Burtt pp. 8, 9, 14; Burtt et al. p. 5)
+  mantilla: {
+    short: "Mantilla & Burtt, 2016", group: "Evidence for actions",
+    apa: "Mantilla, J., &amp; Burtt, D. (2016). <em>Safe road design for older pedestrians</em> (Version 1.1). Victoria Walks.",
+    url: "https://www.victoriawalks.org.au/Assets/Files/Final_SRDOP_V1.1_low_res.pdf",
+  },
+  burtt: {
+    short: "Burtt et al., 2025", group: "Evidence for actions",
+    apa: "Burtt, D., Eady, J., Glenn, E., Rossiter, B., &amp; Oulton, G. (2025). <em>Safer speeds on local streets: Evidence summary</em>. Victoria Walks.",
+    url: "https://www.victoriawalks.org.au/Assets/Files/3.%20Vic%20Walks%20Safer%20Speed%20Evidence.pdf",
+  },
   who: {
     short: "WHO, 2026", group: "Evidence for actions",
     apa: "World Health Organization. (2026, July 20). <em>Road traffic injuries</em> [Fact sheet].",

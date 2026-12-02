@@ -28,7 +28,7 @@ import { announce, describeSvg, dataTable, roving, hasFocus, tipPoint } from "..
 
 const MEASURES = {
   los: { label: "Average days in hospital", unit: "days", f: (v) => `${fmt1(v)} d`, words: (v) => `${fmt1(v)} days` },
-  died_rate: { label: "Died within 30 days", unit: "", f: d3.format(".1%"), words: d3.format(".1%") },
+  died_rate: { label: "Died within 30 days (Jan 2011–Jun 2020)", unit: "", f: d3.format(".1%"), words: d3.format(".1%") },
   rate: { label: "Hospitalisations per 100,000 people per year", unit: "", f: fmt1, words: (v) => `${fmt1(v)} per 100,000` },
 };
 const exact = (d) => d.exact_pop === true || d.exact_pop === "True";

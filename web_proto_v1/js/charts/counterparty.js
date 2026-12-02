@@ -30,14 +30,16 @@
  */
 /* global d3 */
 import { FOCUS, SHORT, palette } from "../constants.js";
-import { createSvg, showTooltip, hideTooltip, fmt, pct } from "../utils.js";
+import { createSvg, showTooltip, hideTooltip, fmt, pct, pct0 } from "../utils.js";
 import { announce, describeSvg, dataTable, roving, hasFocus, tipPoint } from "../a11y.js";
 
 const CAR = "Car, pick-up truck or van", OTHER_VEH = "Other vehicle (truck, bus or motorcycle)";
 const NOCOL = "No collision (e.g. fall)";
 const MERGED = ["Heavy vehicle or bus", "Motorcycle"];
 const CATS = [CAR, OTHER_VEH, "Fixed object", NOCOL, "Other"];
-const SHORT_CAT = { [CAR]: "Car", [OTHER_VEH]: "Other vehicle", "Fixed object": "Fixed object", [NOCOL]: "No collision", Other: "Other" };
+const SHORT_CAT = { [CAR]: "Car", [OTHER_VEH]: "Other vehicle", "Fixed object": "Fixed object", [NOCOL]: "No collision", Other: "Other or not recorded" };
+/** v5 (feedback 4.4): "Other" is mostly "not recorded" in the source data, so say so. */
+const NAME = (c) => (c === "Other" ? "Other or not recorded" : c);
 const GREY = { [CAR]: 0, [OTHER_VEH]: 3, "Fixed object": 4, [NOCOL]: 1, Other: 5 };   // index into P.cat
 const PATTERN = { [CAR]: "dots", [NOCOL]: "stripes" };
 const p1 = d3.format(".1%");
@@ -55,6 +57,8 @@ const tipRows = (d) => [
   ["Hospitalisations", fmt(d.hosp)], ["Share", p1(d.share)],
   ...(d.parts ? d.parts.map((p) => [`↳ ${p.cat}`, `${p1(p.share)} (${fmt(p.hosp)})`]) : []),
 ];
+
+const largestOf = (segs) => [...segs].sort((a, b) => b.share - a.share)[0];
 
 export function create({ group }) {
   let fig, host, legend, takeaway, groups, last = "", focusIdx = 0;
@@ -89,7 +93,7 @@ export function create({ group }) {
 
   function summary() {
     const segs = groups[0].segs;
-    const top = [...segs].sort((a, b) => b.share - a.share)[0];
+    const top = largestOf(segs);
     const car = segs.find((s) => s.cat === CAR);
     if (top.cat === CAR) return `${pct(car.share)} collided with a car, pick-up truck or van.`;
     if (top.cat === NOCOL) return `${pct(top.share)} had no collision at all (e.g. a fall); ${pct(car ? car.share : 0)} collided with a car, pick-up truck or van.`;
@@ -100,8 +104,9 @@ export function create({ group }) {
     const refocus = hasFocus(host);
     const sum = summary();
     if (takeaway) takeaway.textContent = sum;
-    legend.innerHTML = CATS.map((c) => `<span class="legend-item"><span class="swatch" style="${swatchCss(P, c)}"></span>${c}</span>`).join("");
+    legend.innerHTML = CATS.map((c) => `<span class="legend-item"><span class="swatch" style="${swatchCss(P, c)}"></span>${NAME(c)}</span>`).join("");
 
+    const largest = largestOf(groups[0].segs);
     const margin = { top: 34, right: 8, bottom: 28, left: 104 };
     const { svg, g, width, height } = createSvg(host, { height: 230, margin });
     const x = d3.scaleLinear().range([0, width]);
@@ -119,7 +124,7 @@ export function create({ group }) {
     str.append("rect").attr("width", 6).attr("height", 6).attr("fill", P.cat[GREY[NOCOL]]);
     str.append("rect").attr("width", 1.5).attr("height", 6).attr("fill", ink(P, NOCOL)).attr("opacity", 0.45);
 
-    g.append("g").attr("class", "axis").attr("transform", `translate(0,${height})`).call(d3.axisBottom(x).ticks(5).tickFormat(pct));
+    g.append("g").attr("class", "axis").attr("transform", `translate(0,${height})`).call(d3.axisBottom(x).ticks(5).tickFormat(pct0));
 
     const bars = g.selectAll(".cp").data(groups).join("g").attr("class", "cp").attr("transform", (d, i) => `translate(0,${yOf(d, i)})`);
     bars.append("text").attr("class", (d) => (d.main ? "direct-label" : "value-label")).attr("aria-hidden", "true")
@@ -130,17 +135,19 @@ export function create({ group }) {
     const highlight = (d) => seg.attr("opacity", (s) => (!d ? (s.main ? 1 : 0.45) : s.cat === d.cat ? 1 : 0.18));
     seg.append("rect").attr("class", "part")
       .attr("x", (d) => x(d.x0)).attr("width", (d) => Math.max(0, x(d.share) - 1)).attr("height", (d) => (d.main ? mainH : thinH))
-      .attr("fill", (d) => fill(P, d.cat, id));
+      .attr("fill", (d) => fill(P, d.cat, id))
+      // v5 (feedback 4.5): ink border on the largest part of the main bar, the one the take-away names
+      .attr("stroke", (d) => (d === largest ? P.ink : null)).attr("stroke-width", (d) => (d === largest ? 2 : null));
     // Transparent hover / focus area at least 24 px wide, so a thin part can still be reached
     seg.filter((d) => d.main).append("rect").attr("class", "hit")
       .attr("x", (d) => x(d.x0) + x(d.share) / 2 - Math.max(24, x(d.share)) / 2).attr("width", (d) => Math.max(24, x(d.share)))
       .attr("y", (d) => (x(d.share) < 24 ? -26 : 0)).attr("height", (d) => mainH + (x(d.share) < 24 ? 26 : 0))
       .attr("fill", "transparent");
-    seg.on("pointermove", (event, d) => { highlight(d); showTooltip(event, `${SHORT[d.group]}: ${d.cat}`, tipRows(d)); })
+    seg.on("pointermove", (event, d) => { highlight(d); showTooltip(event, `${SHORT[d.group]}: ${NAME(d.cat)}`, tipRows(d)); })
       .on("pointerleave", () => { highlight(null); hideTooltip(); });
 
     const mainSeg = seg.filter((d) => d.main);
-    mainSeg.attr("role", "img").attr("aria-label", (d) => `${SHORT[d.group]}: ${d.cat}, ${p1(d.share)} (${fmt(d.hosp)} hospitalisations)`);
+    mainSeg.attr("role", "img").attr("aria-label", (d) => `${SHORT[d.group]}: ${NAME(d.cat)}, ${p1(d.share)} (${fmt(d.hosp)} hospitalisations)`);
     // Labels inside the main bar for every part ≥ 5% (with its name when it fits)
     mainSeg.filter((d) => d.share >= 0.05 && x(d.share) >= 34).append("text").attr("aria-hidden", "true")
       .attr("x", (d) => x(d.x0) + 8).attr("y", mainH / 2).attr("dy", "0.35em")
@@ -163,7 +170,7 @@ export function create({ group }) {
       onMove: (i) => { focusIdx = i; },
       onFocus: (d, node) => {
         highlight(d);
-        showTooltip(tipPoint(node.querySelector(".part")), `${SHORT[d.group]}: ${d.cat}`, tipRows(d));
+        showTooltip(tipPoint(node.querySelector(".part")), `${SHORT[d.group]}: ${NAME(d.cat)}`, tipRows(d));
         announce(node.getAttribute("aria-label"));
       },
     });
@@ -172,7 +179,7 @@ export function create({ group }) {
 
     // Table: the original categories (merged ones as "of which" rows), all three road users
     const rows = groups.flatMap((gr) => gr.segs.flatMap((s) => [
-      { name: `${SHORT[gr.group]}: ${s.cat}`, hosp: s.hosp, share: s.share },
+      { name: `${SHORT[gr.group]}: ${NAME(s.cat)}`, hosp: s.hosp, share: s.share },
       ...(s.parts || []).map((p) => ({ name: `   ↳ of which ${p.cat}`, hosp: p.hosp, share: p.share })),
     ]));
     dataTable(fig, `What injured ${SHORT[group].toLowerCase()} (and, for comparison, the other two road users) collided with, Australia 2011–2021`, [

@@ -188,7 +188,7 @@ export const INITIAL_STATE = {
   chapter: "s-start",     // set by Scrollama
   width: 0,               // viewport width, so charts redraw on resize
   iconsPlayed: false,     // Start: icons fill in once
-  trendMode: "hosp",      // The problem: "hosp" | "rate" (per 100,000) | "index" (2012 = 100)
+  trendMode: "index",     // The problem: "index" (2012 = 100, v5 default) | "hosp" | "rate" (per 100,000)
   trendFocus: null,       // a group to highlight, set by the scrolly message cards
   ageMeasure_ped: "los", ageMeasure_cyc: "rate", ageMeasure_moto: "rate",   // "los" | "died_rate" | "rate"
   map_ped_view: "map", map_cyc_view: "map", map_moto_view: "map",         // "map" | "bars"

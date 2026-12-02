@@ -30,7 +30,7 @@
  */
 /* global d3 */
 import { STATE_TILES, STATE_NAMES, SHORT, MAX_STATES, palette } from "../constants.js";
-import { createSvg, showTooltip, hideTooltip, emit, fmt, fmt1 } from "../utils.js";
+import { createSvg, showTooltip, hideTooltip, emit, fmt, fmt1, pct } from "../utils.js";
 import { announce, describeSvg, dataTable, roving, hasFocus, tipPoint } from "../a11y.js";
 
 /** Counting changes that break a state's series (References → "About the data"). */
@@ -49,6 +49,7 @@ export function create({ group, key }) {
   let keyState = null;     // the state that has keyboard focus (kept across redraws)
   let geom = {};
   let cur = null;          // the last state object seen by update()
+  let brushRect, dragY0 = 0, barRow = () => ({ y0: 0, y1: 0 });
 
   function init(el, d) {
     root = el;
@@ -125,6 +126,19 @@ export function create({ group, key }) {
       announce(`${STATE_NAMES[code]} added: ${fmt1(d.rate)} per 100,000, rank ${d.rank} of 8; Australia ${fmt1(st.ausRate)}. ${sel.length + 1} of ${MAX_STATES} states chosen.`);
     }
   }
+  /** Drag over the ranking: the states whose rows the drag covers become the
+   *  chosen states (highest first, at most MAX_STATES). */
+  function dragSelect(a, b) {
+    const hit = st.ranked.filter((d) => { const r = barRow(d); return r.y1 > a && r.y0 < b; });
+    if (!hit.length) return;
+    const kept = hit.slice(0, MAX_STATES).map((d) => d.state);
+    emit(root, { [K.sel]: kept, [K.focus]: kept[0] });
+    announce(hit.length > MAX_STATES
+      ? `Up to ${MAX_STATES} states: kept ${kept.join(", ")}.`
+      : `Chosen: ${kept.map((c) => STATE_NAMES[c]).join(", ")}.`);
+    if (hit.length > MAX_STATES) setTimeout(() => { chips.querySelector(".chips-msg").textContent = `Up to ${MAX_STATES} states: kept ${kept.join(", ")}.`; }, 0);
+  }
+
   /** Enter: only this state. */
   function only(code) {
     const d = st.byState.find((s) => s.state === code);
@@ -155,7 +169,10 @@ export function create({ group, key }) {
     const color = d3.scaleQuantize().domain(d3.extent(byState, (d) => d.rate)).range(ramp);
     const onFill = (v) => (ramp.indexOf(color(v)) >= 3 ? "#FFFFFF" : "#1F2328");
     const hi = ranked[0];
-    takeaway.textContent = `Highest for ${who}: ${STATE_NAMES[hi.state]} (${fmt1(hi.rate)} per 100,000), ${(hi.rate / ausRate).toFixed(1)}× the Australian rate (${fmt1(ausRate)}).`;
+    // v5 (feedback 3.2): per person AND by number, because the two answers differ
+    const byCount = [...byState].sort((a, b) => b.hosp - a.hosp);
+    const share = (d) => pct(d.hosp / hosp);
+    takeaway.textContent = `Highest per person: ${STATE_NAMES[hi.state]} (${fmt1(hi.rate)} per 100,000, ${(hi.rate / ausRate).toFixed(1)}× the Australian rate of ${fmt1(ausRate)}). By number, ${byCount[0].state} (${share(byCount[0])}) and ${byCount[1].state} (${share(byCount[1])}) have the most ${group === "Pedal cyclist" ? "cyclist" : group.toLowerCase()} hospitalisations${byCount[0].state === "NSW" && byCount[1].state === "Vic" ? ", because most people live there" : ""}.`;
 
     if (rebuild) {
       built = buildKey;
@@ -183,6 +200,24 @@ export function create({ group, key }) {
       tiles.append("text").attr("class", "code").attr("aria-hidden", "true").attr("font-weight", 700).attr("font-size", 13);
       tiles.append("text").attr("class", "val").attr("aria-hidden", "true").attr("font-size", 12);
       gBars.append("line").attr("class", "aus-line").attr("stroke", P.ink).attr("stroke-dasharray", "4 3");
+      // v5 (feedback 7.1): drag over the ranking to choose a run of states
+      brushRect = svg.append("rect").attr("class", "drag-rect").attr("aria-hidden", "true").attr("pointer-events", "none")
+        .attr("fill", P.accent).attr("fill-opacity", 0.18).attr("stroke", P.ink).attr("stroke-dasharray", "4 3").attr("display", "none");
+      svg.call(d3.drag()
+        .filter((e) => cur[K.view] === "bars" && e.type === "mousedown" && !e.button)
+        .clickDistance(6)          // a small wobble is still a click (add / remove one state)
+        .container(svg.node())
+        .on("start", (e) => { dragY0 = e.y; })
+        .on("drag", (e) => {
+          const [a, b] = [Math.min(dragY0, e.y), Math.max(dragY0, e.y)];
+          brushRect.attr("display", null).attr("x", 4).attr("width", W - 8).attr("y", a).attr("height", b - a);
+        })
+        .on("end", (e) => {
+          brushRect.attr("display", "none");
+          const [a, b] = [Math.min(dragY0, e.y), Math.max(dragY0, e.y)];
+          if (b - a < 6) return;
+          dragSelect(a, b);
+        }));
       gBars.append("text").attr("class", "value-label aus-label").attr("text-anchor", "middle");
       gBars.append("g").attr("class", "axis bars-axis");
     }
@@ -201,6 +236,7 @@ export function create({ group, key }) {
     const rowH = (H - m.top - m.bottom) / 8, barH = rowH * 0.64;
     const xb = d3.scaleLinear().domain([0, d3.max(byState, (d) => d.rate)]).nice().range([0, W - m.left - m.right]);
     const bar = (d) => ({ x: m.left, y: m.top + (d.rank - 1) * rowH + (rowH - barH) / 2, w: Math.max(2, xb(d.rate)), h: barH });
+    barRow = (d) => ({ y0: m.top + (d.rank - 1) * rowH, y1: m.top + d.rank * rowH });
 
     if (view === "bars") {
       tiles.select(".shape").transition(T(340)).attr("opacity", 0);
@@ -246,7 +282,7 @@ export function create({ group, key }) {
     }
 
     backBtn.hidden = view !== "bars";
-    howto.innerHTML = `<strong>How to use:</strong> click ${view === "bars" ? "bars" : "states"} to add or remove them from the trend (up to ${MAX_STATES}). Keyboard: Tab to the ${view === "bars" ? "ranking" : "map"}, arrow keys move, Space adds or removes, Enter shows only that state${view === "bars" ? "; ← Back to map or Esc returns to the map" : ""}.`;
+    howto.innerHTML = `<strong>How to use:</strong> click ${view === "bars" ? "bars (or drag over several bars)" : "states"} to add or remove them from the trend (up to ${MAX_STATES}). Keyboard: Tab to the ${view === "bars" ? "ranking" : "map"}, arrow keys move, Space adds or removes, Enter shows only that state${view === "bars" ? "; ← Back to map or Esc returns to the map" : ""}.`;
 
     describeSvg(svg, view === "bars"
       ? `Ranking of states and territories, ${who} hospitalised per 100,000 people per year, 2011–2021`
