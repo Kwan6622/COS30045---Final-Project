@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>04 The problem - trend line chart</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">The problem: "It is not getting safer" (counts AND per 100,000 people)</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">v5 lede: cyclist and motorcyclist hospitalisations climbed, and pedestrian hospitalisations never really fell.</tspan></text>
+<rect x="20.0" y="70.0" width="470.0" height="440.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="36.0" y="93.0">Road-crash hospitalisations by road user, 2011-2021</tspan></text>
+<rect x="280.8" y="120.0" width="37.2" height="280.0" rx="0" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="299.4" y="114.0">COVID</tspan></text>
+<polyline points="70.0,400.0 318.0,400.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="403.1">70</tspan></text>
+<polyline points="70.0,365.0 318.0,365.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="368.1">80</tspan></text>
+<polyline points="70.0,330.0 318.0,330.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="333.1">90</tspan></text>
+<polyline points="70.0,295.0 318.0,295.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="298.1">100</tspan></text>
+<polyline points="70.0,260.0 318.0,260.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="263.1">110</tspan></text>
+<polyline points="70.0,225.0 318.0,225.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="228.1">120</tspan></text>
+<polyline points="70.0,190.0 318.0,190.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="193.1">130</tspan></text>
+<polyline points="70.0,155.0 318.0,155.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="158.1">140</tspan></text>
+<polyline points="70.0,120.0 318.0,120.0" fill="none" stroke="#EFEFEF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="end"><tspan x="62.0" y="123.0">150</tspan></text>
+<polyline points="70.0,400.0 318.0,400.0" fill="none" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="70.0" y="415.1">2011</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="119.6" y="415.1">2013</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="169.2" y="415.1">2015</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="218.8" y="415.1">2017</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="268.4" y="415.1">2019</tspan></text>
+<text font-size="10" fill="#7A7A7A" text-anchor="middle"><tspan x="318.0" y="415.1">2021</tspan></text>
+<polyline points="70.0,295.0 318.0,295.0" fill="none" stroke="#7A7A7A" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text font-size="9" fill="#7A7A7A" text-anchor="start"><tspan x="76.0" y="306.7">2012 = 100</tspan></text>
+<polyline points="268.4,120.0 268.4,400.0" fill="none" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 3"/>
+<polyline points="70.0,289.7 94.8,295.0 119.6,291.8 144.4,294.2 169.2,263.2 194.0,238.2 218.8,237.4 243.6,226.3 268.4,234.8 293.2,276.8 318.0,250.3" fill="none" stroke="#A8A8A8" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<polygon points="70.0,286.9 72.8,289.7 70.0,292.4 67.2,289.7" fill="#A8A8A8"/>
+<polygon points="94.8,292.2 97.6,295.0 94.8,297.8 92.0,295.0" fill="#A8A8A8"/>
+<polygon points="119.6,289.1 122.4,291.8 119.6,294.6 116.8,291.8" fill="#A8A8A8"/>
+<polygon points="144.4,291.5 147.2,294.2 144.4,297.0 141.6,294.2" fill="#A8A8A8"/>
+<polygon points="169.2,260.4 172.0,263.2 169.2,266.0 166.4,263.2" fill="#A8A8A8"/>
+<polygon points="194.0,235.5 196.8,238.2 194.0,241.0 191.2,238.2" fill="#A8A8A8"/>
+<polygon points="218.8,234.6 221.6,237.4 218.8,240.1 216.0,237.4" fill="#A8A8A8"/>
+<polygon points="243.6,223.6 246.4,226.3 243.6,229.1 240.8,226.3" fill="#A8A8A8"/>
+<polygon points="268.4,232.0 271.2,234.8 268.4,237.5 265.6,234.8" fill="#A8A8A8"/>
+<polygon points="293.2,274.1 296.0,276.8 293.2,279.6 290.4,276.8" fill="#A8A8A8"/>
+<polygon points="318.0,247.5 320.8,250.3 318.0,253.0 315.2,250.3" fill="#A8A8A8"/>
+<polyline points="70.0,302.4 94.8,295.0 119.6,281.9 144.4,267.6 169.2,269.2 194.0,258.9 218.8,249.2 243.6,254.5 268.4,240.8 293.2,251.7 318.0,242.7" fill="none" stroke="#4A4A4A" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="70.0,299.6 72.6,304.3 67.4,304.3" fill="#4A4A4A"/>
+<polygon points="94.8,292.2 97.4,296.9 92.2,296.9" fill="#4A4A4A"/>
+<polygon points="119.6,279.1 122.2,283.8 117.0,283.8" fill="#4A4A4A"/>
+<polygon points="144.4,264.8 147.0,269.5 141.8,269.5" fill="#4A4A4A"/>
+<polygon points="169.2,266.4 171.8,271.1 166.6,271.1" fill="#4A4A4A"/>
+<polygon points="194.0,256.1 196.6,260.8 191.4,260.8" fill="#4A4A4A"/>
+<polygon points="218.8,246.5 221.4,251.1 216.2,251.1" fill="#4A4A4A"/>
+<polygon points="243.6,251.7 246.2,256.4 241.0,256.4" fill="#4A4A4A"/>
+<polygon points="268.4,238.1 271.0,242.8 265.8,242.8" fill="#4A4A4A"/>
+<polygon points="293.2,248.9 295.8,253.6 290.6,253.6" fill="#4A4A4A"/>
+<polygon points="318.0,239.9 320.6,244.6 315.4,244.6" fill="#4A4A4A"/>
+<polyline points="70.0,309.3 94.8,295.0 119.6,255.1 144.4,231.8 169.2,226.8 194.0,215.1 218.8,204.4 243.6,211.7 268.4,190.3 293.2,126.2 318.0,136.7" fill="none" stroke="#7A7A7A" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="67.1" y="306.4" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="91.9" y="292.1" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="116.7" y="252.2" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="141.5" y="228.9" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="166.3" y="223.9" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="191.1" y="212.2" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="215.9" y="201.5" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="240.7" y="208.8" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="265.5" y="187.5" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="290.3" y="123.3" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<rect x="315.1" y="133.8" width="5.8" height="5.8" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<polyline points="70.0,284.3 94.8,295.0 119.6,297.0 144.4,310.5 169.2,300.9 194.0,285.7 218.8,289.5 243.6,296.4 268.4,289.6 293.2,369.5 318.0,339.3" fill="none" stroke="#1F2328" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="284.3" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="94.8" cy="295.0" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="119.6" cy="297.0" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="144.4" cy="310.5" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="169.2" cy="300.9" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="194.0" cy="285.7" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="218.8" cy="289.5" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="243.6" cy="296.4" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="268.4" cy="289.6" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="293.2" cy="369.5" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<circle cx="318.0" cy="339.3" r="2.4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<rect x="326.4" y="133.1" width="7.2" height="7.2" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="340.0" y="137.6">Cyclists</tspan></text>
+<text font-size="8" fill="#4A4A4A" text-anchor="start"><tspan x="340.0" y="148.2">+29.9% · +16.6% /100k ('12-19)</tspan></text>
+<polygon points="330.0,238.1 334.4,245.9 325.6,245.9" fill="#4A4A4A"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="340.0" y="243.6">Motorcyclists</tspan></text>
+<text font-size="8" fill="#4A4A4A" text-anchor="start"><tspan x="340.0" y="254.1">+15.5% · +3.6% /100k ('12-19)</tspan></text>
+<polygon points="330.0,264.1 334.6,268.7 330.0,273.3 325.4,268.7" fill="#A8A8A8"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="340.0" y="269.6">Car occupants</tspan></text>
+<text font-size="8" fill="#4A4A4A" text-anchor="start"><tspan x="340.0" y="280.1">+17.2% · +5.2% /100k ('12-19)</tspan></text>
+<circle cx="330.0" cy="339.3" r="4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="340.0" y="340.2">Pedestrians</tspan></text>
+<text font-size="8" fill="#4A4A4A" text-anchor="start"><tspan x="340.0" y="350.7">+1.5% · -8.9% /100k ('12-19)</tspan></text>
+<circle cx="268.4" cy="190.3" r="8" fill="none" stroke="#1F2328" stroke-width="5"/>
+<circle cx="268.4" cy="190.3" r="8" fill="none" stroke="#F2B705" stroke-width="3"/>
+<circle cx="246.4" cy="168.3" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="246.4" y="171.7">1</tspan></text>
+<rect x="84.0" y="312.0" width="178.0" height="84.0" rx="6" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="94.0" y="325.7">2019 · change since 2012</tspan></text>
+<rect x="94.4" y="332.4" width="7.2" height="7.2" rx="0" fill="#7A7A7A" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="110.0" y="338.7">Cyclists</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="end"><tspan x="252.0" y="338.7">129.9</tspan></text>
+<polygon points="98.0,346.4 102.6,351.0 98.0,355.6 93.4,351.0" fill="#A8A8A8"/>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="110.0" y="353.7">Car occupants</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="end"><tspan x="252.0" y="353.7">117.2</tspan></text>
+<polygon points="98.0,361.4 102.4,369.2 93.6,369.2" fill="#4A4A4A"/>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="110.0" y="368.7">Motorcyclists</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="end"><tspan x="252.0" y="368.7">115.5</tspan></text>
+<circle cx="98.0" cy="381.0" r="4" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="110.0" y="383.7">Pedestrians</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="end"><tspan x="252.0" y="383.7">101.5</tspan></text>
+<circle cx="80.0" cy="316.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="80.0" y="319.4">8</tspan></text>
+<rect x="34.0" y="430.0" width="128.2" height="26.0" rx="13" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#FFFFFF" text-anchor="middle"><tspan x="98.1" y="446.4">Change since 2012</tspan></text>
+<rect x="170.2" y="430.0" width="148.0" height="26.0" rx="13" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="middle"><tspan x="244.2" y="446.4">Number of admissions</tspan></text>
+<rect x="326.2" y="430.0" width="134.8" height="26.0" rx="13" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="middle"><tspan x="393.6" y="446.4">Per 100,000 people</tspan></text>
+<circle cx="30.0" cy="443.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="30.0" y="446.4">2</tspan></text>
+<text font-size="9" fill="#7A7A7A" text-anchor="start"><tspan x="36.0" y="473.0">Per 100,000 uses ABS resident population. Car occupants: +17.2% admissions,</tspan><tspan x="36.0" y="485.1">+5.2% per 100,000. Other road users (4.3%) not shown. Source: (BITRE, 2023a); (ABS, 2026).</tspan></text>
+<text font-size="11" fill="#4A4A4A" text-anchor="start" font-weight="bold"><tspan x="512.0" y="82.4">Message cards scroll past</tspan></text>
+<rect x="510.0" y="94.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="110.0">1  Key: ● ped ■ cyc ▲ moto ◆ car</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="130.6">{trendMode: index, trendFocus: null}</tspan></text>
+<rect x="510.0" y="150.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#F2B705" stroke-width="3"/>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="518.0" y="166.1">2  Cyclists +29.9% (+16.6% /100k)</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="186.6">{trendMode: index, trendFocus: cyc}</tspan></text>
+<rect x="510.0" y="206.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="222.1">3  Motorbikes +15.5% (+3.6% /100k)</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="242.6">{trendMode: index, trendFocus: moto}</tspan></text>
+<rect x="510.0" y="262.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="278.1">4  Pedestrians +1.5% (-8.9% /100k)</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="298.6">{trendMode: index, trendFocus: ped}</tspan></text>
+<rect x="510.0" y="318.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="334.1">5  v5 per 100,000: population +11.4%</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="354.6">{trendMode: rate, trendFocus: null}</tspan></text>
+<rect x="510.0" y="374.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="390.1">6  COVID band, NSW change</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="410.6">{trendMode: index, trendFocus: null}</tspan></text>
+<rect x="510.0" y="430.0" width="200.0" height="50.0" rx="6" fill="#FFFFFF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="10" fill="#4A4A4A" text-anchor="start"><tspan x="518.0" y="446.1">7  18,939 outside a car (2019)</tspan></text>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="518.0" y="466.6">{trendMode: hosp, trendFocus: null}</tspan></text>
+<circle cx="712.0" cy="174.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="712.0" y="177.4">3</tspan></text>
+<rect x="20.0" y="520.0" width="690.0" height="30.0" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<polyline points="28.0,524.0 628.0,524.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="11" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="34.0" y="541.4">▸ Show the data as a table   (year × road user: count and per 100,000)</tspan></text>
+<circle cx="16.0" cy="536.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="16.0" y="539.4">5</tspan></text>
+<rect x="730.0" y="70.0" width="290.0" height="496.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="91.7">Notes  (v5 = new in this version)</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start" font-style="italic"><tspan x="744.0" y="112.9">Redraws on: trendMode (index | hosp | rate), trendFocus, width, theme, cvd</tspan></text>
+<circle cx="752.0" cy="136.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="139.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="139.5">v3 the growth claim always gives</tspan><tspan x="772.0" y="153.7">both numbers: counts can grow just</tspan><tspan x="772.0" y="167.8">because the population grew</tspan></text>
+<circle cx="752.0" cy="194.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="197.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="197.5">v3 chips: counts | per 100,000 |</tspan><tspan x="772.0" y="211.7">change since 2012 (2012 = 100);</tspan><tspan x="772.0" y="225.8">the change is announced</tspan></text>
+<circle cx="752.0" cy="252.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="255.4">3</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="255.5">v5 cards 2-4 (cyc, moto, ped) all</tspan><tspan x="772.0" y="269.7">use "Change since 2012": every line</tspan><tspan x="772.0" y="283.9">starts at 100, so the +29.9% shows</tspan></text>
+<circle cx="752.0" cy="310.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="313.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="313.5">Shapes + direct labels, car dashed;</tspan><tspan x="772.0" y="327.7">yellow ring = annotation only</tspan></text>
+<circle cx="752.0" cy="352.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="355.4">5</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="355.5">Table: both numbers per year</tspan></text>
+<circle cx="752.0" cy="378.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="381.4">6</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="381.5">Tab, then ← → = one year at a time</tspan><tspan x="772.0" y="395.7">(crosshair + tooltip for all lines)</tspan></text>
+<circle cx="752.0" cy="420.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="423.4">7</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="423.5">v5 h2 "It is not getting safer"; card 5</tspan><tspan x="772.0" y="437.7">= trendMode: rate; the 2019 change</tspan><tspan x="772.0" y="451.9">label still gives the per 100k number</tspan></text>
+<circle cx="752.0" cy="478.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="481.4">8</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="481.5">v5 tooltip rows sorted by value,</tspan><tspan x="772.0" y="495.7">highest first (= line order), each</tspan><tspan x="772.0" y="509.9">with its symbol ● ■ ▲ ◆ in colour</tspan></text>
+<circle cx="752.0" cy="536.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="539.4">9</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="539.5">Year brush (2.6) NOT built: listed</tspan><tspan x="772.0" y="553.7">in Design Book §5 (future work)</tspan></text>
+</svg>

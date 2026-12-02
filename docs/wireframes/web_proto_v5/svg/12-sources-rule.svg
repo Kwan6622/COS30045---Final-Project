@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>12 References page - sources rule</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">References page (references.html) + the v3 source rule</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">Same page as v2, plus: every 'why' and 'what can be done' sentence in the story links to an entry here; no entry = no sentence.</tspan></text>
+<rect x="20.0" y="66.0" width="690.0" height="604.0" rx="8" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<rect x="20.0" y="66.0" width="690.0" height="40.0" rx="8" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="15" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="34.0" y="90.6">Outside the Car</tspan></text>
+<polyline points="116.0,96.0 148.0,96.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="320.0" y="74.0" width="130.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="385.0" y="89.2">← Back to the story</tspan></text>
+<rect x="458.0" y="74.0" width="84.0" height="24.0" rx="12" fill="#1F2328" stroke="#1F2328" stroke-width="1"/>
+<text font-size="10.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold"><tspan x="500.0" y="89.2">References</tspan></text>
+<rect x="630.0" y="74.0" width="66.0" height="24.0" rx="12" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="663.0" y="89.2">☾ Dark</tspan></text>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="136.1">References and data notes</tspan></text>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="157.1">References · Claims and their sources · About the data · How the figures were made</tspan></text>
+<polyline points="44.0,168.0 686.0,168.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="185.0">References (APA 7)</tspan></text>
+<rect x="44.0" y="196.0" width="540.0" height="8.0" rx="2" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<rect x="592.0" y="196.0" width="80.0" height="8.0" rx="2" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="44.0" y="212.0" width="480.0" height="8.0" rx="2" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<rect x="532.0" y="212.0" width="80.0" height="8.0" rx="2" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="44.0" y="228.0" width="540.0" height="8.0" rx="2" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<rect x="592.0" y="228.0" width="80.0" height="8.0" rx="2" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="44.0" y="244.0" width="480.0" height="8.0" rx="2" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<rect x="532.0" y="244.0" width="80.0" height="8.0" rx="2" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="690.0" cy="196.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="690.0" y="199.4">1</tspan></text>
+<polyline points="44.0,264.0 686.0,264.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="281.0">v3 Claims and their sources (working list)</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="302.9">Claim in the story</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="346.0" y="302.9">Where</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="426.0" y="302.7">Source</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="596.0" y="302.9">Who</tspan></text>
+<polyline points="44.0,309.0 686.0,309.0" fill="none" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="319.9">Motorcyclists +15.5% / +3.6% per 100k</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="319.9">Problem</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="319.7">BITRE + ABS</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="596.0" y="319.9">✓</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="336.9">Why: older pedestrians frailer, recover slower</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="336.9">Ped</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="336.7">Mantilla 2016 p.8, 25; BITRE</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="596.0" y="336.9">✓</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="353.9">Why: speed; older 5× likelier to die</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="353.9">Ped</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="353.7">Mantilla 2016 p.25; Burtt 2025 p.5</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="596.0" y="353.9">✓</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="370.9">Do: 30 km/h where many people walk</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="370.9">Ped</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="370.7">Mantilla 2016 p.25, 27</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="596.0" y="370.9">✓</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="387.9">Why / Do: winter evenings; Manly crossings</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="387.9">Ped</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="387.7">NRMA 2009; TfNSW 2024</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-style="italic"><tspan x="596.0" y="387.9">on hold</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="404.9">Why: fewer ride in cold, wet weather</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="404.9">Cyc</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="404.7">Ahmed et al. 2010 (✓)</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-style="italic"><tspan x="596.0" y="404.9">on hold</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="421.9">Do: forgiving roadsides; protective clothing</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="421.9">Moto</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="421.7">Austroads 2022; de Rome 2011</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-style="italic"><tspan x="596.0" y="421.9">on hold</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="438.9">Deaths Jul 2020-Dec 2021 missing</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="438.9">Data</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="426.0" y="438.7">BITRE 2023b (dictionary)</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start" font-style="italic"><tspan x="596.0" y="438.9">check URL</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="46.0" y="455.9">Austroads 2021 (title was a moto report)</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="346.0" y="455.9">Ped</tspan></text>
+<text font-size="9" fill="#7A7A7A" text-anchor="start" font-style="italic"><tspan x="426.0" y="455.7">wrong → dropped</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="596.0" y="455.9">-</tspan></text>
+<circle cx="690.0" cy="296.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="690.0" y="299.4">2</tspan></text>
+<polyline points="44.0,470.0 686.0,470.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="46.0" y="487.0">About the data</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="52.0" y="505.9">•  An admission is not a person.</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="52.0" y="521.9">•  No fault ("collided with").</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="52.0" y="537.9">•  Counting changes (Vic 2012, NSW 2017).</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="52.0" y="553.9">•  COVID (2020-21).</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="382.0" y="505.9">•  No exposure data (km travelled).</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="382.0" y="521.9">•  v5 deaths: none recorded Jul 2020-Dec 2021</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="382.0" y="537.9">•  Population: ABS resident population.</tspan></text>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="382.0" y="553.9">•  v5 death rates: Jan 2011-Jun 2020 only.</tspan></text>
+<circle cx="690.0" cy="496.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="690.0" y="499.4">3</tspan></text>
+<rect x="28.0" y="576.0" width="674.0" height="84.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="40.0" y="593.0">Outside the Car</tspan></text>
+<polyline points="110.0,597.0 136.0,597.0" fill="none" stroke="#F2B705" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="609.6">Interactive data story:</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="623.6">people outside a car</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="637.6">hospitalised, 2011-2021</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="203.5" y="592.7">TEAM DATAWERK</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="203.5" y="609.6">Nguyễn Duy Quang · @Kwan6622</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="203.5" y="623.6">Hồ Cao Cường · @cuongidol26</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="367.0" y="592.7">PROJECT</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="367.0" y="609.6">COS30045 Data Visualisation</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="367.0" y="623.6">Final design project, 2026</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="367.0" y="637.6">Swinburne Univ. of Tech. (Vietnam)</tspan></text>
+<text font-size="9" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="530.5" y="592.7">LINKS</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="530.5" y="609.6">GitHub repository ↗</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="530.5" y="623.6">References and data notes</tspan></text>
+<text font-size="8.5" fill="#4A4A4A" text-anchor="start"><tspan x="530.5" y="637.6">Data: BITRE, ABS</tspan></text>
+<polyline points="38.0,642.0 692.0,642.0" fill="none" stroke="#D4D4D4" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="8.5" fill="#7A7A7A" text-anchor="start"><tspan x="40.0" y="652.6">web_proto_v3 (prototype) · D3.js v7 + Scrollama · GenAI use in GENAI_LOG.md</tspan></text>
+<rect x="730.0" y="70.0" width="290.0" height="398.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="91.7">Notes  (v5 = new in this version)</tspan></text>
+<circle cx="752.0" cy="116.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="119.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="119.5">APA 7 list from sources.js, in-text</tspan><tspan x="772.0" y="133.7">(Author, year) buttons point here</tspan></text>
+<circle cx="752.0" cy="158.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="161.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="161.5">v3 working list (can stay in the</tspan><tspan x="772.0" y="175.7">repo, not on the site): each 'why'</tspan><tspan x="772.0" y="189.8">/ action sentence needs a source;</tspan><tspan x="772.0" y="204.0">3 lines each to find; unsourced</tspan><tspan x="772.0" y="218.2">lines are deleted, not guessed</tspan></text>
+<circle cx="752.0" cy="248.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="251.4">3</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="251.5">v5 data note "Deaths in 2020-2021":</tspan><tspan x="772.0" y="265.7">no deaths Jul 2020-Dec 2021 (194-268</tspan><tspan x="772.0" y="279.9">a year before) = missing, not 0;</tspan><tspan x="772.0" y="294.0">rates Jan 2011-Jun 2020 (ped 2.2%,</tspan><tspan x="772.0" y="308.2">car 0.6%); else 12-16% too low</tspan></text>
+<circle cx="752.0" cy="338.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="341.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="341.5">Same header, theme and footer as</tspan><tspan x="772.0" y="355.7">the story</tspan></text>
+<circle cx="752.0" cy="380.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="383.4">5</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="383.5">v5 BITRE data set becomes 2023a,</tspan><tspan x="772.0" y="397.7">the data dictionary 2023b (APA)</tspan></text>
+<circle cx="752.0" cy="422.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="425.4">6</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="425.5">v5 "on hold" = feedback 3.3, 3.4, 4.3,</tspan><tspan x="772.0" y="439.7">5.2: not on the site until the team</tspan><tspan x="772.0" y="453.9">has read the source</tspan></text>
+</svg>

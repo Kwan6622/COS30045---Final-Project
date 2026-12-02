@@ -4,7 +4,8 @@ Every wireframe of the project, in one place (design evidence for Design Book §
 
 | Folder | What it is | Open |
 |---|---|---|
-| `web_proto_v4/` | **Current.** v3 + Cường's 4 fixes (1/12/2026): length of stay from the KNIME export with deaths included (9.2 / 16.0 / 3.0 / 5.5), motorcyclist h2 says "highest rate", true map source, motorcyclist How (41% no collision) instead of When. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
+| `web_proto_v5/` | **Current.** v4 + feedback 2-12 (2/12/2026) and the pedestrian sources: numbers to 1 decimal, "It is not getting safer" + per-100,000 trend mode, sourced Why / What in every chapter, deaths Jul 2020-Dec 2021 treated as missing. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
+| `web_proto_v4/` | Previous version. v3 + Cường's 4 fixes (1/12/2026): length of stay from the KNIME export with deaths included (9.2 / 16.0 / 3.0 / 5.5), motorcyclist h2 says "highest rate", true map source, motorcyclist How (41% no collision) instead of When. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
 | `web_proto_v3/` | Previous version. 14 pages after the teacher's feedback, as agreed with Cường: one chapter per road user (pedestrians, cyclists, motorcyclists), counts + per 100,000, map multi-select, source rule, palette + numbers sheet. | `index.html`, `wireframes.drawio`, `svg/*.svg` |
 | `web_proto_v2/` | Previous version. 14 pages: story page desktop + phone, every chart (Chapter 4 = pages 09 + 09b), the accessibility layer, and the separate **References page** (page 13). | `index.html` (gallery: filter, download SVG / PNG 2×, copy SVG), `wireframes.drawio` (editable), `svg/*.svg` |
 | `web_proto_v1/` | Archive of the first prototype's 11 wireframes (before the review feedback). | `wireframes.drawio`, `svg/*.svg` |
@@ -15,6 +16,7 @@ Every wireframe of the project, in one place (design evidence for Design Book §
 From the repository root:
 
 ```bash
+python docs/wireframes/web_proto_v5/build_wireframes.py   # reads web_proto_v5/data/ (v4 CSVs + died / died_rate for Jan 2011-Jun 2020)
 python docs/wireframes/web_proto_v4/build_wireframes.py   # reads web_proto_v4/data/ (v3 CSVs + bed/los re-exported from KNIME)
 python docs/wireframes/web_proto_v3/build_wireframes.py   # reads web_proto_v3/data/ (copy of the v3 CSVs)
 python docs/wireframes/web_proto_v2/build_wireframes.py   # needs web_proto_v2/data/ at the repo root
@@ -22,6 +24,27 @@ python docs/wireframes/web_proto_v1/build_wireframes.py
 ```
 
 Each script reads its prototype's CSVs (`web_proto_vN/data/`), so the numbers in the sketches match the site.
+
+## What changed in v5 (feedback 2-12 + "ref for pedes", 2/12/2026)
+
+1. **Number rule** (every page): percentages and days to 1 decimal, counts as whole numbers. Counterparty shares are computed from the counts (the CSV share was rounded twice: 44.4% → **44.3%**).
+2. **03 Start:** the target made concrete: 30% fewer = one hospitalisation every **40** minutes instead of every 28 (NRSS, 2021).
+3. **04 The problem:** h2 "It is not getting safer" + lede; every message card gives count AND per 100,000; new card 5 = `trendMode: rate` (per 100,000, population +11.4%); tooltip sorted by value; year brush sketched as "only if time" (else Design Book §5).
+4. **06 Pedestrians:** Where adds the count view (NSW 35.1%, Vic 28.4%); Who = 75+: 20.6 per 100,000, 16.0 days, 12.8% of cases but 22.4% of days; Why / What: first drafted from the pedestrian ref file, then replaced by the team's two checked sources (Mantilla & Burtt, 2016; Burtt et al., 2025), see the update below. "Hit" reworded (Who = "75+ highest rate, longest stay"); Austroads (2021) dropped (wrong title).
+5. **07 Cyclists:** h2 "rose 29.9% since 2012, and 44.3% involved no collision at all"; Vic 33.1 vs NSW 23.1 per 100,000; Why = COVID 2020 (+14.1%, 7,302 → 8,332) + road design (WHO, 2026); Ahmed et al. (2010) on hold (4.3); "Other" → "Other or not recorded"; ink border on the largest part of the bar.
+6. **08 Motorcyclists:** Qld second (44.7, 1.3×, 26.2% of cases); What = roads with adequate facilities + correct helmet use (WHO, 2026); the Austroads (2022) + de Rome et al. (2011) swap (5.2) is on hold.
+7. **09 / 10 Map:** take-away adds the 2 largest states by count; the ranking brush is built in the site.
+8. **11 Summary:** motorcyclist card "+15.5% hospitalisations, but +3.6% per 100,000; highest rate at 17-25; 41.1% no collision"; rider actions = the same two WHO actions.
+9. **12 / 14 References + numbers:** deaths Jul 2020-Dec 2021 are missing (not 0), so death rates use Jan 2011-Jun 2020 (ped 2.2%, car 0.6%, 75+ 6.2%); BITRE data set = 2023a, data dictionary = 2023b; the claims list marks which sources still need a page check.
+
+### v5 update after the team's decisions on feedback 2-12 (2/12/2026)
+
+Approved: number rule (0), 1.1, 2.1-2.5, 2.7, 3.1, 3.2, 4.1, 4.2, 4.4, 4.5, 5.1, 5.3, 6.1, 6.3, 9.1.
+
+- **04 The problem:** the chart is now drawn in **Change since 2012** mode with the Cyclists card active, because cards 2-4 (cyclists, motorcyclists, pedestrians) all use that mode. Each line's change label for 2012-19 also gives the per-100,000 change, e.g. "+29.9% · +16.6% /100k". The tooltip is sorted by value, and each row starts with its road-user symbol (● ■ ▲ ◆) in that group's colour.
+- **Not built:** 2.6 (year brush on the line chart) is listed in Design Book §5. 7.1 (selecting a run of states by dragging over the ranking bars) is already in web_proto_v2, so page 10 marks it as built.
+- **Pedestrian sources (team check, 2/12):** the Age reason and the 30 km/h action now use only the team's two sources. Mantilla & Burtt (2016, pp. 8, 25, 27) covers "frailer, more seriously hurt even at low speed, slower to recover" and "30 km/h where many people walk". Burtt et al. (2025, p. 5) covers "a 70-year-old at 30 km/h ≈ a 20-year-old at 60+ km/h". The 16.0 vs 6.3 days come from BITRE. Beck (2018), Lawrence (2020) and TfNSW (2024) are no longer cited.
+- **On hold until the team has read the source** (3.3, 3.4, 4.3, 5.2): the NRMA winter lines (pedestrians), the Ahmed et al. season line (cyclists), and the Austroads + de Rome actions (motorcyclists) are out of pages 06, 07, 08 and 11. The pedestrian Why now uses speed from the team's sources (Mantilla & Burtt, 2016, p. 25; Burtt et al., 2025, p. 5), the cyclist Why uses road design (WHO, 2026), and the motorcyclist What keeps the helmet line (WHO, 2026) for now. Page 12 lists these sources as "on hold". 6.2 (how to read the Summary) is not drawn.
 
 ## What changed in v4 (Cường's review of v3, 1/12/2026)
 
