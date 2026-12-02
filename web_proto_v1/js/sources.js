@@ -36,7 +36,7 @@ export const SOURCES = {
     url: "https://www.abs.gov.au/ausstats/abs@.nsf/mf/1270.0.55.001",
   },
   // ---------- Evidence for actions ----------
-  // v5: checked by the team on 2/12 (Mantilla & Burtt pp. 8, 9, 14, 25; Burtt et al. p. 5)
+  // v5: checked by the team on 2/12 (Mantilla & Burtt pp. 8, 9, 14 + the Leaf & Preusser 1999 passage quoted by Cường; Burtt et al. p. 5)
   mantilla: {
     short: "Mantilla & Burtt, 2016", group: "Evidence for actions",
     apa: "Mantilla, J., &amp; Burtt, D. (2016). <em>Safe road design for older pedestrians</em> (Version 1.1). Victoria Walks.",
