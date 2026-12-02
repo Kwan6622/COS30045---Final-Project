@@ -1454,9 +1454,9 @@ def references_page():
     p.text(x + 24, 268, 400, 18, "v3 Claims and their sources (working list)", fs=13, bold=True, align="left")
     rows = [("Claim in the story", "Where", "Source", "Who"),
             ("Motorcyclists +15.5% / +3.6% per 100k", "Problem", "BITRE + ABS", "✓"),
-            ("Why: older pedestrians frailer, recover slower", "Ped", "Mantilla 2016 p.8, 25; BITRE", "✓"),
-            ("Why: speed; older 5× likelier to die", "Ped", "Mantilla 2016 p.25; Burtt 2025 p.5", "✓"),
-            ("Do: 30 km/h where many people walk", "Ped", "Mantilla 2016 p.25, 27", "✓"),
+            ("Why: older pedestrians frailer, recover slower", "Ped", "Mantilla 2016 p.8; BITRE", "✓"),
+            ("Why: speed; older 5× likelier to die", "Ped", "Mantilla 2016 p.25", "✓"),
+            ("Do: 30 km/h where many people walk", "Ped", "Mantilla 2016 p.9, 14", "✓"),
             ("Why / Do: winter evenings; Manly crossings", "Ped", "NRMA 2009; TfNSW 2024", "on hold"),
             ("Why: fewer ride in cold, wet weather", "Cyc", "Ahmed et al. 2010 (✓)", "on hold"),
             ("Do: forgiving roadsides; protective clothing", "Moto", "Austroads 2022; de Rome 2011", "on hold"),
