@@ -1,5 +1,5 @@
 /**
- * trend.js — Ch1: hospital admissions per year by road user (scrollytelling).
+ * trend.js — The problem: hospitalisations per year by road user (scrollytelling).
  * state.trendMode: "index" (2012 = 100, compares growth) | "hosp" (counts) |
  *   "rate" (per 100,000 people, ABS population: corrects for population growth).
  * state.trendFocus: a group the current Scrollama step talks about; other
@@ -14,6 +14,13 @@
  * groups; <title>/<desc>; the table (year × group, current scale) sits under
  * the scrolly block, not inside the pinned chart.
  *
+ * v4 (wireframe v4 page 04, teacher's feedback): three focus road users
+ * (pedestrians, cyclists, motorcyclists) + car occupants as the comparison;
+ * the default scale is the count, and every growth claim gives BOTH numbers
+ * (count and per 100,000), because counts grow with the population too. The
+ * yellow ring + change label is drawn only for the group the current message
+ * card talks about (state.trendFocus).
+ *
  * Interface: init(el, data) + update(state).  el = the .viz figure.
  *
  * GenAI acknowledgement: v1 drafted by Quang with Claude; v2 changes written
@@ -22,12 +29,13 @@
 /* global d3 */
 import { GROUPS, FOCUS, GROUP_DASH, GROUP_SYMBOL, GROUP_GLYPH, SHORT, BASE_YEAR, END_YEAR, palette } from "../constants.js";
 import { createSvg, showTooltip, hideTooltip, fmt, fmt1 } from "../utils.js";
+import { fmtChange } from "../data.js";
 import { announce, describeSvg, dataTable, roving, hasFocus, tipPoint } from "../a11y.js";
 
 const MODES = {
   index: { label: "Change since 2012 (2012 = 100)", f: (v) => `${Math.round(v)}` },
-  hosp: { label: "Number of admissions", f: fmt },
-  rate: { label: "Admissions per 100,000 people", f: fmt1 },
+  hosp: { label: "Hospitalisations", f: fmt },
+  rate: { label: "Hospitalisations per 100,000 people", f: fmt1 },
 };
 const YEARS = d3.range(2011, 2022);
 
@@ -53,10 +61,10 @@ export function update(state) {
 }
 
 const at = (grp, yr) => series.find((s) => s.group === grp).rows.find((d) => d.year === yr);
-const change = (grp, key) => d3.format("+.0%")(at(grp, END_YEAR)[key] / at(grp, BASE_YEAR)[key] - 1);
+const change = (grp, key) => fmtChange(at(grp, END_YEAR)[key] / at(grp, BASE_YEAR)[key] - 1, grp);
 function summary(key) {
   const k = key === "rate" ? "rate" : "hosp";
-  return `${BASE_YEAR} to ${END_YEAR}${key === "rate" ? ", per person" : ""}: cyclists ${change("Pedal cyclist", k)}, pedestrians ${change("Pedestrian", k)}, motorcyclists ${change("Motorcyclist", k)}, car occupants ${change("Car occupant", k)}.`;
+  return `${BASE_YEAR} to ${END_YEAR}${key === "rate" ? ", per 100,000 people" : ", hospitalisations"}: cyclists ${change("Pedal cyclist", k)}, motorcyclists ${change("Motorcyclist", k)}, pedestrians ${change("Pedestrian", k)}, car occupants ${change("Car occupant", k)}.`;
 }
 
 function draw(state) {
@@ -113,18 +121,21 @@ function draw(state) {
       .attr("fill", c).attr("stroke", P.bg).attr("stroke-width", 1).attr("opacity", dim(s.group));
   });
 
-  // 2012 → 2019 change at the 2019 point (yellow ring with a dark edge = annotation, not data)
-  FOCUS.forEach((grp) => {
+  // 2012 → 2019 change at the 2019 point, for the group the message card is
+  // about (yellow ring with a dark edge = annotation, not data). Both numbers.
+  (focus ? [focus] : []).forEach((grp) => {
     const b = at(grp, END_YEAR);
-    const o = dim(grp);
+    const o = 1;
     const k = key === "rate" ? "rate" : "hosp";
+    const other = k === "rate" ? "hosp" : "rate";
     lines.append("circle").attr("cx", x(END_YEAR)).attr("cy", y(b[key])).attr("r", 9)
       .attr("fill", "none").attr("stroke", P.ink).attr("stroke-width", 5).attr("opacity", o);
     lines.append("circle").attr("cx", x(END_YEAR)).attr("cy", y(b[key])).attr("r", 9)
       .attr("fill", "none").attr("stroke", P.accent).attr("stroke-width", 3).attr("opacity", o);
     lines.append("text").attr("class", "direct-label").attr("x", x(END_YEAR) - 12).attr("y", y(b[key]) - 14)
       .attr("text-anchor", "end").attr("fill", GROUP_COLOR[grp]).attr("opacity", o)
-      .text(`${change(grp, k)} 2012→19${key === "rate" ? " per person" : ""}`);
+      .attr("paint-order", "stroke").attr("stroke", P.bg).attr("stroke-width", 4)
+      .text(`${change(grp, k)}${k === "rate" ? " per 100k" : ""} · ${change(grp, other)}${other === "rate" ? " per 100k" : ""} (2012→19)`);
   });
 
   // Direct labels at the line ends, with the group's marker (no legend needed)
@@ -154,8 +165,8 @@ function draw(state) {
     .on("pointermove", (event) => showYear(Math.round(x.invert(d3.pointer(event)[0])), event))
     .on("pointerleave", () => { hover.attr("opacity", 0); hideTooltip(); });
 
-  describeSvg(svg, `Hospital admissions after road crashes by road user, Australia 2011–2021: ${m.label.toLowerCase()}`,
-    `Line chart, four road users. Pedestrians: circles; cyclists: squares; motorcyclists: triangles; car occupants: diamonds, dashed line. ${summary(key)} COVID years 2020–21 shaded; NSW changed its counting in 2017.`);
+  describeSvg(svg, `Hospitalisations after road crashes by road user, Australia 2011–2021: ${m.label.toLowerCase()}`,
+    `Line chart, four road users. Pedestrians: circles; cyclists: squares; motorcyclists: triangles; car occupants (comparison): diamonds, dashed line. ${summary(key)} COVID years 2020–21 shaded; NSW changed its counting in 2017.`);
 
   roving(stops, {
     index: focusIdx,
@@ -166,7 +177,7 @@ function draw(state) {
   if (refocus) stops.nodes()[focusIdx].focus();
 
   if (tableHost) {
-    dataTable(tableHost, `Hospital admissions by road user and year, Australia: ${m.label.toLowerCase()}`, [
+    dataTable(tableHost, `Hospitalisations after road crashes by road user and year, Australia: ${m.label.toLowerCase()}`, [
       { key: "year", label: "Year" },
       ...GROUPS.map((grp) => ({ key: grp, label: SHORT[grp], format: m.f })),
     ], YEARS.map((yr) => ({ year: yr, ...Object.fromEntries(GROUPS.map((grp) => [grp, at(grp, yr)[key]])) })));

@@ -57,22 +57,29 @@
         <li><strong>No fault.</strong> The data records what the injured person collided with, not who caused the crash.</li>
         <li><strong>Counting changes.</strong> Victoria (from 2012) and NSW (from 2017) changed what counts as an admission, so we compare 2012 with 2019.</li>
         <li><strong>COVID.</strong> Travel in 2020 and 2021 was unusual, so those years are shaded or left out.</li>
-        <li><strong>No exposure data.</strong> We do not know how many people walk or cycle, so a rise in cyclist injuries may partly reflect more cycling. Rates per 100,000 people correct for population growth, not for how much people walk or ride.</li>
+        <li><strong>No exposure data.</strong> We do not know how many people walk, cycle or ride a motorbike, or how far, so a rise in injuries may partly reflect more people travelling that way. Rates per 100,000 people correct for population growth, not for how much people walk or ride.</li>
         <li><strong>Who is missing.</strong> People killed at the scene are not in hospital data. Patients who died within 30 days of admission are counted separately and their hospital days are included.</li>
+        <li><strong>Deaths in 2021.</strong> The yearly file records 0 deaths within 30 days for every road user in 2021, which may mean they were not yet reported. Death rates for 2011–2021 may therefore be slightly low (the team is checking this with BITRE's notes).</li>
         <li><strong>Scope.</strong> First Nations data was left out: a narrow treatment without community context risked misrepresenting First Nations people.</li>
       </ul>
     </section>
 
     <section id="method" aria-labelledby="method-h">
       <h2 id="method-h">How the figures were made</h2>
-      <p>Every number on the site comes from the team's KNIME workflow (<code>DataWerk_COS30045_Workflow.knwf</code>, in the GitHub repository). It reads the BITRE hospitalisation file (September 2023 release), keeps traffic crashes, groups road users (car driver, passenger and unknown position become "car occupants"), and checks the yearly totals against BITRE Table 1 (difference = 0). ABS regional population by age and sex (2026 release) is joined by state and year for rates per 100,000 people; BITRE age groups that do not match ABS five-year bands are estimated by splitting each band evenly by year of age, and are marked "≈". The workflow exports the seven CSV files the website reads.</p>
+      <p>Every number on the site comes from the team's KNIME workflow (<code>DataWerk_COS30045_Workflow.knwf</code>, in the GitHub repository). It reads the BITRE hospitalisation file (September 2023 release), keeps traffic crashes, groups road users (car driver, passenger and unknown position become "car occupants"), and checks the yearly totals against BITRE Table 1 (difference = 0). ABS regional population by age and sex (2026 release) is joined by state and year for rates per 100,000 people; BITRE age groups that do not match ABS five-year bands are estimated by splitting each band evenly by year of age, and are marked "≈". The workflow exports the CSV files the website reads.</p>
+      <ul class="limits">
+        <li><strong>Length of stay</strong> = days in hospital ÷ hospitalisations, 2011–2021, where days in hospital include the stays of patients who died within 30 days (pedestrians 9.2, age 75+ 16.0, cyclists 3.0, motorcyclists 5.5, car occupants 4.7 days).</li>
+        <li><strong>"Every 28 minutes"</strong> = 525,600 minutes in 2019 ÷ 18,939 hospitalisations of pedestrians, cyclists and motorcyclists = 27.8 minutes. 2019 is the last year before COVID.</li>
+        <li><strong>Growth</strong> is always given twice: hospitalisations, and hospitalisations per 100,000 people (ABS population), from 2012 to 2019.</li>
+        <li><strong>State maps</strong> use the 11-year average rate per 100,000 people, shaded in five equal steps from the lowest to the highest state; each road user has its own scale. Outlines: ABS ASGS 2011 states, generalised, via github.com/rowanhogan/australian-states.</li>
+      </ul>
       <p><a class="revisit" href="index.html">← Back to the story</a> <a class="revisit" href="#main">Back to top ↑</a></p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="wrap footer-grid">
-      <div><p class="footer-title">Outside the Car</p><p>An interactive story about pedestrians and cyclists hospitalised after road crashes in Australia, 2011–2021.</p></div>
+      <div><p class="footer-title">Outside the Car</p><p>An interactive story about pedestrians, cyclists and motorcyclists hospitalised after road crashes in Australia, 2011–2021.</p></div>
       <div><p class="footer-title">Team DataWerk</p><p>Nguyễn Duy Quang · <a href="https://github.com/Kwan6622">@Kwan6622</a><br>Hồ Cao Cường · <a href="https://github.com/cuongidol26">@cuongidol26</a></p></div>
       <div><p class="footer-title">Project</p><p>COS30045 Data Visualisation · Final design project, 2026 · Swinburne University of Technology (Vietnam)</p></div>
       <div><p class="footer-title">Links</p><p><a href="https://github.com/Kwan6622/COS30045---Final-Project">GitHub repository</a><br><a href="references.html" aria-current="page">References and data notes</a><br>Data: BITRE (2023), ABS (2026)</p></div>

@@ -102,8 +102,10 @@ export function dataTable(el, caption, columns, rows) {
  *                chart can remember it and restore focus after a redraw
  * opts.onFocus(d, node)   show the tooltip / announce
  * opts.onSelect(d, node)  Enter or Space (optional)
+ * opts.onToggle(d, node)  Space, when it should do something else than Enter
+ *                         (v4 maps: Space adds / removes, Enter = only this one)
  */
-export function roving(marks, { index = 0, onMove, onFocus, onSelect } = {}) {
+export function roving(marks, { index = 0, onMove, onFocus, onSelect, onToggle } = {}) {
   const nodes = marks.nodes();
   if (!nodes.length) return;
   let current = Math.max(0, Math.min(nodes.length - 1, index));
@@ -129,6 +131,9 @@ export function roving(marks, { index = 0, onMove, onFocus, onSelect } = {}) {
       if (event.key in keys) {
         event.preventDefault();
         moveTo(keys[event.key]);
+      } else if (event.key === " " && onToggle) {
+        event.preventDefault();
+        onToggle(d, this);
       } else if ((event.key === "Enter" || event.key === " ") && onSelect) {
         event.preventDefault();
         onSelect(d, this);
