@@ -4,17 +4,19 @@
  * Shared contract (team agreement):
  *   - constants.js : palette (themes × colour-vision views), groups, layout, data paths, INITIAL_STATE
  *   - data.js      : loadData(), computeFacts() and lookup helpers
- *   - every chart  : export function init(el, data)  — build once
- *                    export function update(state)   — redraw from state
+ *   - every chart  : init(el, data)  — build once
+ *                    update(state)   — redraw from state
+ *     Single charts export init/update; v4 chapter charts are factories,
+ *     create(cfg) → { init, update }, one instance per road-user chapter.
  *   - main.js owns the ONE app state. Charts never change it directly: they
  *     emit a "viz:state" event (utils.emit) and main merges the patch.
  *
  * Navigation (Scrollama scrollytelling page):
  *   - scrolling (wheel, ↑/↓, Space…) works as usual; Scrollama turns scroll
- *     position into state.chapter and, in Chapter 1, into the chart's state;
- *   - "stops" = every chapter + every Chapter 1 message. The side arrow
- *     buttons and ← / → move to the previous / next stop, so inside Chapter 1
- *     they step through the messages one at a time;
+ *     position into state.chapter and, in The problem, into the chart's state;
+ *   - "stops" = every chapter + every message card of "The problem". The side
+ *     arrow buttons and ← / → move to the previous / next stop, so inside
+ *     The problem they step through the messages one at a time;
  *   - the stepper at the top jumps to any chapter.
  * Header: light/dark switch and colour-vision view (simulated palette).
  *
@@ -25,19 +27,37 @@ import { INITIAL_STATE, CVD_MODES, palette } from "./constants.js";
 import { loadData, computeFacts } from "./data.js";
 import { debounce } from "./utils.js";
 import { renderCites } from "./cite.js";
-import * as ward from "./charts/ward.js";
+import * as icons from "./charts/icons.js";
 import * as trend from "./charts/trend.js";
-import * as severity from "./charts/severity.js";
+import * as growth from "./charts/growth.js";
 import * as counterparty from "./charts/counterparty.js";
 import * as age from "./charts/age.js";
 import * as season from "./charts/season.js";
 import * as stateMap from "./charts/stateMap.js";
 import * as roles from "./charts/roles.js";
 
-/** Chart module → the element it draws into (data-viz in index.html). */
+const PED = "Pedestrian", CYC = "Pedal cyclist", MOTO = "Motorcyclist";
+/** Chart instance → the element it draws into (data-viz in index.html).
+ *  v4: one chapter per road user, each with only the charts that tell its
+ *  own finding, in its own order (wireframe v4 page 05). */
 const CHARTS = [
-  [ward, "ward"], [trend, "trend"], [severity, "severity"], [counterparty, "counterparty"],
-  [age, "age"], [season, "season"], [stateMap, "stateMap"], [roles, "roles"],
+  [icons, "icons"], [trend, "trend"],
+  // Pedestrians: Where → Who → How → When
+  [stateMap.create({ group: PED, key: "ped" }), "map-ped"],
+  [age.create({ group: PED, key: "ped", highlight: ["75+"] }), "age-ped"],
+  [counterparty.create({ group: PED }), "cp-ped"],
+  [season.create({ group: PED }), "season-ped"],
+  // Cyclists: How → Who → Where → When
+  [counterparty.create({ group: CYC }), "cp-cyc"],
+  [age.create({ group: CYC, key: "cyc", highlight: ["8-16", "40-64"] }), "age-cyc"],
+  [stateMap.create({ group: CYC, key: "cyc" }), "map-cyc"],
+  [season.create({ group: CYC }), "season-cyc"],
+  // Motorcyclists: Trend → Who → Where → How
+  [growth.create({ group: MOTO }), "growth-moto"],
+  [age.create({ group: MOTO, key: "moto", highlight: ["17-25"] }), "age-moto"],
+  [stateMap.create({ group: MOTO, key: "moto" }), "map-moto"],
+  [counterparty.create({ group: MOTO }), "cp-moto"],
+  [roles, "roles"],
 ];
 
 const root = document.documentElement;
@@ -130,7 +150,7 @@ function buildStepper() {
   const nav = document.getElementById("stepper");
   nav.innerHTML = chapters.map((s, i) => `
     <li><button type="button" data-i="${i}" title="${s.dataset.label}">
-      <span class="dot" aria-hidden="true">${i === 0 ? "★" : i}</span><span class="name">${s.dataset.label}</span>
+      <span class="dot" aria-hidden="true">${s.dataset.glyph || i}</span><span class="name">${s.dataset.label}</span>
     </button></li>`).join("");
   navButtons = [...nav.querySelectorAll("button")];
   navButtons.forEach((b) => b.addEventListener("click", () => scrollToY(chapterY(chapters[+b.dataset.i]))));
@@ -162,9 +182,9 @@ function syncStepper() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Stops: chapters + Chapter 1 messages (side arrows and ← / →)       */
+/* Stops: chapters + The problem's messages (side arrows and ← / →)  */
 /* ------------------------------------------------------------------ */
-const STEP_OFFSET = 0.55;   // same trigger line as the Chapter 1 Scrollama
+const STEP_OFFSET = 0.55;   // same trigger line as The problem's Scrollama
 let stops = [];
 
 const chapterY = (el) => el.getBoundingClientRect().top + window.scrollY - header() + 1;
@@ -252,14 +272,14 @@ function setupScrollama() {
   const chapterScroller = scrollama();
   chapterScroller.setup({ step: "section.chapter-step", offset: 0.4 })
     .onStepEnter(({ element }) => {
-      setState({ chapter: element.id, ...(element.id === "s-start" ? { wardPlayed: true } : {}) });
+      setState({ chapter: element.id, ...(element.id === "s-start" ? { iconsPlayed: true } : {}) });
     });
 
-  // 2) Chapter 1 scrollytelling: text steps drive the sticky trend chart
+  // 2) The problem: message cards drive the pinned trend chart
   const trendScroller = scrollama();
-  trendScroller.setup({ step: "#s-who .scrolly-step", offset: STEP_OFFSET })
+  trendScroller.setup({ step: "#s-problem .scrolly-step", offset: STEP_OFFSET })
     .onStepEnter(({ element }) => {
-      document.querySelectorAll("#s-who .scrolly-step").forEach((s) => s.classList.toggle("is-active", s === element));
+      document.querySelectorAll("#s-problem .scrolly-step").forEach((s) => s.classList.toggle("is-active", s === element));
       setState(JSON.parse(element.dataset.state));
     });
 
@@ -288,7 +308,11 @@ async function init() {
   document.querySelectorAll("[data-fact]").forEach((el) => { el.textContent = facts[el.dataset.fact]; });
   renderCites();
 
-  CHARTS.forEach(([mod, name]) => mod.init(document.querySelector(`[data-viz="${name}"]`), data));
+  CHARTS.forEach(([mod, name]) => {
+    const el = document.querySelector(`[data-viz="${name}"]`);
+    if (!el) throw new Error(`Missing [data-viz="${name}"] in index.html`);
+    mod.init(el, data);
+  });
   buildStepper();
   fitStepper();
   document.fonts?.ready.then(fitStepper);

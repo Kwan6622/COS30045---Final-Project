@@ -20,11 +20,13 @@ export const SOURCES = {
     url: "https://www.abs.gov.au/",
   },
   absGeo: {
-    // TODO(team): open and check before the final submission. Boundaries came
-    // generalised via github.com/rowanhogan/australian-states (ASGS 2011 state
-    // codes); replace with ASGS 2021 (Edition 3) from ABS if time allows.
+    // The outlines on the site are the generalised copy at
+    // github.com/rowanhogan/australian-states (derived from ABS ASGS 2011
+    // states), as written in wireframe v4 page 09. TODO(team): open both links
+    // before the final submission; swap to ASGS 2021 (Edition 3) only if that
+    // file is downloaded and used.
     short: "ABS, 2011", group: "Data",
-    apa: "Australian Bureau of Statistics. (2011). <em>Australian Statistical Geography Standard (ASGS): Volume 1 – Main structure and greater capital city statistical areas, July 2011</em> (Cat. no. 1270.0.55.001) [State and territory digital boundaries]. ABS.",
+    apa: "Australian Bureau of Statistics. (2011). <em>Australian Statistical Geography Standard (ASGS): Volume 1 – Main structure and greater capital city statistical areas, July 2011</em> (Cat. no. 1270.0.55.001) [State and territory digital boundaries]. ABS. Generalised copy used: github.com/rowanhogan/australian-states.",
     url: "https://www.abs.gov.au/ausstats/abs@.nsf/mf/1270.0.55.001",
   },
   // ---------- Evidence for actions ----------

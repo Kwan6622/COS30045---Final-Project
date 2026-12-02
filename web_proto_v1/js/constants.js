@@ -25,15 +25,16 @@ export const THEMES = {
     // palette v2, as published (contrast on #FFFFFF)
     ped: "#BF4632",   // 5.1:1
     cyc: "#1E5664",   // 8.2:1
-    moto: "#3F1B58",  // 13.9:1
+    moto: "#8A2EB8",  // 6.6:1 (v4: was #3F1B58, too close to the cyclist teal for deuteranopia)
     car: "#9A9B9D",   // 2.8:1 → dashed + label
     accent: "#F2B705",
     ink: "#1F2328", bg: "#FFFFFF",
     // lighter step of each focus colour (context bars, e.g. ages under 75)
-    pedSoft: "#ECA798", cycSoft: "#77C9DD",
+    pedSoft: "#ECA798", cycSoft: "#77C9DD", motoSoft: "#D8BCEA",
     // 5-step map ramps (low → high), palette v2
     rampPed: ["#F7D1C8", "#ECA798", "#D37E6C", "#AC5442", "#703326"],
     rampCyc: ["#BAE3ED", "#77C9DD", "#2BA9C2", "#147F93", "#03515F"],
+    rampMoto: ["#EEDFF6", "#D2AEE8", "#B07AD6", "#8A2EB8", "#521B70"],
     // neutral greys, strongest → weakest (non-road-user categories)
     cat: ["#1F2328", "#454545", "#6E6E6E", "#959595", "#B8B8B8", "#E3E3E3"],
     muted: "#6E6E6E",  // reference lines, Australia line, crosshair
@@ -44,13 +45,14 @@ export const THEMES = {
     // same hues, lighter steps, on ink/asphalt #1F2328 (contrast in brackets)
     ped: "#D9735C",   // 4.9:1
     cyc: "#4FB8CF",   // 6.8:1
-    moto: "#E2D4F0",  // 11.2:1 (ladder flips: motorcyclist lightest on dark)
+    moto: "#B36BE0",  // 4.6:1 (v4: was #E2D4F0, too close to the text colour)
     car: "#6E6E6E",   // 3.1:1 → dashed + label
     accent: "#F2B705",
     ink: "#F2F2F0", bg: "#1F2328",
-    pedSoft: "#8E4A3D", cycSoft: "#1F6E7E",
+    pedSoft: "#8E4A3D", cycSoft: "#1F6E7E", motoSoft: "#5E3A78",
     rampPed: ["#F7D1C8", "#ECA798", "#D37E6C", "#AC5442", "#703326"],
     rampCyc: ["#BAE3ED", "#77C9DD", "#2BA9C2", "#147F93", "#03515F"],
+    rampMoto: ["#EEDFF6", "#D2AEE8", "#B07AD6", "#8A2EB8", "#521B70"],
     cat: ["#F2F2F0", "#C8C8C8", "#9B9B9B", "#7A7A7A", "#5A5A5A", "#3A3F46"],
     muted: "#A3A3A3",
     band: "#2B3038",
@@ -104,8 +106,8 @@ export function palette(theme = "light", cvd = "normal") {
   const s = (hex) => simulate(hex, cvd);
   const p = {
     group: { "Pedestrian": s(t.ped), "Pedal cyclist": s(t.cyc), "Motorcyclist": s(t.moto), "Car occupant": s(t.car) },
-    soft: { "Pedestrian": s(t.pedSoft), "Pedal cyclist": s(t.cycSoft) },
-    ramp: { "Pedestrian": t.rampPed.map(s), "Pedal cyclist": t.rampCyc.map(s) },
+    soft: { "Pedestrian": s(t.pedSoft), "Pedal cyclist": s(t.cycSoft), "Motorcyclist": s(t.motoSoft) },
+    ramp: { "Pedestrian": t.rampPed.map(s), "Pedal cyclist": t.rampCyc.map(s), "Motorcyclist": t.rampMoto.map(s) },
     cat: t.cat.map(s),
     accent: s(t.accent), ink: t.ink, bg: t.bg, muted: t.muted, band: t.band, onStrong: t.onStrong,
   };
@@ -118,8 +120,12 @@ export function palette(theme = "light", cvd = "normal") {
 /* ------------------------------------------------------------------ */
 /** Road-user groups in legend order = lightness ladder of the light theme. */
 export const GROUPS = ["Motorcyclist", "Pedal cyclist", "Pedestrian", "Car occupant"];
-/** The two groups the story is about (thicker lines, bigger dots). */
-export const FOCUS = ["Pedestrian", "Pedal cyclist"];
+/** The three groups the story is about (v4: motorcyclists added after the
+ *  teacher's feedback); car occupants are the comparison. */
+export const FOCUS = ["Pedestrian", "Pedal cyclist", "Motorcyclist"];
+/** Short keys used in state names and element ids (map_ped_sel, ageMeasure_cyc…). */
+export const KEY = { "Pedestrian": "ped", "Pedal cyclist": "cyc", "Motorcyclist": "moto" };
+export const GROUP_OF = { ped: "Pedestrian", cyc: "Pedal cyclist", moto: "Motorcyclist" };
 /** Stroke dash per group: car occupants are always dashed (palette rule). */
 export const GROUP_DASH = { "Car occupant": "6 4" };
 /** Marker shape per group (d3.symbol type name), the same on every chart, so
@@ -155,8 +161,10 @@ export const STATE_TILES = {
  *  break) to 2019 (before COVID). */
 export const BASE_YEAR = 2012;
 export const END_YEAR = 2019;
-/** Days from 1 Jan 2011 to 31 Dec 2021, for "beds filled every day". */
-export const DAYS_2011_2021 = 4018;
+/** The hook year: the last year before COVID (2019 had 365 days). */
+export const HOOK_YEAR = 2019;
+/** Most states a reader can compare on a chapter map at once. */
+export const MAX_STATES = 4;
 
 export const DATA = {
   groupYear: "data/group_year.csv",
@@ -164,26 +172,27 @@ export const DATA = {
   counterparty: "data/counterparty.csv",
   season: "data/season.csv",
   age: "data/age.csv",
-  stateYear: "data/state_year.csv",
+  stateYear: "data/state_year.csv",   // v4: + motorcyclists
 };
-/** Optional state outlines (ABS ASGS 2021, generalised, property "code").
- *  null = not added yet: Chapter 4 then draws the equal-area tile grid. */
+/** State outlines (github.com/rowanhogan/australian-states, derived from ABS
+ *  ASGS 2011 states, generalised; property "code"). If the file is missing the
+ *  map draws the equal-area tile grid instead. */
 export const GEO = { states: "data/states.geojson" };
 
-/** Initial app state. Charts read it in update(state); only main.js changes it. */
+/** Initial app state. Charts read it in update(state); only main.js changes it.
+ *  v4: one chapter per road user, so each chapter has its own keys
+ *  (<key> = ped | cyc | moto). */
 export const INITIAL_STATE = {
   theme: "light",         // "light" | "dark" (saved choice or OS setting, see main.js)
   cvd: "normal",          // key of CVD_MODES
   chapter: "s-start",     // set by Scrollama
   width: 0,               // viewport width, so charts redraw on resize
-  wardPlayed: false,      // hero animation runs once
-  trendMode: "index",     // "index" (2012 = 100) | "hosp" | "rate" (per 100,000 people)
-  trendFocus: null,       // a group to highlight, set by the Ch1 scrolly steps
-  sevMeasure: "los",      // "los" | "died_rate" | "ratio"
-  ageGroup: "Pedestrian",
-  ageMeasure: "los",      // "los" | "died_rate" | "rate"
-  mapGroup: "Pedestrian",
-  mapState: "NT",
-  mapView: "map",         // "map" | "bars" (ranking)
-  role: "driver",         // "driver" | "walk" | "cycle" | "policy"
+  iconsPlayed: false,     // Start: icons fill in once
+  trendMode: "hosp",      // The problem: "hosp" | "rate" (per 100,000) | "index" (2012 = 100)
+  trendFocus: null,       // a group to highlight, set by the scrolly message cards
+  ageMeasure_ped: "los", ageMeasure_cyc: "rate", ageMeasure_moto: "rate",   // "los" | "died_rate" | "rate"
+  map_ped_view: "map", map_cyc_view: "map", map_moto_view: "map",         // "map" | "bars"
+  map_ped_sel: ["NT"], map_cyc_sel: ["ACT"], map_moto_sel: ["NT"],        // up to MAX_STATES states
+  map_ped_focus: "NT", map_cyc_focus: "ACT", map_moto_focus: "NT",       // the state drawn dark in the trend
+  role: "driver",         // "driver" | "walk" | "cycle" | "moto" | "policy"
 };
