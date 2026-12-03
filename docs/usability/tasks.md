@@ -8,10 +8,10 @@ Rules from W9 *Validation*:
 - Each task has a clear **completion criterion**, so success can be scored.
 - After each task the participant rates difficulty and confidence (`questionnaires.md` Part B).
 
-**Moderator only:** the expected answers were checked against the web_proto_v2 data on 2/12/2026 (BITRE 2011–2021, ABS population). **If the data or text changes, re-check every answer before testing.**
+**Moderator only:** the expected answers were checked against the web_proto_v2 data on 2/12/2026 and again on 3/12/2026 (BITRE 2011–2021, ABS population). **If the data or text changes, re-check every answer before testing.**
 
 **Order and scoring:**
-- Give the *Task card* text only, one card at a time, in story order.
+- Give the *Task card* text only, one card at a time, in story order: 1, 2, 3, 4, 5, 6 … 15 (Task 5 opens the Pedestrians chapter).
 - Tasks 1–11 check reading and using the charts, 12–14 check navigation, settings and sources, and 15 checks the message.
 - Scores: ✓ = meets the criterion · partial = right idea but outside the range, or needed a hint · ✗ = wrong or gave up · skipped.
 - "Max time" is when to offer to move on; do not show it to the participant.
@@ -70,18 +70,21 @@ Rules from W9 *Validation*:
 | Watch for | Comparing with the dotted average line instead of car occupants |
 | Max time | 2 min |
 
-### Task 5: Risk of dying
-**Task card:** *Of everyone admitted to hospital after a crash, which group of road users is least likely to die within 30 days?*
+## Pedestrians
+
+### Task 5: Risk of dying (changed 3/12/2026)
+**Task card:** *Among pedestrians, which age group is most likely to die within 30 days?*
 
 | | |
 |---|---|
-| Expected answer | **Cyclists, 0.2%** (pedestrians 2.2%, car occupants 0.6%) |
-| Completion | Names cyclists |
-| Where | Severity chart, "Died within 30 days" |
-| Watch for | Answering from the days view; ask "How did you know?" |
+| Expected answer | **75 and over, 6.2%** (about 1 in 16). Next: 65–74, 3.0%. |
+| Completion | Names 75+ (✓); a value of 6–6.3% or "1 in 16" is a plus, not required |
+| Where | Pedestrian "Who" bar chart, "Died within 30 days" (06) |
+| Tests | Finding and switching the measure on the age chart |
+| Watch for | Answering from the default "Days in hospital" view (also 75+, so ask "How did you know?" and note which view they used); reading "1 in 16" from the sentence above the chart instead of the chart |
 | Max time | 2 min |
 
-## Pedestrians
+Task 5 is in the Pedestrians chapter, so give it after Task 4 (the participant has to scroll into the chapter). The old Task 5 (which road user is least likely to die) was dropped because testers could not answer it from the site.
 
 ### Task 6: Where (per person and by number)
 **Task card:** *Which state or territory has the highest rate of pedestrian hospitalisations for its population? Which one has the most pedestrian hospitalisations in total?*
@@ -110,11 +113,11 @@ Rules from W9 *Validation*:
 
 | | |
 |---|---|
-| Expected answer | **Higher in every year** (e.g. 2019: 12.5 vs 10.4 per 100,000; close in 2012–2014). NSW appears as a second grey line. |
+| Expected answer | **Higher in every year** (e.g. 2019: 12.5 vs 10.4 per 100,000; close in 2012–2014 and 2020). With NSW added, the line chart shows two red lines, Vic solid and NSW dashed, each labelled, plus the grey dashed Australia line. |
 | Completion | Says "higher" (✓); "about the same" = partial; second state added (note separately) |
-| Where | Map → detail line chart, multi-select up to 4 states (09, 10) |
-| Tests | Discovering that states are clickable; multi-select; keyboard (Space / Enter) |
-| Watch for | Not realising the map is clickable; clicking replaces instead of adds |
+| Where | Click Vic on the map → ranking + line chart; to add NSW, **drag over the Vic and NSW bars** in the ranking (they are next to each other, 2nd and 3rd), or Tab to NSW and press **Space** (09, 10) |
+| Tests | Discovering that states are clickable; finding the drag / Space multi-select (up to 4 states) |
+| Watch for | Not realising the map is clickable; clicking the NSW bar, which **replaces** Vic (this is the designed behaviour for a click, so note whether they read the "drag over several bars" hint) |
 | Max time | 3 min |
 
 ## Cyclists
@@ -194,7 +197,7 @@ Rules from W9 *Validation*:
 
 | | |
 |---|---|
-| Coding | 1 point for each idea: ① it is not getting safer outside the car ② cyclist hospitalisations rose the most, even per person ③ pedestrians stay in hospital the longest, older pedestrians most of all ④ many injuries involve no collision (cyclists, motorcyclists) ⑤ at least one action (30 km/h where people walk, slow down, leave 1 m when passing a bike, cycling lanes, be seen in winter, protective gear) |
+| Coding | 1 point for each idea: ① it is not getting safer outside the car ② cyclist hospitalisations rose the most, even per person ③ pedestrians stay in hospital the longest, older pedestrians most of all ④ many injuries involve no collision (cyclists, motorcyclists) ⑤ at least one action on the site (30–40 km/h where people walk, slow down near people on foot, footpaths and safe crossings, leave 1 m when passing a bike, cycling lanes and traffic calming, bright clothing, helmet and bike lights) |
 | Completion | ✓ = 3+ points including an action; partial = 1–2 points; ✗ = 0 |
 | Max time | 2 min (no looking back at the site) |
 
@@ -208,10 +211,10 @@ Rules from W9 *Validation*:
 | 2 | Cyclists, +29.9% |
 | 3 | Motorcyclists rose a little (+3.6% per 100k); pedestrians fell (−8.9% per 100k) |
 | 4 | Pedestrian, 9.2 vs 4.7 days (about twice) |
-| 5 | Cyclists (0.2%) |
+| 5 | Pedestrians 75+, 6.2% (1 in 16) |
 | 6 | NT per person; NSW in total |
 | 7 | 75+, 16.0 days |
-| 8 | Victoria higher every year; NSW added as a second line |
+| 8 | Victoria higher every year; NSW added by dragging over the bars or Space (red dashed line) |
 | 9 | No collision, 44.3% |
 | 10 | Cyclists lowest July; pedestrians highest May (June close) |
 | 11 | 17–25 (not 40–64) |

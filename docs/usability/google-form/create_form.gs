@@ -12,7 +12,7 @@
  */
 
 // Paste the address participants should open (e.g. the deployed site on Mercury or GitHub Pages).
-const SITE_URL = 'PASTE_SITE_URL_HERE';
+const SITE_URL = 'https://cuongidol26.github.io/COS30045---Final-Project/web_proto_v1/?theme=light';
 const FORM_TITLE = 'Outside the Car: usability test (v5)';
 
 const SEQ = ['Very difficult', 'Very easy'];          // B1, 1-7 (Sauro & Dumas, 2009)
@@ -40,9 +40,10 @@ const TASKS = [
     { type: 'mc', text: 'If a pedestrian and a person in a car are both hurt in a crash, who usually stays in hospital longer, and by how much?',
       choices: ['The person in the car, about twice as long', 'About the same', 'The pedestrian, about twice as long', 'The pedestrian, about ten times as long'],
       correct: 'The pedestrian, about twice as long' }] },
-  { id: 5, part: 'The problem', title: 'Risk of dying', qs: [
-    { type: 'mc', text: 'Of everyone admitted to hospital after a crash, which group of road users is LEAST likely to die within 30 days?',
-      choices: ['Pedestrians', 'Cyclists', 'Motorcyclists', 'People in cars'], correct: 'Cyclists' }] },
+  { id: 5, part: 'Pedestrians', title: 'Risk of dying', qs: [
+    { type: 'mc', text: 'Among pedestrians, which age group is most likely to die within 30 days?',
+      choices: ['17-25, about 1.5%', '40-64, about 1.8%', '65-74, about 3%', '75 and over, about 6%'],
+      correct: '75 and over, about 6%' }] },
   { id: 6, part: 'Pedestrians', title: 'Where', qs: [
     { type: 'mc', text: 'Which state or territory has the highest rate of pedestrian hospitalisations FOR ITS POPULATION?',
       choices: ['New South Wales', 'Victoria', 'Northern Territory', 'Australian Capital Territory'], correct: 'Northern Territory' },
@@ -56,7 +57,9 @@ const TASKS = [
       choices: ['Higher in every year', 'Lower in every year', 'About the same', 'Higher in some years, lower in others'], correct: 'Higher in every year' },
     { type: 'mc', text: 'Now try to add New South Wales to the comparison. What happened?',
       choices: ['Both states were shown together', 'New South Wales replaced Victoria', 'Nothing happened', 'I did not try'],
-      correct: 'Both states were shown together' }] },
+      correct: 'Both states were shown together' },
+    { type: 'check', text: 'How did you try to add it? (tick all you tried)',
+      choices: ['Clicked a state on the map', 'Clicked a bar in the ranking', 'Dragged over bars in the ranking', 'Used the keyboard (Space)'] }] },
   { id: 9, part: 'Cyclists', title: 'What they collided with', qs: [
     { type: 'mc', text: 'When cyclists end up in hospital, what were they most often in a crash with?',
       choices: ['A car, pick-up truck or van', 'Nothing: no collision, such as a fall', 'A truck or bus', 'Another cyclist'],
@@ -146,24 +149,24 @@ function createUsabilityForm() {
     consent.createChoice('I have read this and agree to take part', FormApp.PageNavigationType.CONTINUE),
     consent.createChoice('I do not want to take part', FormApp.PageNavigationType.SUBMIT),
   ]);
-  form.addTextItem().setTitle('Participant code (given by the team, e.g. P3)').setRequired(false);
+  form.addTextItem().setTitle('Participant code (given by the team, e.g. P3)').setRequired(true);
 
   // ---- Part A: about you ----
   form.addPageBreakItem().setTitle('Part A: About you')
-    .setHelpText('Only used to describe the group of participants. Skip any you prefer not to answer.');
-  mc(form, 'A1. Age group', ['18-24', '25-39', '40-64', '65+', 'Prefer not to say'], false);
+    .setHelpText('Only used to describe the group of participants. Every question is required; choose "Prefer not to say" where you prefer not to answer.');
+  mc(form, 'A1. Age group', ['18-24', '25-39', '40-64', '65+', 'Prefer not to say'], true);
   form.addCheckboxItem().setTitle('A2. How do you usually get around? (tick all that apply)')
-    .setChoiceValues(['Walk', 'Bicycle / e-bike', 'Motorbike / scooter', 'Car (driver)', 'Car (passenger)', 'Public transport']);
+    .setChoiceValues(['Walk', 'Bicycle / e-bike', 'Motorbike / scooter', 'Car (driver)', 'Car (passenger)', 'Public transport']).setRequired(true);
   mc(form, 'A3. How often do you read charts or data stories (news graphics, dashboards, reports)?',
-    ['Never', 'A few times a year', 'Monthly', 'Weekly', 'Daily'], false);
+    ['Never', 'A few times a year', 'Monthly', 'Weekly', 'Daily', 'Prefer not to say'], true);
   form.addScaleItem().setTitle('A4. How confident are you reading line charts, bar charts and maps?')
-    .setBounds(1, 5).setLabels('Not at all', 'Very');
-  mc(form, 'A5. Do you know what "per 100,000 people" means?', ['Yes', 'Roughly', 'No'], false);
+    .setBounds(1, 5).setLabels('Not at all', 'Very').setRequired(true);
+  mc(form, 'A5. Do you know what "per 100,000 people" means?', ['Yes', 'Roughly', 'No', 'Prefer not to say'], true);
   mc(form, 'A6. Do you have any difficulty seeing colours (e.g. red-green colour blindness)?',
-    ['Yes', 'No', 'Not sure', 'Prefer not to say'], false);
-  mc(form, 'A7. Have you seen this website before?', ['Yes', 'No'], false);
+    ['Yes', 'No', 'Not sure', 'Prefer not to say'], true);
+  mc(form, 'A7. Have you seen this website before?', ['Yes', 'No', 'Prefer not to say'], true);
   form.addMultipleChoiceItem().setTitle('Device you are using now')
-    .setChoiceValues(['Laptop / desktop', 'Tablet', 'Phone']);
+    .setChoiceValues(['Laptop / desktop', 'Tablet', 'Phone']).setRequired(true);
 
   // ---- Before the tasks ----
   form.addPageBreakItem().setTitle('Before you start')
@@ -171,14 +174,14 @@ function createUsabilityForm() {
       'First, look around the site for about 3 minutes as you normally would. Then come back and do the tasks one by one. ' +
       'Use the website to answer; there are no trick questions. If you cannot find an answer, choose "I could not find this" ' +
       'or "Other" and say what happened.');
-  form.addParagraphTextItem().setTitle('First impression: what do you think the website is about? (one sentence)');
+  form.addParagraphTextItem().setTitle('First impression: what do you think the website is about? (one sentence)').setRequired(true);
 
   // ---- Tasks ----
   TASKS.forEach((t) => {
     form.addPageBreakItem().setTitle(`Task ${t.id} of ${TASKS.length}: ${t.title}`).setHelpText(`Part of the site: ${t.part}`);
     t.qs.forEach((q) => {
       if (q.type === 'mc') mc(form, q.text, q.choices, true, true);
-      else if (q.type === 'check') form.addCheckboxItem().setTitle(q.text).setChoiceValues(q.choices).showOtherOption(true);
+      else if (q.type === 'check') form.addCheckboxItem().setTitle(q.text).setChoiceValues(q.choices).showOtherOption(true).setRequired(true);
       else form.addParagraphTextItem().setTitle(q.text).setRequired(true);
     });
     if (t.noRating) return;
@@ -186,7 +189,7 @@ function createUsabilityForm() {
       .setBounds(1, 7).setLabels(SEQ[0], SEQ[1]).setRequired(true);
     form.addScaleItem().setTitle(`Task ${t.id}: how confident are you that your answer is correct?`)
       .setBounds(1, 7).setLabels(CONF[0], CONF[1]).setRequired(true);
-    form.addParagraphTextItem().setTitle(`Task ${t.id}: if it was difficult, what made it difficult? (optional)`);
+    form.addParagraphTextItem().setTitle(`Task ${t.id}: what, if anything, made it difficult? (write "nothing" if it was easy)`).setRequired(true);
   });
 
   // ---- Part C: SUS ----
@@ -199,16 +202,17 @@ function createUsabilityForm() {
   form.addPageBreakItem().setTitle('Part D: The charts and the story');
   form.addGridItem().setTitle('How much do you agree?')
     .setRows(VIS).setColumns(AGREE5).setRequired(true);
-  form.addTextItem().setTitle('D18. Which chart was the EASIEST to understand?');
-  form.addTextItem().setTitle('D19. Which chart was the HARDEST to understand?');
+  form.addTextItem().setTitle('D18. Which chart was the EASIEST to understand?').setRequired(true);
+  form.addTextItem().setTitle('D19. Which chart was the HARDEST to understand?').setRequired(true);
   const d20 = form.addMultipleChoiceItem().setTitle('D20. Which road-user section told you the most?')
     .setChoiceValues(['Pedestrians', 'Cyclists', 'Motorcyclists']);
-  d20.setRequired(false);
-  form.addParagraphTextItem().setTitle('Why?');
-  form.addParagraphTextItem().setTitle('D21. One thing you would change:');
+  d20.setRequired(true);
+  form.addParagraphTextItem().setTitle('Why?').setRequired(true);
+  form.addParagraphTextItem().setTitle('D21. One thing you would change:').setRequired(true);
 
   // ---- Part E: a few debrief questions (written version) ----
-  form.addPageBreakItem().setTitle('Part E: A few last questions (all optional)');
+  form.addPageBreakItem().setTitle('Part E: A few last questions')
+    .setHelpText('A short answer is fine. If you have nothing to add, write "nothing".');
   [
     'E1. Motorcyclist hospitalisations rose 15.5%, but only 3.6% per 100,000 people. Did that difference make sense to you?',
     'E2. The heading says "It is not getting safer". Did the charts convince you of that? Why or why not?',
@@ -217,7 +221,7 @@ function createUsabilityForm() {
     'E5. Were any words unclear? (e.g. "per 100,000", "change since 2012", "collided with", "died within 30 days")',
     'E6. Who do you think this website is for? Would you share it with anyone?',
     'E7. Anything else you would like to tell us?',
-  ].forEach((q) => form.addParagraphTextItem().setTitle(q));
+  ].forEach((q) => form.addParagraphTextItem().setTitle(q).setRequired(true));
 
   // ---- Responses go to a Sheet, with an answer key tab for the team ----
   const ss = SpreadsheetApp.create(`${FORM_TITLE} (responses)`);

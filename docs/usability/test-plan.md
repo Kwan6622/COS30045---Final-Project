@@ -25,7 +25,7 @@ Success targets (for discussion in §4.2, not pass/fail): ≥ 80 % task success,
 
 ## 2. Method
 
-- **Before users:** team inspection with the heuristic checklist (a cheap way to find problems without using participants' time).
+- **Before users:** a quick team inspection with the heuristic checklist: two team members, about 15 minutes, using the "Quick run" in `heuristic-checklist.md` (a cheap way to find problems without using participants' time). Fix anything rated 3–4 before the first participant.
 - **With users:** moderated, task-based test with **think-aloud**: the participant says what they are looking at and thinking while they do each task. One rating after each task, then questionnaires and a short interview.
 - **Two rounds:** round 1 with the current prototype, fix the problems, then round 2 with the revised site. Record both in `results/round-1.md` and `results/round-2.md` and keep before/after screenshots for the iteration section of the Design Book.
 - **Setting:** in person or on a video call with screen sharing; laptop, Chrome or Edge, full-screen window. Run **one session on a phone** each round (responsive layout) and **one keyboard-only session** each round.
@@ -44,7 +44,7 @@ Success targets (for discussion in §4.2, not pass/fail): ≥ 80 % task success,
 
 ## 4. Materials
 
-- Laptop with the site running (`python -m http.server 8001 --directory web_proto_v1`, then open http://localhost:8001). **Clear the saved theme first** (open DevTools → Application → Local storage → delete `theme` and `cvd`) so every participant starts in light mode.
+- Laptop with the site running (`python -m http.server 8003 --directory web_proto_v2`, then open **http://localhost:8003/?theme=light**), or the deployed site with `?theme=light` added. **Clear the saved settings first** (DevTools → Application → Local storage → delete `theme` and `cvd`). The site follows the computer's light / dark setting when nothing is saved, so without `?theme=light` a laptop in dark mode would start the site dark and Task 13A would not work.
 - Phone (for the phone session), with the site on the same network or deployed.
 - Printed or on-screen: explanatory statement (§7), consent form (§8), task cards (one task per card, from `tasks.md`), questionnaires.
 - Recording sheet (§9), stopwatch, optional screen/audio recording **only if** the participant agrees on the consent form.

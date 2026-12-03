@@ -60,7 +60,7 @@ B3. *(Ask only if B1 ≤ 4)* "What made it difficult?"
 | 2 Fastest growth | The problem (04) |  |  |  |  |  |
 | 3 Allowing for population | The problem, per 100,000 (04) |  |  |  |  |  |
 | 4 How badly hurt | The problem, severity |  |  |  |  |  |
-| 5 Risk of dying | The problem, severity |  |  |  |  |  |
+| 5 Risk of dying (75+) | Pedestrians, Who, "Died within 30 days" (06) |  |  |  |  |  |
 | 6 Where (rate vs total) | Pedestrians, map (06, 09) |  |  |  |  |  |
 | 7 Older pedestrians | Pedestrians, Who (06) |  |  |  |  |  |
 | 8 State vs Australia | Map multi-select (09, 10) |  |  |  |  |  |
@@ -133,11 +133,13 @@ Item 1 ("use frequently") fits a one-off story site poorly. Keep it so the score
 
 Reverse-score V13 (6 − answer) before taking the mean.
 
-D18. Which chart was **easiest** to understand? ______  Which was **hardest**? ______ (show the stepper as a prompt)
+D18. Which chart was **easiest** to understand? ______ (show the stepper as a prompt)
 
-D19. Which road-user section told you the most? ☐ Pedestrians ☐ Cyclists ☐ Motorcyclists. Why? ____________________
+D19. Which chart was **hardest** to understand? ______
 
-D20. One thing you would **change**: ____________________________________________
+D20. Which road-user section told you the most? ☐ Pedestrians ☐ Cyclists ☐ Motorcyclists. Why? ____________________
+
+D21. One thing you would **change**: ____________________________________________
 
 ---
 
@@ -156,7 +158,7 @@ E5. The heading says "It is not getting safer". Did the charts convince you of t
 E6. In the "collided with" charts, what do you think "Other or not recorded" means?
 E7. Was there anything you did not believe, or wanted to check? Did you notice the sources and the References page?
 E8. Was there a moment you felt lost or unsure what to do next? *(Show a screenshot of that part if needed.)*
-E9. On the map, did you try selecting more than one state, or dragging over the bars in the ranking? What did you expect to happen?
+E9. On the map, did you try selecting more than one state, or dragging over the bars in the ranking? What did you expect to happen when you clicked a second state?
 E10. Did you notice the section bar at the top and the arrows on the side? Did you use them? Why or why not?
 E11. Were any words unclear? *(e.g. "hospitalisations", "per 100,000", "change since 2012", "collided with", "no collision", "died within 30 days")*
 E12. The motorcyclist section has no month chart. Did it feel as complete as the other two?
