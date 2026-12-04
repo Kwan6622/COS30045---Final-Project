@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outside the Car</title>
+  <meta name="description" content="Who pays the price on Australia's roads? An interactive story about pedestrians, cyclists and motorcyclists hospitalised after road crashes in Australia, 2011–2021 (BITRE data).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Apply the saved theme / colour-vision view before anything is drawn (no flash).
+    // ?theme=dark|light and ?cvd=… override, for screenshots.
+    try {
+      const q = new URLSearchParams(location.search), root = document.documentElement;
+      root.dataset.theme = q.get("theme") || localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      root.dataset.cvd = q.get("cvd") || localStorage.getItem("cvd") || "normal";
+    } catch (e) { document.documentElement.dataset.theme = "light"; }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Stepper: every chapter name; click to jump. The current chapter is set by Scrollama. -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#s-start">Outside the&nbsp;<span>Car</span></a>
+      <nav class="chapters" aria-label="Story chapters">
+        <ol class="stepper" id="stepper"></ol>
+      </nav>
+      <div class="prefs">
+        <a class="ref-link" href="references.html">References</a>
+        <button class="theme-btn" id="theme-btn" type="button" aria-pressed="false">
+          <span class="icon" aria-hidden="true">☾</span><span class="label">Dark</span>
+        </button>
+        <label class="cvd-label" for="cvd-select">Colour vision</label>
+        <select class="cvd-select" id="cvd-select" title="Preview the charts as seen with each type of colour blindness"></select>
+      </div>
+    </div>
+    <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  </header>
+
+  <main id="main">
+    <!-- ============ START ============ -->
+    <section class="chapter-step hero" id="s-start" data-label="Start" data-glyph="★" aria-label="Start">
+      <div class="wrap">
+        <p class="eyebrow">People walking, cycling or riding a motorbike, hospitalised after road crashes · Australia 2011–2021</p>
+        <h1><span class="h1-big">Every <span data-fact="hookMinutes">…</span> minutes</span> <span class="h1-sub">a road crash puts someone walking, cycling or riding a motorbike in hospital.</span></h1>
+        <p class="hook-note">In <span data-fact="hookYear">…</span>, before COVID: <span data-fact="hookTotal">…</span> hospitalisations ÷ 525,600 minutes = one every <span data-fact="hookExact">…</span> minutes.</p>
+        <p class="lede">News about road safety counts deaths. Many more people survive a crash and end up in hospital. This story is about the people with no car around them: <span class="hl-ped">pedestrians</span>, <span class="hl-cyc">cyclists</span> and <span class="hl-moto">motorcyclists</span>.</p>
+        <p class="audience">It is for everyone who uses Australian roads: if you drive, walk, ride, or help decide how roads are built, the summary at the end has a part written for you.</p>
+        <figure class="chart-card icons" data-viz="icons">
+          <figcaption class="chart-title">One icon ≈ 1 hospitalisation per day, <span data-fact="hookYear">…</span></figcaption>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a row, or Tab to the chart and use ↑ ↓ to move between road users.</p>
+          <p class="chart-note">Footprint = pedestrians, bicycle = cyclists, helmet = motorcyclists. Rounded per row: <span data-fact="hookIcons">…</span> icons for an exact <span data-fact="hookPerDay">…</span> a day. A hospitalisation is an admission, not a person: one person can be admitted twice. Source: <span class="cite" data-ref="bitre"></span>.</p>
+        </figure>
+        <aside class="insight one">
+          <div><h3>What is being done</h3><p>Australia's National Road Safety Strategy aims to cut serious injuries by at least 30% by 2030 <span class="cite" data-ref="nrss"></span>. Hospital stays like these are what that target is about: a 30% cut would mean one hospitalisation every <strong><span data-fact="hookTarget">…</span> minutes</strong> instead of every <span data-fact="hookMinutes">…</span>.</p></div>
+        </aside>
+        <p class="message">Outside the car, your body is the only crumple zone, so the road has to protect it.</p>
+        <p class="howto">Scroll down (mouse, <kbd>↓</kbd> or <kbd>Space</kbd>) to read the story, or use the arrow buttons on the right / <kbd>→</kbd> and <kbd>←</kbd> (when nothing is selected) to go to the next or previous part. The bar at the top takes you to any chapter. <span class="scroll-cue" aria-hidden="true">↓</span></p>
+      </div>
+    </section>
+
+    <!-- ============ THE PROBLEM (scrollytelling) ============ -->
+    <section class="chapter-step chapter" id="s-problem" data-label="The problem" data-glyph="↗" aria-label="The problem">
+      <div class="wrap">
+        <p class="chapter-num">The problem · Is it getting worse?</p>
+        <h2>It is not getting safer</h2>
+        <p class="lede">Cyclist and motorcyclist hospitalisations climbed, and pedestrian hospitalisations never really fell.</p>
+        <div class="scrolly">
+          <div class="scrolly-graphic">
+            <figure class="chart-card" data-viz="trend">
+              <figcaption class="chart-title">Road-crash hospitalisations by road user, Australia, 2011–2021</figcaption>
+              <div class="chart"></div>
+              <div class="controls" data-state-key="trendMode" role="group" aria-label="Scale">
+                <button type="button" class="chip" data-value="index">Change since 2012</button>
+                <button type="button" class="chip" data-value="hosp">Hospitalisations</button>
+                <button type="button" class="chip" data-value="rate">Per 100,000 people</button>
+              </div>
+              <p class="howto-chart"><strong>How to use:</strong> hover or tap a year, or Tab to the chart and use ← → to read every road user for that year.</p>
+              <p class="chart-note">Per 100,000 uses ABS resident population. Car occupants: <span data-fact="carChange">…</span> hospitalisations, <span data-fact="carRateChange">…</span> per 100,000 (2012→2019). Other road users (<span data-fact="otherShare">…</span> of hospitalisations) not shown. Sources: <span class="cite" data-ref="bitre"></span>; <span class="cite" data-ref="abs"></span>.</p>
+            </figure>
+          </div>
+          <div class="scrolly-text">
+            <div class="scrolly-step" data-state='{"trendMode":"index","trendFocus":null}'>
+              <div class="step-card">
+                <p>Each line is one road user. <strong>Change since 2012:</strong> every line starts at 100, so you can compare how fast each one grew.</p>
+                <p class="key"><span class="hl-ped">● red circles</span> = pedestrians · <span class="hl-cyc">■ teal squares</span> = cyclists · <span class="hl-moto">▲ purple triangles</span> = motorcyclists · ◆ dashed grey diamonds = people in cars, for comparison.</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"index","trendFocus":"Pedal cyclist"}'>
+              <div class="step-card">
+                <p><span class="hl-cyc">Cyclist</span> hospitalisations rose <strong data-fact="cycChangeN">…</strong> from 2012 to 2019, the fastest of any road user, and still <strong data-fact="cycRateChangeN">…</strong> per 100,000 people.</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"index","trendFocus":"Motorcyclist"}'>
+              <div class="step-card">
+                <p><span class="hl-moto">Motorcyclist</span> hospitalisations: <strong data-fact="motoChange">…</strong> from 2012 to 2019, but only <strong data-fact="motoRateChange">…</strong> per 100,000 people.</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"index","trendFocus":"Pedestrian"}'>
+              <div class="step-card">
+                <p><span class="hl-ped">Pedestrian</span> hospitalisations: <strong data-fact="pedChange">…</strong>. Per 100,000 people, the rate fell <strong data-fact="pedRateChangeN">…</strong>, but pedestrians stay in hospital the longest (next chapter).</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"rate","trendFocus":null}'>
+              <div class="step-card">
+                <p><strong>Per 100,000 people.</strong> Australia's population grew <strong data-fact="popGrowth">…</strong> from 2012 to 2019, so counts can rise even when the risk per person does not. For motorcyclists, most of the rise follows population growth.</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"hosp","trendFocus":null}'>
+              <div class="step-card">
+                <p>The grey band is <strong>COVID</strong> (2020–21): people travelled differently, so we compare 2012 with 2019. The dotted line marks a change in how NSW counted hospitalisations in 2017.</p>
+              </div>
+            </div>
+            <div class="scrolly-step" data-state='{"trendMode":"hosp","trendFocus":null}'>
+              <div class="step-card">
+                <p>In <span data-fact="hookYear">…</span>, <strong data-fact="hookTotal">…</strong> hospitalisations involved someone outside a car. People in cars are still the largest group, but they have a car around them. Try the buttons under the chart.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="table-slot" data-part="trend-table"></div>
+        <aside class="insight one">
+          <div><h3>What it means</h3><p>Counts grow with the population, so every growth number in this story comes with its rate per 100,000 people. We do not know how many people walk, cycle or ride, or how far, so part of a rise may simply be more people using the road that way.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ PEDESTRIANS: Where → Who → How → When ============ -->
+    <section class="chapter-step chapter" id="s-ped" data-label="Pedestrians" data-glyph="●" aria-label="Pedestrians">
+      <div class="wrap">
+        <p class="kicker kicker-ped"><span aria-hidden="true">●</span> Pedestrians</p>
+        <h2>Pedestrians are few, but they stay in hospital the longest</h2>
+        <p class="lede"><span data-fact="pedHospShare">…</span> of road-crash hospitalisations, <span data-fact="pedBedShare">…</span> of the days in hospital. <span data-fact="pedChange">…</span> hospitalisations from 2012 to 2019 (<span data-fact="pedRateChange">…</span> per 100,000).</p>
+        <div class="stat-strip">
+          <div class="stat"><div class="value hl-ped"><span data-fact="pedLos">…</span> days</div><div class="label">in hospital on average (car occupants <span data-fact="carLos">…</span>)</div></div>
+          <div class="stat"><div class="value hl-ped" data-fact="pedBedShare">…</div><div class="label">of the days in hospital, from <span data-fact="pedHospShare">…</span> of hospitalisations</div></div>
+          <div class="stat"><div class="value hl-ped" data-fact="ped2019">…</div><div class="label">hospitalisations in 2019</div></div>
+        </div>
+
+        <h3 class="card-h"><span class="n">1</span><span class="t">Where · the Northern Territory is highest per person</span></h3>
+        <div class="map-block" data-viz="map-ped">
+          <div class="map-head">
+            <div class="controls" data-state-key="map_ped_view" role="group" aria-label="View">
+              <button type="button" class="chip" data-value="map">Map</button>
+              <button type="button" class="chip" data-value="bars">Ranking (bar chart)</button>
+            </div>
+            <div class="sel-chips" data-part="chips" aria-label="States in the trend"></div>
+          </div>
+          <div class="split">
+            <figure class="chart-card">
+              <figcaption class="chart-title">Pedestrians per 100,000 people per year, 2011–2021</figcaption>
+              <p class="takeaway" data-part="takeaway"></p>
+              <button type="button" class="back-btn" data-part="back" hidden>← Back to map</button>
+              <div class="chart" data-part="map"></div>
+              <div class="ramp-legend" data-part="legend"></div>
+              <p class="howto-chart" data-part="howto"></p>
+            </figure>
+            <figure class="chart-card">
+              <figcaption class="chart-title" data-part="detail-title"></figcaption>
+              <div class="chart" data-part="detail"></div>
+              <p class="chart-note">Chosen states: grey; the last one you picked: dark and thick; Australia: dashed.</p>
+            </figure>
+          </div>
+          <p class="chart-note">Shades are for pedestrians only: each chapter has its own scale, so do not compare shades between chapters. Rates are not age-standardised (BITRE does not publish state × age × road user). Small states and territories (NT, ACT, Tas) have few hospitalisations, so their yearly rates jump around; the map uses the 11-year average. Sources: <span class="cite" data-ref="bitre"></span>; <span class="cite" data-ref="abs"></span>; state boundaries <span class="cite" data-ref="absGeo"></span>, generalised.</p>
+        </div>
+
+        <h3 class="card-h"><span class="n">2</span><span class="t">Who · age 75+: the highest rate and the longest stay</span></h3>
+        <p class="body">Age 75+: <strong><span data-fact="oldRate">…</span> per 100,000</strong> (the highest rate) and <strong><span data-fact="oldLos">…</span> days</strong> in hospital (the longest stay). They are <span data-fact="oldShareHosp">…</span> of pedestrian hospitalisations but <span data-fact="oldShareBed">…</span> of the days in hospital.</p>
+        <div class="controls" data-state-key="ageMeasure_ped" role="group" aria-label="Measure">
+          <button type="button" class="chip" data-value="los">Days in hospital</button>
+          <button type="button" class="chip" data-value="died_rate">Died within 30 days</button>
+          <button type="button" class="chip" data-value="rate">Per 100,000 people</button>
+        </div>
+        <figure class="chart-card" data-viz="age-ped">
+          <figcaption class="chart-title">By age group</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a bar, or Tab to the chart (it starts on 75+) and use ← → between ages; the buttons above change the measure.</p>
+          <p class="chart-note">Per 100,000 uses ABS population <span class="cite" data-ref="abs"></span>. "≈" = estimate, because BITRE and ABS use different age bands. Days in hospital include the stays of patients who died. Deaths are counted from January 2011 to June 2020 only: none are recorded after that (see References).</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">3</span><span class="t">How · <span data-fact="pedCar">…</span> collided with a car</span></h3>
+        <figure class="chart-card" data-viz="cp-ped">
+          <figcaption class="chart-title">What injured pedestrians collided with, 2011–2021</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="legend"></div>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a part of a bar, or Tab to the chart and use ← →; the same category lights up in every bar. The thin bars are the other two road users, for comparison.</p>
+          <p class="chart-note">"Collided with" says how the crash happened, not who was at fault. "Other vehicle" joins heavy vehicle or bus and motorcycle; the tooltip and the table show them separately. "Other or not recorded" is mostly cases where what the person collided with was not recorded; it also includes, for example, collisions with another bicycle, a pedestrian or an animal. Source: <span class="cite" data-ref="bitre"></span>.</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">4</span><span class="t">When · May and June are highest (<span data-fact="pedMay">…</span>, <span data-fact="pedJune">…</span>)</span></h3>
+        <figure class="chart-card" data-viz="season-ped">
+          <figcaption class="chart-title">Each month compared with an average month, 2011–2019</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a point, or Tab to the chart and use ← → to go month by month.</p>
+          <p class="chart-note">1.0 = an average month. 2020–21 left out so COVID lockdowns do not distort the pattern. The data records the month, not the time of day.</p>
+        </figure>
+
+        <aside class="insight">
+          <div><h3>Why might this be?</h3><p><strong>Speed and age.</strong> Older pedestrians are frailer: when hit, they are more likely to be seriously injured, even at low impact speeds <span class="cite" data-ref="mantilla"></span>. In a US study, pedestrians over 65 were about five times more likely to die than younger adults where the speed limit was 31–50 km/h, three times more likely even below 30 km/h, and had higher injury rates at all speeds (Leaf &amp; Preusser, 1999, as cited in <span class="cite" data-ref="mantilla"></span>). A 70-year-old hit at 30 km/h is as much at risk as a 20-year-old hit at more than 60 km/h <span class="cite" data-ref="burtt"></span>. Older people also take longer to recover <span class="cite" data-ref="mantilla"></span>, which may help explain why pedestrians aged 75+ stayed <span data-fact="oldLos">…</span> days in hospital on average, compared with <span data-fact="youngPedLos">…</span> days at ages 17–25 <span class="cite" data-ref="bitre"></span>.</p></div>
+          <div><h3>What can be done</h3><ul class="actions">
+            <li><span class="tag tag-system">System</span>30 km/h is increasingly recognised as an optimal urban speed limit, especially for pedestrian safety; where many people walk, design speeds should be as low as practicable, with narrower roads and tighter corners <span class="cite" data-ref="mantilla"></span>.</li>
+            <li><span class="tag tag-system">System</span>Footpaths, safe crossing points and traffic calming can be critical to reducing the risk of injury for people walking <span class="cite" data-ref="who"></span>.</li>
+            <li><span class="tag tag-extra">Extra</span>Cross at traffic lights or crossings, wear brightly coloured clothing, and have sight and hearing checked regularly <span class="cite" data-ref="vic65"></span>.</li>
+          </ul></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ CYCLISTS: How → Who → Where → When ============ -->
+    <section class="chapter-step chapter" id="s-cyc" data-label="Cyclists" data-glyph="■" aria-label="Cyclists">
+      <div class="wrap">
+        <p class="kicker kicker-cyc"><span aria-hidden="true">■</span> Cyclists</p>
+        <h2>Cyclist hospitalisations rose <span data-fact="cycChangeN">…</span> since 2012, and <span data-fact="cycFall">…</span> involved no collision at all</h2>
+        <p class="lede"><span data-fact="cycRateChange">…</span> per 100,000 people, 2012→2019. Short stays (<span data-fact="cycLos">…</span> days), many hospitalisations.</p>
+        <div class="stat-strip">
+          <div class="stat"><div class="value hl-cyc" data-fact="cycChange">…</div><div class="label">since 2012 (<span data-fact="cycRateChange">…</span> per 100,000)</div></div>
+          <div class="stat"><div class="value hl-cyc" data-fact="cycFall">…</div><div class="label">had no collision (e.g. a fall)</div></div>
+          <div class="stat"><div class="value hl-cyc"><span data-fact="cycLos">…</span> days</div><div class="label">in hospital on average, the shortest stay</div></div>
+        </div>
+
+        <h3 class="card-h"><span class="n">1</span><span class="t">How · <span data-fact="cycFall">…</span> had no collision</span></h3>
+        <figure class="chart-card" data-viz="cp-cyc">
+          <figcaption class="chart-title">What injured cyclists collided with, 2011–2021</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="legend"></div>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a part of a bar, or Tab to the chart and use ← →; the same category lights up in every bar. The thin bars are the other two road users, for comparison.</p>
+          <p class="chart-note">"Collided with" says how the crash happened, not who was at fault. "Other vehicle" joins heavy vehicle or bus and motorcycle; the tooltip and the table show them separately. "Other or not recorded" is mostly cases where what the person collided with was not recorded; it also includes, for example, collisions with another bicycle, a pedestrian or an animal. Source: <span class="cite" data-ref="bitre"></span>.</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">2</span><span class="t">Who · ages 8–16 and 40–64</span></h3>
+        <div class="controls" data-state-key="ageMeasure_cyc" role="group" aria-label="Measure">
+          <button type="button" class="chip" data-value="los">Days in hospital</button>
+          <button type="button" class="chip" data-value="died_rate">Died within 30 days</button>
+          <button type="button" class="chip" data-value="rate">Per 100,000 people</button>
+        </div>
+        <figure class="chart-card" data-viz="age-cyc">
+          <figcaption class="chart-title">By age group</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a bar, or Tab to the chart (it starts on 8–16) and use ← → between ages; the buttons above change the measure.</p>
+          <p class="chart-note">Per 100,000 uses ABS population <span class="cite" data-ref="abs"></span>. "≈" = estimate, because BITRE and ABS use different age bands. Days in hospital include the stays of patients who died. Deaths are counted from January 2011 to June 2020 only: none are recorded after that (see References).</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">3</span><span class="t">Where · the ACT is highest; Victoria is well above NSW</span></h3>
+        <p class="body">Victoria (33.1 per 100,000) is well above NSW (23.1), even though NSW has more people.</p>
+        <div class="map-block" data-viz="map-cyc">
+          <div class="map-head">
+            <div class="controls" data-state-key="map_cyc_view" role="group" aria-label="View">
+              <button type="button" class="chip" data-value="map">Map</button>
+              <button type="button" class="chip" data-value="bars">Ranking (bar chart)</button>
+            </div>
+            <div class="sel-chips" data-part="chips" aria-label="States in the trend"></div>
+          </div>
+          <div class="split">
+            <figure class="chart-card">
+              <figcaption class="chart-title">Cyclists per 100,000 people per year, 2011–2021</figcaption>
+              <p class="takeaway" data-part="takeaway"></p>
+              <button type="button" class="back-btn" data-part="back" hidden>← Back to map</button>
+              <div class="chart" data-part="map"></div>
+              <div class="ramp-legend" data-part="legend"></div>
+              <p class="howto-chart" data-part="howto"></p>
+            </figure>
+            <figure class="chart-card">
+              <figcaption class="chart-title" data-part="detail-title"></figcaption>
+              <div class="chart" data-part="detail"></div>
+              <p class="chart-note">Chosen states: grey; the last one you picked: dark and thick; Australia: dashed.</p>
+            </figure>
+          </div>
+          <p class="chart-note">Shades are for cyclists only: each chapter has its own scale, so do not compare shades between chapters. Rates are not age-standardised (BITRE does not publish state × age × road user). Small states and territories (NT, ACT, Tas) have few hospitalisations, so their yearly rates jump around; the map uses the 11-year average. Sources: <span class="cite" data-ref="bitre"></span>; <span class="cite" data-ref="abs"></span>; state boundaries <span class="cite" data-ref="absGeo"></span>, generalised.</p>
+        </div>
+
+        <h3 class="card-h"><span class="n">4</span><span class="t">When · March peak (<span data-fact="cycMarch">…</span>), July lowest (<span data-fact="cycJuly">…</span>)</span></h3>
+        <figure class="chart-card" data-viz="season-cyc">
+          <figcaption class="chart-title">Each month compared with an average month, 2011–2019</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a point, or Tab to the chart and use ← → to go month by month.</p>
+          <p class="chart-note">1.0 = an average month. 2020–21 left out so COVID lockdowns do not distort the pattern. The data records the month, not the time of day.</p>
+        </figure>
+
+        <aside class="insight">
+          <div><h3>Why might this be?</h3><p><strong>More riding?</strong> We do not know how many people cycle or how far, so part of the rise may simply be more cycling. In 2020, when hospitalisations fell for every other road user, cyclist hospitalisations rose <span data-fact="cycCovid">…</span> (<span data-fact="cyc2019">…</span> → <span data-fact="cyc2020">…</span>). <strong>The road.</strong> <span data-fact="cycFall">…</span> of injured cyclists did not collide with anything, so other vehicles explain only part of these injuries.</p></div>
+          <div><h3>What can be done</h3><ul class="actions">
+            <li><span class="tag tag-system">System</span>Cycling lanes and traffic calming can be critical to reducing the risk of injury for people cycling <span class="cite" data-ref="who"></span>.</li>
+            <li><span class="tag tag-driver">Driver</span>In NSW, leave at least 1 m when passing a bike (1.5 m where the limit is over 60 km/h) <span class="cite" data-ref="nswPassing"></span>.</li>
+            <li><span class="tag tag-extra">Extra</span>A bike ridden at night needs a white front light and a red rear light <span class="cite" data-ref="nswBike"></span>.</li>
+          </ul></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ MOTORCYCLISTS: Trend → Who → Where → How ============ -->
+    <section class="chapter-step chapter" id="s-moto" data-label="Motorcyclists" data-glyph="▲" aria-label="Motorcyclists">
+      <div class="wrap">
+        <p class="kicker kicker-moto"><span aria-hidden="true">▲</span> Motorcyclists</p>
+        <h2><span data-fact="moto2019">…</span> motorcyclist hospitalisations in 2019; riders aged 17–25 have the highest rate</h2>
+        <p class="lede">More hospitalisations each year, but the population grew too: per 100,000 people the rise is small.</p>
+        <div class="stat-strip">
+          <div class="stat"><div class="value hl-moto" data-fact="moto2019">…</div><div class="label">hospitalisations in 2019 (<span data-fact="motoPerDay">…</span> a day)</div></div>
+          <div class="stat"><div class="value hl-moto" data-fact="motoShare">…</div><div class="label">of all road-crash hospitalisations</div></div>
+          <div class="stat"><div class="value hl-moto"><span data-fact="motoLos">…</span> days</div><div class="label">in hospital on average</div></div>
+        </div>
+
+        <h3 class="card-h"><span class="n">1</span><span class="t">Trend · counted two ways</span></h3>
+        <figure class="chart-card" data-viz="growth-moto">
+          <figcaption class="chart-title">Motorcyclists: hospitalisations and hospitalisations per 100,000 people (2012 = 100)</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a year, or Tab to the chart and use ← → year by year.</p>
+          <p class="chart-note">The gap between the two lines is population growth. Sources: <span class="cite" data-ref="bitre"></span>; <span class="cite" data-ref="abs"></span>.</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">2</span><span class="t">Who · ages 17–25: <span data-fact="motoYoung">…</span> per 100,000</span></h3>
+        <div class="controls" data-state-key="ageMeasure_moto" role="group" aria-label="Measure">
+          <button type="button" class="chip" data-value="los">Days in hospital</button>
+          <button type="button" class="chip" data-value="died_rate">Died within 30 days</button>
+          <button type="button" class="chip" data-value="rate">Per 100,000 people</button>
+        </div>
+        <figure class="chart-card" data-viz="age-moto">
+          <figcaption class="chart-title">By age group</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a bar, or Tab to the chart (it starts on 17–25) and use ← → between ages; the buttons above change the measure.</p>
+          <p class="chart-note">Per 100,000 uses ABS population <span class="cite" data-ref="abs"></span>. "≈" = estimate, because BITRE and ABS use different age bands. Days in hospital include the stays of patients who died. Deaths are counted from January 2011 to June 2020 only: none are recorded after that (see References).</p>
+        </figure>
+
+        <h3 class="card-h"><span class="n">3</span><span class="t">Where · the Northern Territory is highest; Queensland second</span></h3>
+        <p class="body">Queensland is second (44.7 per 100,000, 1.3× the Australian rate) and has 26.2% of motorcyclist hospitalisations, far more than the Northern Territory (1.8%).</p>
+        <div class="map-block" data-viz="map-moto">
+          <div class="map-head">
+            <div class="controls" data-state-key="map_moto_view" role="group" aria-label="View">
+              <button type="button" class="chip" data-value="map">Map</button>
+              <button type="button" class="chip" data-value="bars">Ranking (bar chart)</button>
+            </div>
+            <div class="sel-chips" data-part="chips" aria-label="States in the trend"></div>
+          </div>
+          <div class="split">
+            <figure class="chart-card">
+              <figcaption class="chart-title">Motorcyclists per 100,000 people per year, 2011–2021</figcaption>
+              <p class="takeaway" data-part="takeaway"></p>
+              <button type="button" class="back-btn" data-part="back" hidden>← Back to map</button>
+              <div class="chart" data-part="map"></div>
+              <div class="ramp-legend" data-part="legend"></div>
+              <p class="howto-chart" data-part="howto"></p>
+            </figure>
+            <figure class="chart-card">
+              <figcaption class="chart-title" data-part="detail-title"></figcaption>
+              <div class="chart" data-part="detail"></div>
+              <p class="chart-note">Chosen states: grey; the last one you picked: dark and thick; Australia: dashed.</p>
+            </figure>
+          </div>
+          <p class="chart-note">Shades are for motorcyclists only: each chapter has its own scale, so do not compare shades between chapters. Rates are not age-standardised (BITRE does not publish state × age × road user). Small states and territories (NT, ACT, Tas) have few hospitalisations, so their yearly rates jump around; the map uses the 11-year average. Sources: <span class="cite" data-ref="bitre"></span>; <span class="cite" data-ref="abs"></span>; state boundaries <span class="cite" data-ref="absGeo"></span>, generalised.</p>
+        </div>
+
+        <h3 class="card-h"><span class="n">4</span><span class="t">How · <span data-fact="motoFall">…</span> had no collision</span></h3>
+        <figure class="chart-card" data-viz="cp-moto">
+          <figcaption class="chart-title">What injured motorcyclists collided with, 2011–2021</figcaption>
+          <p class="takeaway" data-part="takeaway"></p>
+          <div class="legend"></div>
+          <div class="chart"></div>
+          <p class="howto-chart"><strong>How to use:</strong> hover or tap a part of a bar, or Tab to the chart and use ← →; the same category lights up in every bar. The thin bars are the other two road users, for comparison.</p>
+          <p class="chart-note">"Collided with" says how the crash happened, not who was at fault. "Other vehicle" joins heavy vehicle or bus and motorcycle; the tooltip and the table show them separately. "Other or not recorded" is mostly cases where what the person collided with was not recorded; it also includes, for example, collisions with another bicycle, a pedestrian or an animal. Source: <span class="cite" data-ref="bitre"></span>.</p>
+        </figure>
+
+        <aside class="insight">
+          <div><h3>Why might this be?</h3><p>Most of the rise follows population growth. Speeding and not wearing a helmet are among the main risk factors for road injury <span class="cite" data-ref="who"></span>. Riders aged 17–25 have the highest rate, but the data cannot say how many of them are new riders. Like cyclists, many riders were hurt without colliding with anything (<span data-fact="motoFall">…</span>); the data does not record why.</p></div>
+          <div><h3>What can be done</h3><ul class="actions">
+            <li><span class="tag tag-system">System</span>Roads need adequate facilities for pedestrians, cyclists and motorcyclists <span class="cite" data-ref="who"></span>.</li>
+            <li><span class="tag tag-extra">Extra</span>Correct helmet use can reduce the risk of death in a crash by more than 6 times and the risk of brain injury by up to 74% <span class="cite" data-ref="who"></span>.</li>
+          </ul></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ SUMMARY + WHAT YOU CAN DO ============ -->
+    <section class="chapter-step chapter" id="s-summary" data-label="Summary" data-glyph="✓" aria-label="Summary">
+      <div class="wrap">
+        <p class="chapter-num">Summary</p>
+        <h2>What we learned, and what you can do</h2>
+        <p class="body">One finding per road user. Click <strong>Revisit chapter</strong>, or any chapter name at the top, to go back.</p>
+        <div class="summary-grid">
+          <article class="summary-card">
+            <p class="kicker kicker-ped"><span aria-hidden="true">●</span> Pedestrians</p>
+            <p class="value"><span class="hl-ped"><span data-fact="pedLos">…</span> days in hospital</span></p>
+            <p>75+ stay <span data-fact="oldLos">…</span> days; <span data-fact="pedCar">…</span> collided with a car.</p>
+            <button type="button" class="revisit" data-goto="s-ped">Revisit chapter</button>
+          </article>
+          <article class="summary-card">
+            <p class="kicker kicker-cyc"><span aria-hidden="true">■</span> Cyclists</p>
+            <p class="value"><span class="hl-cyc"><span data-fact="cycChange">…</span> since 2012</span></p>
+            <p><span data-fact="cycRateChange">…</span> per 100,000; <span data-fact="cycFall">…</span> no collision at all.</p>
+            <button type="button" class="revisit" data-goto="s-cyc">Revisit chapter</button>
+          </article>
+          <article class="summary-card">
+            <p class="kicker kicker-moto"><span aria-hidden="true">▲</span> Motorcyclists</p>
+            <p class="value"><span class="hl-moto"><span data-fact="motoChange">…</span> hospitalisations</span></p>
+            <p>but <span data-fact="motoRateChange">…</span> per 100,000; highest rate at ages 17–25; <span data-fact="motoFall">…</span> had no collision.</p>
+            <button type="button" class="revisit" data-goto="s-moto">Revisit chapter</button>
+          </article>
+        </div>
+
+        <h3 class="roles-h">What you can do: I am someone who…</h3>
+        <p class="body">Pick one. You will see the numbers from this story that matter most for you, and actions from official sources. Actions for the road system and for drivers come first: people make mistakes, so roads and speeds should be designed so a mistake does not put someone in hospital <span class="cite" data-ref="nrss"></span>.</p>
+        <div data-viz="roles">
+          <p class="howto-chart"><strong>How to use:</strong> pick the button that fits you (click, or Tab and press Enter); the numbers and actions below change.</p>
+          <div class="roles" data-part="buttons" role="group" aria-label="Choose your role"></div>
+          <div class="role-panel" data-part="panel" tabindex="-1" aria-live="polite"></div>
+        </div>
+
+        <p class="message">Outside the car, your body is the only crumple zone, so the road has to protect it.</p>
+        <p class="end-links"><a class="revisit" href="references.html">References and data notes →</a> <button type="button" class="revisit" data-goto="s-start">Back to the start ↑</button></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Previous / next stop: chapters, and each message card of The problem -->
+  <nav class="side-nav" aria-label="Previous and next part">
+    <div class="slot"><button type="button" id="prev-btn" aria-label="Previous part" aria-keyshortcuts="ArrowLeft">↑</button><span class="where" id="prev-where"></span></div>
+    <div class="slot"><button type="button" id="next-btn" aria-label="Next part" aria-keyshortcuts="ArrowRight">↓</button><span class="where" id="next-where"></span></div>
+  </nav>
+  <p class="cvd-note" id="cvd-note" role="status"></p>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div><p class="footer-title">Outside the Car</p><p>An interactive story about pedestrians, cyclists and motorcyclists hospitalised after road crashes in Australia, 2011–2021.</p></div>
+      <div><p class="footer-title">Team DataWerk</p><p>Nguyễn Duy Quang · <a href="https://github.com/Kwan6622">@Kwan6622</a><br>Hồ Cao Cường · <a href="https://github.com/cuongidol26">@cuongidol26</a></p></div>
+      <div><p class="footer-title">Project</p><p>COS30045 Data Visualisation · Final design project, 2026 · Swinburne University of Technology (Vietnam)</p></div>
+      <div><p class="footer-title">Links</p><p><a href="https://github.com/Kwan6622/COS30045---Final-Project">GitHub repository</a><br><a href="references.html">References and data notes</a><br>Data: BITRE (2023), ABS (2026)</p></div>
+    </div>
+    <div class="wrap footer-base"><p>web_proto_v1 (prototype) · D3.js v7 + Scrollama 3.2 · GenAI use is logged in <a href="https://github.com/Kwan6622/COS30045---Final-Project/blob/main/GENAI_LOG.md">GENAI_LOG.md</a></p></div>
+  </footer>
+
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/scrollama@3.2.0/build/scrollama.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

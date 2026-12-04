@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>05 Chapter anatomy - chart matrix</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">Chapter anatomy + which charts each road user gets (Cường's plan)</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">Every chapter has the same parts; the charts are only the ones that tell that road user's own finding, in story order.</tspan></text>
+<rect x="20.0" y="66.0" width="300.0" height="600.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="34.0" y="84.7">One chapter, top to bottom</tspan></text>
+<rect x="32.0" y="98.0" width="276.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="40.0" y="113.9">● PEDESTRIANS  (kicker + shape)</tspan></text>
+<rect x="32.0" y="130.0" width="276.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="40.0" y="145.9">h2: the finding in one line</tspan></text>
+<rect x="32.0" y="162.0" width="276.0" height="34.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="181.9">lede: 2 sentences, who and why it matters</tspan></text>
+<rect x="32.0" y="202.0" width="276.0" height="50.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="40.0" y="229.9">stat strip: 3 numbers (big) + label</tspan></text>
+<rect x="32.0" y="258.0" width="276.0" height="74.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="291.5">h3 1 · chart card: title, take-away,</tspan><tspan x="40.0" y="304.3">chart, how-to-use, ▸ table</tspan></text>
+<rect x="32.0" y="338.0" width="276.0" height="44.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="362.9">h3 2 · chart card</tspan></text>
+<rect x="32.0" y="388.0" width="276.0" height="44.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="412.9">h3 3 · chart card</tspan></text>
+<rect x="32.0" y="438.0" width="276.0" height="44.0" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="40.0" y="462.9">h3 4 · chart card</tspan></text>
+<rect x="32.0" y="488.0" width="276.0" height="64.0" rx="6" fill="#EFEFEF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="40.0" y="510.1">Why might this be?</tspan><tspan x="40.0" y="522.9">only sentences WITH a source;</tspan><tspan x="40.0" y="535.7">no source = delete, never guess</tspan></text>
+<rect x="32.0" y="558.0" width="276.0" height="52.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="40.0" y="580.5">What can be done</tspan><tspan x="40.0" y="593.3">official action + (Source, year)</tspan></text>
+<circle cx="316.0" cy="196.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="316.0" y="199.4">1</tspan></text>
+<circle cx="316.0" cy="470.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="316.0" y="473.4">2</tspan></text>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="342.0" y="84.7">Chart matrix (number = order in the chapter)</tspan></text>
+<text font-size="8.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="468.0" y="107.9">Trend</tspan><tspan x="468.0" y="119.3">(page 04)</tspan></text>
+<text font-size="8.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="524.0" y="107.9">Where</tspan><tspan x="524.0" y="119.3">map</tspan></text>
+<text font-size="8.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="580.0" y="107.9">Who</tspan><tspan x="580.0" y="119.3">age</tspan></text>
+<text font-size="8.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="636.0" y="107.9">How</tspan><tspan x="636.0" y="119.3">collided</tspan></text>
+<text font-size="8.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="692.0" y="107.9">When</tspan><tspan x="692.0" y="119.3">month</tspan></text>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="342.0" y="167.1">● Pedestrians</tspan></text>
+<rect x="441.0" y="132.0" width="54.0" height="64.0" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="497.0" y="132.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="524.0" y="166.4">1  NT highest</tspan></text>
+<rect x="553.0" y="132.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="580.0" y="161.1">2  75+ stay</tspan><tspan x="580.0" y="171.6">16.0 days</tspan></text>
+<rect x="609.0" y="132.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="636.0" y="161.1">3  88% car,</tspan><tspan x="636.0" y="171.6">pick-up, van</tspan></text>
+<rect x="665.0" y="132.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="692.0" y="166.4">4  May-June</tspan></text>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="342.0" y="237.1">■ Cyclists</tspan></text>
+<rect x="441.0" y="202.0" width="54.0" height="64.0" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="497.0" y="202.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="524.0" y="231.1">3  ACT</tspan><tspan x="524.0" y="241.6">highest</tspan></text>
+<rect x="553.0" y="202.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="580.0" y="231.1">2  8-16 and</tspan><tspan x="580.0" y="241.6">40-64 /100k</tspan></text>
+<rect x="609.0" y="202.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="636.0" y="231.1">1  44% no</tspan><tspan x="636.0" y="241.6">collision</tspan></text>
+<rect x="665.0" y="202.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="692.0" y="236.4">4  March</tspan></text>
+<text font-size="10" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="342.0" y="307.1">▲ Motorcyclists</tspan></text>
+<rect x="441.0" y="272.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="468.0" y="301.1">1  +15.5%</tspan><tspan x="468.0" y="311.6">vs +3.6%/100k</tspan></text>
+<rect x="497.0" y="272.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="524.0" y="301.1">3  NT</tspan><tspan x="524.0" y="311.6">highest</tspan></text>
+<rect x="553.0" y="272.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="580.0" y="301.1">2  17-25</tspan><tspan x="580.0" y="311.6">71.6 /100k</tspan></text>
+<rect x="609.0" y="272.0" width="54.0" height="64.0" rx="4" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="7.8" fill="#1F2328" text-anchor="middle"><tspan x="636.0" y="301.1">4  41% no</tspan><tspan x="636.0" y="311.6">collision</tspan></text>
+<rect x="665.0" y="272.0" width="54.0" height="64.0" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="722.0" cy="140.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="722.0" y="143.4">3</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start" font-style="italic"><tspan x="342.0" y="355.5">v4 motorcyclists: How added (41.1% no collision, next to the</tspan><tspan x="342.0" y="368.3">cyclists' 44.3%); When (April) dropped.</tspan></text>
+<circle cx="722.0" cy="352.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="722.0" y="355.4">4</tspan></text>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="342.0" y="396.7">Stat strips (3 numbers each)</tspan></text>
+<text font-size="13" fill="#1F2328" text-anchor="middle"><tspan x="350.0" y="430.0">●</tspan></text>
+<rect x="364.0" y="408.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="420.0" y="430.7">9.2 days in hospital</tspan></text>
+<rect x="482.0" y="408.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="538.0" y="424.7">13.0% of bed days,</tspan><tspan x="538.0" y="436.8">6.9% of admissions</tspan></text>
+<rect x="600.0" y="408.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="656.0" y="430.7">2,713 in 2019</tspan></text>
+<text font-size="13" fill="#1F2328" text-anchor="middle"><tspan x="350.0" y="476.0">■</tspan></text>
+<rect x="364.0" y="454.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="420.0" y="470.7">+29.9% since 2012</tspan><tspan x="420.0" y="482.8">(+16.6% per 100k)</tspan></text>
+<rect x="482.0" y="454.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="538.0" y="476.7">44.3% no collision</tspan></text>
+<rect x="600.0" y="454.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="656.0" y="476.7">3.0 days (shortest)</tspan></text>
+<text font-size="13" fill="#1F2328" text-anchor="middle"><tspan x="350.0" y="522.0">▲</tspan></text>
+<rect x="364.0" y="500.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="420.0" y="516.7">8,924 in 2019</tspan><tspan x="420.0" y="528.8">(24 a day)</tspan></text>
+<rect x="482.0" y="500.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="538.0" y="516.7">22.5% of all</tspan><tspan x="538.0" y="528.8">admissions</tspan></text>
+<rect x="600.0" y="500.0" width="112.0" height="40.0" rx="6" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle"><tspan x="656.0" y="522.7">5.5 days in hospital</tspan></text>
+<circle cx="722.0" cy="416.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="722.0" y="419.4">5</tspan></text>
+<rect x="340.0" y="552.0" width="380.0" height="112.0" rx="8" fill="#FFFFFF" stroke="#1F2328" stroke-width="1" stroke-dasharray="5 4"/>
+<text font-size="9.5" fill="#1F2328" text-anchor="start"><tspan x="348.0" y="567.5">Who does what (Cường's reply)</tspan><tspan x="348.0" y="580.3">• Cường: chart factories create({group, key}), Vic label</tspan><tspan x="348.0" y="593.1">• Quang: sources (3 lines each), LOS 9.2 / 16.0 / 3.0 / 5.5</tspan><tspan x="348.0" y="606.0">• both: usability test + Mercury deploy before Fri 4/12</tspan><tspan x="348.0" y="618.8">• decision-log + Table 7: scope now includes motorcyclists</tspan></text>
+<rect x="730.0" y="66.0" width="290.0" height="324.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="87.7">Notes  (v5 = new in this version)</tspan></text>
+<circle cx="752.0" cy="112.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="115.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="115.5">Same anatomy in every chapter, so</tspan><tspan x="772.0" y="129.7">the reader learns it once (W7.1</tspan><tspan x="772.0" y="143.8">consistency)</tspan></text>
+<circle cx="752.0" cy="170.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="173.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="173.5">v3 "Why" sentences need a real</tspan><tspan x="772.0" y="187.7">source; unsourced lines are</tspan><tspan x="772.0" y="201.8">deleted (e.g. the Vic sign example)</tspan></text>
+<circle cx="752.0" cy="228.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="231.4">3</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="231.5">v3 not 4 charts per group: only the</tspan><tspan x="772.0" y="245.7">chart that carries the group's own</tspan><tspan x="772.0" y="259.9">finding (teacher's feedback)</tspan></text>
+<circle cx="752.0" cy="286.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="289.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="289.5">v3 order follows the finding:</tspan><tspan x="772.0" y="303.7">ped starts Where, cyc starts How,</tspan><tspan x="772.0" y="317.9">moto starts with the trend</tspan></text>
+<circle cx="752.0" cy="344.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="347.4">5</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="347.5">v4 LOS from the KNIME export,</tspan><tspan x="772.0" y="361.7">bed days incl. patients who died:</tspan><tspan x="772.0" y="375.9">ped 9.2 (75+ 16.0) · cyc 3.0 · moto 5.5</tspan></text>
+</svg>

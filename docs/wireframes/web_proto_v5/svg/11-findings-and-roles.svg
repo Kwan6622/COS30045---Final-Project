@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="680" viewBox="0 0 1040 680" font-family="Helvetica, Arial, sans-serif">
+<title>11 Summary - findings and roles</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1L9 5L1 9z" fill="#4A4A4A"/></marker></defs>
+<rect width="1040" height="680" fill="#FFFFFF"/>
+<text font-size="20" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="33.1">Summary: one finding per road user, then what the reader can do</tspan></text>
+<text font-size="12" fill="#7A7A7A" text-anchor="start"><tspan x="22.0" y="52.7">v3: three cards (one per chapter) + the role picker moved here; closing line; References link; footer.</tspan></text>
+<rect x="20.0" y="66.0" width="222.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<polyline points="22.0,67.0 240.0,67.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="start" font-weight="bold"><tspan x="34.0" y="87.4">● Pedestrians</tspan></text>
+<text font-size="15" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="34.0" y="113.6">9.2 days in hospital</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="34.0" y="135.5">75+ stay 16.0 days;</tspan><tspan x="34.0" y="148.3">87.8% collided with a car</tspan></text>
+<rect x="32.0" y="172.0" width="130.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="10" fill="#1F2328" text-anchor="middle"><tspan x="97.0" y="189.1">Revisit chapter</tspan></text>
+<rect x="252.0" y="66.0" width="222.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<polyline points="254.0,67.0 472.0,67.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="start" font-weight="bold"><tspan x="266.0" y="87.4">■ Cyclists</tspan></text>
+<text font-size="15" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="266.0" y="113.6">+29.9% since 2012</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="266.0" y="135.5">+16.6% per 100,000;</tspan><tspan x="266.0" y="148.3">44.3% no collision at all</tspan></text>
+<rect x="264.0" y="172.0" width="130.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="10" fill="#1F2328" text-anchor="middle"><tspan x="329.0" y="189.1">Revisit chapter</tspan></text>
+<rect x="484.0" y="66.0" width="222.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<polyline points="486.0,67.0 704.0,67.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="start" font-weight="bold"><tspan x="498.0" y="87.4">▲ Motorcyclists</tspan></text>
+<text font-size="15" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="498.0" y="113.6">+15.5% hospitalisations</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start"><tspan x="498.0" y="135.5">but +3.6% per 100,000; highest</tspan><tspan x="498.0" y="148.3">rate at 17-25; 41.1% no collision</tspan></text>
+<rect x="496.0" y="172.0" width="130.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#1F2328" stroke-width="1"/>
+<text font-size="10" fill="#1F2328" text-anchor="middle"><tspan x="561.0" y="189.1">Revisit chapter</tspan></text>
+<circle cx="30.0" cy="216.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="30.0" y="219.4">1</tspan></text>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="22.0" y="246.0">What you can do: I am someone who …</tspan></text>
+<rect x="20.0" y="258.0" width="131.0" height="52.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="85.5" y="280.1">drives</tspan><tspan x="85.5" y="294.3">car, ute or van</tspan></text>
+<rect x="159.0" y="258.0" width="131.0" height="52.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="224.5" y="280.1">walks</tspan><tspan x="224.5" y="294.3">or my parents do</tspan></text>
+<rect x="298.0" y="258.0" width="131.0" height="52.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="363.5" y="280.1">rides a bike</tspan><tspan x="363.5" y="294.3">or e-bike</tspan></text>
+<rect x="437.0" y="258.0" width="131.0" height="52.0" rx="10" fill="#FFFFFF" stroke="#1F2328" stroke-width="2"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="502.5" y="280.1">rides a motorbike</tspan><tspan x="502.5" y="294.3">v3 new role</tspan></text>
+<rect x="576.0" y="258.0" width="131.0" height="52.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="641.5" y="280.1">makes decisions</tspan><tspan x="641.5" y="294.3">council, state</tspan></text>
+<polyline points="447.0,316.0 558.0,316.0" fill="none" stroke="#F2B705" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="16.0" cy="258.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="16.0" y="261.4">2</tspan></text>
+<rect x="20.0" y="326.0" width="690.0" height="150.0" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="38.0" y="348.0">When you ride a motorbike, the numbers that matter to you</tspan></text>
+<rect x="36.0" y="362.0" width="206.0" height="44.0" rx="8" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="139.0" y="380.1">Age 17-25: 71.6</tspan><tspan x="139.0" y="394.3">per 100,000</tspan></text>
+<rect x="256.0" y="362.0" width="206.0" height="44.0" rx="8" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="359.0" y="380.1">41.1% had no</tspan><tspan x="359.0" y="394.3">collision</tspan></text>
+<rect x="476.0" y="362.0" width="206.0" height="44.0" rx="8" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="10.5" fill="#1F2328" text-anchor="middle"><tspan x="579.0" y="380.1">5.5 days in</tspan><tspan x="579.0" y="394.3">hospital</tspan></text>
+<rect x="52.0" y="418.0" width="56.0" height="16.0" rx="3" fill="#1F2328" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="9" fill="#FFFFFF" text-anchor="middle" font-weight="bold"><tspan x="80.0" y="428.7">SYSTEM</tspan></text>
+<rect x="116.0" y="419.0" width="416.0" height="14.0" rx="3" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="122.0" y="427.7">Roads with adequate facilities for motorcyclists</tspan></text>
+<rect x="540.0" y="417.0" width="150.0" height="16.0" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9" fill="#4A4A4A" text-anchor="middle"><tspan x="615.0" y="427.7">(WHO, 2026)</tspan></text>
+<rect x="52.0" y="442.0" width="56.0" height="16.0" rx="3" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="9" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="80.0" y="452.7">RIDER</tspan></text>
+<rect x="116.0" y="443.0" width="416.0" height="14.0" rx="3" fill="#EFEFEF" stroke="none" stroke-width="1"/>
+<text font-size="9" fill="#1F2328" text-anchor="start"><tspan x="122.0" y="451.7">Correct helmet use: risk of death more than 6 times lower</tspan></text>
+<rect x="540.0" y="441.0" width="150.0" height="16.0" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="9" fill="#4A4A4A" text-anchor="middle"><tspan x="615.0" y="451.7">(WHO, 2026)</tspan></text>
+<circle cx="692.0" cy="334.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="692.0" y="337.4">3</tspan></text>
+<polyline points="20.0,492.0 20.0,526.0" fill="none" stroke="#F2B705" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text font-size="13" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="34.0" y="504.2">Outside the car, your body is the only crumple zone,</tspan><tspan x="34.0" y="521.7">so the road has to protect it.</tspan></text>
+<rect x="20.0" y="536.0" width="210.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#1F2328" stroke-width="1.5"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="125.0" y="553.4">References and data notes →</tspan></text>
+<rect x="240.0" y="536.0" width="150.0" height="28.0" rx="14" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle"><tspan x="315.0" y="553.4">Back to the start ↑</tspan></text>
+<circle cx="400.0" cy="550.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="400.0" y="553.4">4</tspan></text>
+<rect x="20.0" y="576.0" width="690.0" height="88.0" rx="6" fill="#EFEFEF" stroke="#A8A8A8" stroke-width="1"/>
+<text font-size="11" fill="#4A4A4A" text-anchor="middle"><tspan x="365.0" y="623.4">project footer (page 12)</tspan></text>
+<rect x="730.0" y="70.0" width="290.0" height="370.0" rx="8" fill="#EFEFEF" stroke="#D4D4D4" stroke-width="1"/>
+<text font-size="12" fill="#1F2328" text-anchor="start" font-weight="bold"><tspan x="744.0" y="91.7">Notes  (v5 = new in this version)</tspan></text>
+<text font-size="9.5" fill="#4A4A4A" text-anchor="start" font-style="italic"><tspan x="744.0" y="112.9">Redraws on: role</tspan></text>
+<circle cx="752.0" cy="136.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="139.4">1</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="139.5">v3 one card per road-user chapter;</tspan><tspan x="772.0" y="153.7">cyclist and motorcyclist cards give</tspan><tspan x="772.0" y="167.8">both numbers (count / per 100k)</tspan></text>
+<circle cx="752.0" cy="194.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="197.4">2</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="197.5">v3 role picker is part of the</tspan><tspan x="772.0" y="211.7">Summary; new role "rides a</tspan><tspan x="772.0" y="225.8">motorbike" (aria-pressed)</tspan></text>
+<circle cx="752.0" cy="252.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="255.4">3</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="255.5">Actions in Safe System order, each</tspan><tspan x="772.0" y="269.7">with an APA citation; no source =</tspan><tspan x="772.0" y="283.9">not shown</tspan></text>
+<circle cx="752.0" cy="310.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="313.4">4</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="313.5">Story ends with the link to the</tspan><tspan x="772.0" y="327.7">References page</tspan></text>
+<circle cx="752.0" cy="352.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="355.4">5</tspan></text>
+<text font-size="10.5" fill="#4A4A4A" text-anchor="start"><tspan x="772.0" y="355.5">Cards and roles wrap to 1 column</tspan><tspan x="772.0" y="369.7">on phones</tspan></text>
+<circle cx="752.0" cy="394.0" r="10" fill="#F2B705" stroke="#1F2328" stroke-width="1"/>
+<text font-size="11" fill="#1F2328" text-anchor="middle" font-weight="bold"><tspan x="752.0" y="397.4">6</tspan></text>
+<text font-size="10.5" fill="#1F2328" text-anchor="start"><tspan x="772.0" y="397.5">v5 moto card: count AND per 100k,</tspan><tspan x="772.0" y="411.7">"highest rate" (not "lead"), 41.1%;</tspan><tspan x="772.0" y="425.9">role stats "14.7% more" (no "+")</tspan></text>
+</svg>
