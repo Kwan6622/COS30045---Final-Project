@@ -44,7 +44,7 @@ Success targets (for discussion in §4.2, not pass/fail): ≥ 80 % task success,
 
 ## 4. Materials
 
-- Laptop with the site running (`python -m http.server 8003 --directory web_proto_v2`, then open **http://localhost:8003/?theme=light**), or the deployed site with `?theme=light` added. **Clear the saved settings first** (DevTools → Application → Local storage → delete `theme` and `cvd`). The site follows the computer's light / dark setting when nothing is saved, so without `?theme=light` a laptop in dark mode would start the site dark and Task 13A would not work.
+- Laptop with the site running (the deployed site **https://cuongidol26.github.io/COS30045---Final-Project/web_proto_v1/?theme=light**, or locally `python -m http.server 8001 --directory web_proto_v1` and http://localhost:8001/?theme=light). **Clear the saved settings first** (DevTools → Application → Local storage → delete `theme` and `cvd`). The site follows the computer's light / dark setting when nothing is saved, so without `?theme=light` a laptop in dark mode would start the site dark and Task 13A would not work.
 - Phone (for the phone session), with the site on the same network or deployed.
 - Printed or on-screen: explanatory statement (§7), consent form (§8), task cards (one task per card, from `tasks.md`), questionnaires.
 - Recording sheet (§9), stopwatch, optional screen/audio recording **only if** the participant agrees on the consent form.

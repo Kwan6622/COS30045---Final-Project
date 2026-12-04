@@ -1,6 +1,6 @@
 # Usability test tasks — "Outside the Car" (v5)
 
-Matches **web_proto_v2** and **wireframe v5** (`docs/wireframes/web_proto_v5/`): Start → The problem → Pedestrians → Cyclists → Motorcyclists → Summary, plus the References page.
+Matches **web_proto_v1** (the deployed site, https://cuongidol26.github.io/COS30045---Final-Project/web_proto_v1/) and **wireframe v5** (`docs/wireframes/web_proto_v5/`): Start → The problem → Pedestrians → Cyclists → Motorcyclists → Summary, plus the References page.
 
 Rules from W9 *Validation*:
 - Each task gives the participant a **goal** in **their** words.
@@ -8,7 +8,7 @@ Rules from W9 *Validation*:
 - Each task has a clear **completion criterion**, so success can be scored.
 - After each task the participant rates difficulty and confidence (`questionnaires.md` Part B).
 
-**Moderator only:** the expected answers were checked against the web_proto_v2 data on 2/12/2026 and again on 3/12/2026 (BITRE 2011–2021, ABS population). **If the data or text changes, re-check every answer before testing.**
+**Moderator only:** the expected answers were checked against web_proto_v2 on 2–3/12/2026 and against web_proto_v1 in the repo on 4/12/2026 (if the GitHub Pages copy is older, re-check it) (BITRE 2011–2021, ABS population). **If the data or text changes, re-check every answer before testing.**
 
 **Order and scoring:**
 - Give the *Task card* text only, one card at a time, in story order: 1, 2, 3, 4, 5, 6 … 15 (Task 5 opens the Pedestrians chapter).
@@ -66,8 +66,8 @@ Rules from W9 *Validation*:
 |---|---|
 | Expected answer | **The pedestrian: 9.2 vs 4.7 days, about twice as long** |
 | Completion | Names the pedestrian **and** says "about twice" or gives both values (±0.3) |
-| Where | Severity dot plot, "Days in hospital" |
-| Watch for | Comparing with the dotted average line instead of car occupants |
+| Where | Pedestrians chapter, first number in the stat strip ("9.2 days in hospital on average (car occupants 4.7)"); also the "I drive" role in the Summary |
+| Watch for | Answering with the 75+ figure (16.0 days) from the age chart |
 | Max time | 2 min |
 
 ## Pedestrians
@@ -113,11 +113,11 @@ Task 5 is in the Pedestrians chapter, so give it after Task 4 (the participant h
 
 | | |
 |---|---|
-| Expected answer | **Higher in every year** (e.g. 2019: 12.5 vs 10.4 per 100,000; close in 2012–2014 and 2020). With NSW added, the line chart shows two red lines, Vic solid and NSW dashed, each labelled, plus the grey dashed Australia line. |
+| Expected answer | **Higher in every year** (e.g. 2019: 12.5 vs 10.4 per 100,000; close in 2012–2014 and 2020). When NSW is added, it is drawn red and thick (the last state picked) and the other chosen states turn grey; Australia is dashed. |
 | Completion | Says "higher" (✓); "about the same" = partial; second state added (note separately) |
-| Where | Click Vic on the map → ranking + line chart; to add NSW, **drag over the Vic and NSW bars** in the ranking (they are next to each other, 2nd and 3rd), or Tab to NSW and press **Space** (09, 10) |
-| Tests | Discovering that states are clickable; finding the drag / Space multi-select (up to 4 states) |
-| Watch for | Not realising the map is clickable; clicking the NSW bar, which **replaces** Vic (this is the designed behaviour for a click, so note whether they read the "drag over several bars" hint) |
+| Where | Pedestrian map: NT is chosen at the start. Clicking Vic adds it (chips above the chart: "NT × Vic"), clicking NSW adds it too; up to 4 states, × removes one, "Clear all" empties the list. Keyboard: Space adds / removes, Enter shows only that state. Dragging over bars in the Ranking also selects (09, 10) |
+| Tests | Discovering that states are clickable and that clicks add, not replace |
+| Watch for | Not realising the map is clickable; comparing NT (already chosen) instead of Vic; expecting a click to replace the state; not finding Vic's line once it turns grey |
 | Max time | 3 min |
 
 ## Cyclists
@@ -165,7 +165,7 @@ Task 5 is in the Pedestrians chapter, so give it after Task 4 (the participant h
 |---|---|
 | Expected | Reaches the Cyclists section |
 | Completion | Cyclists heading on screen within 30 s |
-| Tests | Stepper at the top, "Revisit cyclists", side arrows, ← / → keys, scrolling: **record which one they use** |
+| Tests | Stepper at the top, "Revisit chapter" on the Cyclists card, side arrows, ← / → keys, scrolling: **record which one they use** |
 | Max time | 1 min |
 
 ### Task 13: Reading preferences

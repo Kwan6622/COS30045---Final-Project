@@ -4,7 +4,7 @@ Team inspection (W9 *Validation*, "Inspection evaluation"), done **before** the 
 - Use the 13 visualisation heuristics of Zuk et al. (2006) from the lecture.
 - Each team member checks every chart on their own, then the team merges the results.
 - For each problem, record a severity from 0 to 4 (Nielsen, 1994): 0 none · 1 cosmetic · 2 minor · 3 major · 4 catastrophe.
-- Compare the site (web_proto_v2) with **wireframe v5** (`docs/wireframes/web_proto_v5/`, page numbers in brackets). A difference from the wireframe is not a problem by itself; record it only if it breaks a heuristic or a rule in section 2.
+- Compare the site (web_proto_v1, deployed) with **wireframe v5** (`docs/wireframes/web_proto_v5/`, page numbers in brackets). A difference from the wireframe is not a problem by itself; record it only if it breaks a heuristic or a rule in section 2.
 
 Charts (codes used below):
 
@@ -12,7 +12,6 @@ Charts (codes used below):
 |---|---|---|---|
 | S | Icon chart: 1 icon ≈ 1 hospitalisation per day, 2019 (footprint / bicycle / helmet) | Start | 03 |
 | P | Trend line chart, scrollytelling: change since 2012 \| number of admissions \| per 100,000; tooltip sorted by value with ● ■ ▲ ◆ | The problem | 04 |
-| SEV | Severity dot plot: days in hospital \| died within 30 days \| share of beds vs share of patients | The problem | 04 |
 | MAP | Choropleth ↔ ranking morph, multi-select (max 4) + linked line chart | Ped 1 · Cyc 3 · Moto 3 | 09, 10 |
 | AGE | Age bars: days in hospital \| died within 30 days \| per 100,000 | Ped 2 · Cyc 2 · Moto 2 | 06–08 |
 | HOW | "Collided with" bars: focus road user + two thin comparison bars | Ped 3 · Cyc 1 · Moto 4 | 06–08 |
@@ -27,7 +26,7 @@ Use this before the first user session when there is no time for the full inspec
 
 | Person | Charts / pages | Check only these | Minutes |
 |---|---|---|---|
-| A | S, P, SEV, Pedestrians (MAP, AGE, HOW, WHEN) | H5 (switch the colour-vision menu to Deuteranopia once), H7, H12 (hover + "Show the data as a table" on 2 charts), H13; section 2: hospitalisations not "people", both count and per-100,000 changes, 1 decimal for % and days | 10 |
+| A | S, P, Pedestrians (MAP, AGE, HOW, WHEN) | H5 (switch the colour-vision menu to Deuteranopia once), H7, H12 (hover + "Show the data as a table" on 2 charts), H13; section 2: hospitalisations not "people", both count and per-100,000 changes, 1 decimal for % and days | 10 |
 | B | Cyclists, Motorcyclists, Summary (R), References page | H6, H11 (same chapter anatomy), H13; section 2: "collided with", every Why / What sentence has a citation that opens on the References page; section 3: dark mode, keyboard only (Tab, ← →, Space on a ranking bar), 375 px phone width | 10 |
 | Both | Merge, give each problem a severity 0–4 | Severity 3–4 → fix before the first participant | 5 |
 

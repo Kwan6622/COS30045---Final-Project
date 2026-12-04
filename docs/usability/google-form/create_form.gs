@@ -2,7 +2,7 @@
  * create_form.gs — builds the "Outside the Car" usability test (v5) as a Google Form,
  * with a linked response Sheet and an "Answer key" tab.
  *
- * Source of truth: docs/usability/tasks.md + questionnaires.md (web_proto_v2, wireframe v5).
+ * Source of truth: docs/usability/tasks.md + questionnaires.md (web_proto_v1 deployed, wireframe v5).
  * If a task or answer changes there, change it here too and run the script again
  * (each run makes a NEW form; delete old ones in Google Drive).
  *
@@ -36,7 +36,7 @@ const TASKS = [
       choices: ['Rose a lot (about +15%)', 'Rose a little (about +4%)', 'Fell (about -9%)', 'I could not find this'], correct: 'Rose a little (about +4%)' },
     { type: 'mc', text: 'And PEDESTRIAN hospitalisations, once you allow for population growth?',
       choices: ['Rose (about +2%)', 'Stayed exactly the same', 'Fell (about -9%)', 'I could not find this'], correct: 'Fell (about -9%)' }] },
-  { id: 4, part: 'The problem', title: 'How badly hurt', qs: [
+  { id: 4, part: 'Pedestrians', title: 'How badly hurt', qs: [
     { type: 'mc', text: 'If a pedestrian and a person in a car are both hurt in a crash, who usually stays in hospital longer, and by how much?',
       choices: ['The person in the car, about twice as long', 'About the same', 'The pedestrian, about twice as long', 'The pedestrian, about ten times as long'],
       correct: 'The pedestrian, about twice as long' }] },

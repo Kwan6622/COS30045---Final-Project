@@ -1,6 +1,6 @@
 # Questionnaires — "Outside the Car" usability test (v5)
 
-Matches **web_proto_v2** and **wireframe v5** (`docs/wireframes/web_proto_v5/`):
+Matches **web_proto_v1** (deployed) and **wireframe v5** (`docs/wireframes/web_proto_v5/`):
 - Start: "Every 28 minutes" + icons; the 30% target means one every 40 minutes.
 - The problem: "It is not getting safer", with a trend chart that switches between change since 2012, number of admissions and per 100,000 people.
 - Pedestrians, Cyclists, Motorcyclists, then Summary + roles.
