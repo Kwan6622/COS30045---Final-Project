@@ -10,7 +10,8 @@ COS30045 Data Visualisation · Final Project (Swinburne Vietnam, 2026)
 | ----------------------------- | --------------------------------------------------------------------- |
 | **Team**                | `DataWerk`                                                          |
 | **Members**             | Nguyễn Duy Quang (`Kwan6622`) · Hồ Cao Cường (`cuongidol26`) |
-| **Live site (Mercury)** | `<add Mercury URL when deployed>`                                   |
+| **Live site (Mercury)** | https://mercury.swin.edu.au/cos30045/s105687343/ |
+| **Public copy (GitHub Pages)** | https://cuongidol26.github.io/COS30045---Final-Project/web_proto_v1/ (used for usability testing) |
 | **Task board**          | Trello — COS30045 Final Design Project (team members only)           |
 
 ---
@@ -47,7 +48,8 @@ COS30045---Final-Project/
 ├── knime/
 │   ├── README.md                  # workflow naming, export rules, node plan
 │   └── exports/                   # <TEAM_NAME>_COS30045_Workflow.knwf (WITH data)
-├── website/                       # deployed to Mercury as-is
+├── web_proto_v1/                  # FINAL website (v5) — this folder is deployed to Mercury
+├── website/                       # early scaffold (not used for the final site)
 │   ├── index.html
 │   ├── css/style.css
 │   ├── js/
@@ -77,15 +79,15 @@ COS30045---Final-Project/
 
 ```bash
 # from the repo root
-python3 -m http.server 8000 --directory website
+python3 -m http.server 8000 --directory web_proto_v1
 # open http://localhost:8000
 ```
 
-D3 is loaded from a CDN with a pinned version (see `website/index.html`).
+D3 is loaded from a CDN with a pinned version (see `web_proto_v1/index.html`).
 
 ## Deploy to Mercury
 
-Upload the **contents** of `website/` to your COS30045 Mercury web folder, keeping the folder structure. All paths in the site are relative, so no changes are needed.
+Upload the **contents** of `web_proto_v1/` to your COS30045 Mercury web folder, keeping the folder structure. All paths in the site are relative, so no changes are needed.
 
 ---
 
