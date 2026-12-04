@@ -86,7 +86,7 @@ D3 is loaded from a CDN with a pinned version (see `website/index.html`).
 
 ## Deploy to Mercury
 
-Upload the **contents** of `website/` to your COS30045 Mercury web folder, keeping the folder structure. All paths in the site are relative, so no changes are needed.
+Upload the **contents** of `web_proto_v1/` to your COS30045 Mercury web folder, keeping the folder structure. All paths in the site are relative, so no changes are needed.
 
 ---
 
