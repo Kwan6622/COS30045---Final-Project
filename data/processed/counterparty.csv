@@ -1,4 +1,10 @@
 "group","cp","hosp","share"
+"Motorcyclist","Car, pick-up truck or van",23724,0.25697016962370833
+"Motorcyclist","Fixed object",8676,0.0939754338077598
+"Motorcyclist","Heavy vehicle or bus",919,0.009954290418318494
+"Motorcyclist","Motorcycle",1790,0.019388661424145925
+"Motorcyclist","No collision (e.g. fall)",37934,0.410887979029917
+"Motorcyclist","Other",19279,0.20882346569615043
 "Pedal cyclist","Car, pick-up truck or van",16124,0.21395398211300123
 "Pedal cyclist","Fixed object",4207,0.0558238900241501
 "Pedal cyclist","Heavy vehicle or bus",626,0.008306573604734482
